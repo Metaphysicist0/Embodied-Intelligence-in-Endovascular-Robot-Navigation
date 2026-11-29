@@ -337,9 +337,15 @@
 
 * **[Comput. Med. Imaging Graph. 2025]** Lightweight wavelet convolutional network for guidewire segmentation, [website](https://doi.org/10.1016/j.compmedimag.2025.102618)
 
+* **[IJCARS 2026]** Catheter detection and segmentation in X-ray images via multi-task learning, [website](https://doi.org/10.1007/s11548-025-03461-7)
+
 * **[IJCARS 2026]** Toward real-time autonomous navigation: transformer-based catheter tip tracking in fluoroscopy, [website](https://doi.org/10.1007/s11548-026-03647-7)
 
+* **[J. Imaging Inform. Med. 2026]** A Temporal-Consistency Segmentation-Inpainting Virtual Subtraction for Roadmap Imaging, [website](https://doi.org/10.1007/s10278-026-02211-8)
+
 * **[MICCAI 2026]** RDE-Seg: Role-Disentangled Experts with Residual Routing and Anatomy Constraints for DSA Guidewire Segmentation, [website](https://doi.org/10.1007/978-3-032-38085-2_42)
+
+* **[npj Biomed. Innov. 2026]** Real-time XR-based 6-DOF catheter tracking enhances cardiac intervention navigation efficiency and depth perception, [website](https://doi.org/10.1038/s44385-026-00122-5)
 
 * **[Scientific Reports 2026]** Innovative electromagnetic catheter tracking using giant magnetoresistive sensors and field-free-point method, [website](https://doi.org/10.1038/s41598-026-79168-9)
 
