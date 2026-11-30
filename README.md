@@ -122,6 +122,14 @@
 
 * **[IJMRCAS 2022]** Guidewire simulation of endovascular intervention: A systematic review, [website](https://onlinelibrary.wiley.com/doi/abs/10.1002/rcs.2444) **导丝建模**
 
+* **[JACC Cardiovasc. Interv. 2024]** First-in-Man Experience of Robotic-Assisted Transcatheter Edge-to-Edge Repair With Pure Echo Guidance, [website](https://doi.org/10.1016/j.jcin.2024.03.022)
+
+* **[JACC Cardiovasc. Interv. 2024]** First-in-Man Experience of Telerobotic Transcatheter Edge-to-Edge Repair With Pure Echo Guidance, [website](https://doi.org/10.1016/j.jcin.2024.08.026)
+
+* **[Int. J. Cardiovasc. Imaging 2024]** First-in-human robotic-assisted transcatheter mitral edge-to-edge repair for treatment of severe mitral regurgitation, [website](https://doi.org/10.1007/s10554-024-03227-3)
+
+* **[JACC Cardiovasc. Interv. 2025]** First-in-Man Study of Robotic-Assisted Transcatheter Edge-to-Edge Repair, [website](https://doi.org/10.1016/j.jcin.2025.01.437)
+
 * **[Arxiv 2026.2]** An Anatomy-Specific Guidewire Shaping Robot for Improved Vascular Navigation, [website](https://arxiv.org/abs/2602.04050)
 
 * **[JACC Cardiovasc. Interv. 2026]** Fully Teleoperated Peripheral Endovascular Interventions With a Novel Robotic System: A First in Human Study, [website](https://doi.org/10.1016/j.jcin.2025.12.021)
@@ -337,6 +345,8 @@
 
 * **[Comput. Med. Imaging Graph. 2025]** Lightweight wavelet convolutional network for guidewire segmentation, [website](https://doi.org/10.1016/j.compmedimag.2025.102618)
 
+* **[Comput. Methods Programs Biomed. 2025]** MitraClip device automated localization in 3D transesophageal echocardiography via deep learning, [website](https://doi.org/10.1016/j.cmpb.2025.109083)
+
 * **[IJCARS 2026]** Catheter detection and segmentation in X-ray images via multi-task learning, [website](https://doi.org/10.1007/s11548-025-03461-7)
 
 * **[IJCARS 2026]** Toward real-time autonomous navigation: transformer-based catheter tip tracking in fluoroscopy, [website](https://doi.org/10.1007/s11548-026-03647-7)
@@ -393,13 +403,15 @@
 
 * **[AAAI 2026]** VasoMIM: Vascular Anatomy-Aware Masked Image Modeling for Vessel Segmentation, [website](https://ojs.aaai.org/index.php/AAAI/article/view/42503)
 
+* **[JBHI 2026]** Self-Supervised X-Ray Coronary Angiography Segmentation with Vessel-Aware Synthesis Learning, [website](https://doi.org/10.1109/JBHI.2026.3685986)
+
+* **[Biomed. Signal Process. Control 2026]** MSA-UNet3+: Multi-Scale Attention UNet3+ with New Supervised Prototypical Contrastive Loss for Coronary DSA Image Segmentation, [website](https://doi.org/10.1016/j.bspc.2026.110539)
+
 * **[MICCAI 2026]** Temporal Phase-Difference Guided Spatiotemporal Learning for DSA Vessel Segmentation, [website](https://papers.miccai.org/miccai-2026/1038-Paper1936.html)
 
 * **[MICCAI 2026]** Weakly-Supervised Coronary Artery Segmentation from DSA Sequence via Motion-Aware Modeling, [website](https://papers.miccai.org/miccai-2026/1153-Paper0033.html)
 
-* **[JBHI 2026]** Self-Supervised X-Ray Coronary Angiography Segmentation with Vessel-Aware Synthesis Learning, [website](https://doi.org/10.1109/JBHI.2026.3685986)
-
-* **[Biomed. Signal Process. Control 2026]** MSA-UNet3+: Multi-Scale Attention UNet3+ with New Supervised Prototypical Contrastive Loss for Coronary DSA Image Segmentation, [website](https://doi.org/10.1016/j.bspc.2026.110539)
+* **[Front. Radiol. 2026]** Topology-preserving coronary vessel segmentation in X-ray angiography using ResNet50-MASAG-UNet, [website](https://doi.org/10.3389/fradi.2026.1949450)
 
 ## 6.4 2D–3D Registration and Multi-View Matching - 二维–三维配准与多视角匹配
 
