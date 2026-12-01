@@ -174,6 +174,10 @@
 
 * **[TIM 2026]** Intravascular Ultrasound Robot Based on a Permanent Magnet System: Magnetic-Actuated Imaging and Magnetic Localization Navigation, [website](https://doi.org/10.1109/TIM.2026.3670533)
 
+* **[SmartBot 2026]** Design and Control of a Dual-Coil Magnetic Guidewire for Smooth and Adaptive Curvature Steering in Vascular Intervention, [website](https://doi.org/10.1002/smb2.70025)
+
+* **[TMech 2026]** An Attraction-Repulsion Dual-Mode Magnetically Actuated Guidewire for Superselective Navigation in Endovascular Intervention, [website](https://doi.org/10.1109/TMECH.2026.3695292)
+
 * **[Adv. Healthcare Mater. 2026]** Magnetic Control of Intravascular Collaborative Robotic (Cobot) Guidewire: Neurovascular Intervention Studies in Phantom and Swine Models, [website](https://doi.org/10.1002/adhm.71365)
 
 * **[J. Vasc. Surg. Cases Innov. Tech. 2026]** In vitro fenestrated endovascular aortic repair deployment and cannulation using an electromagnetically steerable guide wire, [website](https://doi.org/10.1016/j.jvscit.2026.102301)
@@ -307,6 +311,8 @@
 
 * **[Arxiv 2026.11]** Clinician-AI Collaboration in Endovascular Neurointerventions: In-Vitro User Study of Copilot Assistance Modes for Robotic Navigation Across the Autonomy Spectrum, [website](https://arxiv.org/abs/2611.03446)
 
+* **[Arxiv 2026.11]** A Prior Knowledge-Based Deep Reinforcement Learning Method Enhancing Autonomous Guidewire Navigation Training Effect for Endovascular Surgeries, [website](https://arxiv.org/abs/2611.37128)
+
 * **[RAL 2026]** Toward AI Autonomous Navigation for Mechanical Thrombectomy Using Hierarchical Modular Multi-Agent Reinforcement Learning (HM-MARL), [website](https://ieeexplore.ieee.org/abstract/document/11395986)
 
 * **[Inf. Fusion 2026]** A hierarchical information policy fusion framework with multimodal large language models for autonomous guidewire navigation in endovascular procedures, [website](https://www.sciencedirect.com/science/article/pii/S1566253525011777)
@@ -371,6 +377,8 @@
 
 * **[Comput. Med. Imaging Graph. 2023]** ImageCAS: A large-scale dataset and benchmark for coronary artery segmentation based on computed tomography angiography images, [website](https://www.sciencedirect.com/science/article/pii/S0895611123001052)
 
+* **[Comput. Biol. Med. 2026]** Deep generative models for vessel segmentation in CT angiography of the brain, [website](https://doi.org/10.1016/j.compbiomed.2025.111432)
+
 * **[MLHC 2026]** Scaling up fine-grained intracranial vessel annotations in computed tomography angiography, [website](https://proceedings.mlr.press/v340/lin26a.html)
 
 * **[MICCAI 2026]** Robust automatic brain vessel segmentation in 3D CTA scans using dynamic 4D-CTA data, [website](https://doi.org/10.1007/978-3-032-38085-2_43)
@@ -404,6 +412,10 @@
 * **[AAAI 2026]** VasoMIM: Vascular Anatomy-Aware Masked Image Modeling for Vessel Segmentation, [website](https://ojs.aaai.org/index.php/AAAI/article/view/42503)
 
 * **[JBHI 2026]** Self-Supervised X-Ray Coronary Angiography Segmentation with Vessel-Aware Synthesis Learning, [website](https://doi.org/10.1109/JBHI.2026.3685986)
+
+* **[Sci. Rep. 2026]** Wavelet-enhanced spatiotemporal connectivity-preserving network for intracranial artery segmentation in DSA sequences, [website](https://doi.org/10.1038/s41598-026-51440-y)
+
+* **[Med. Image Anal. 2026]** VCC-DSA: A novel vascular consistency constrained DSA imaging model for motion artifact suppression, [website](https://doi.org/10.1016/j.media.2026.104070)
 
 * **[Biomed. Signal Process. Control 2026]** MSA-UNet3+: Multi-Scale Attention UNet3+ with New Supervised Prototypical Contrastive Loss for Coronary DSA Image Segmentation, [website](https://doi.org/10.1016/j.bspc.2026.110539)
 
