@@ -140,6 +140,8 @@
 
 * **[Nat. Biomed. Eng. 2026]** Iontronic tip-sensing guidewires, [website](https://doi.org/10.1038/s41551-025-01548-9)
 
+* **[IJCARS 2026]** Contactless robotic system for linear catheter advancement using magnetic actuation, [website](https://doi.org/10.1007/s11548-026-03751-8)
+
 * **[CVIR Endovascular 2026]** Portable endovascular disposable robotic assistant (PEDRA) for image-guided peripheral endovascular interventions: technical feasibility, safety, and future implications, [website](https://doi.org/10.1186/s42155-026-00789-2)
 
 * **[Arxiv 2026.11]** Remote Teleoperation of Endovascular Robots: A Network Emulation Framework for Systematic Performance Evaluation, [website](https://arxiv.org/abs/2611.24280)
@@ -168,7 +170,7 @@
 
 * **[Science Advances 2025]** A magnetically actuated microcatheter with soft rotatable tip for enhanced endovascular access and treatment efficiency, [website](https://doi.org/10.1126/sciadv.adv1682)
 
-* **[Nat. Comm. 2025]** Magnetically controlled microrobotic system for programmable stiffness tuning and active steering of microcatheters, [website](https://www.nature.com/articles/s41467-025-67638-z)
+* **[Nat. Comm. 2026]** Magnetically controlled microrobotic system for programmable stiffness tuning and active steering of microcatheters, [website](https://www.nature.com/articles/s41467-025-67638-z)
 
 * **[Science Advances 2026]** Optoacoustically augmented magnetic guidewire for radiation-free minimally invasive therapies, [website](https://doi.org/10.1126/sciadv.aea0201)
 
@@ -227,6 +229,8 @@
 * **[Arxiv 2026.8]** Contrast-Free Autonomous Navigation of Untethered Endovascular Microrobots Using Single-Plane Fluoroscopy, [website](https://arxiv.org/abs/2608.30220)
 
 * **[Mater. Today Bio 2026]** A magnetic nanorobot with guided aggregation and thrombin-triggered coagulation for endovascular embolization, [website](https://doi.org/10.1016/j.mtbio.2026.103596)
+
+* **[Micromachines 2026]** Magnetically Actuated Hydrogel-Based Microrobotic Structures with X-Ray Visibility for Targeted Drug Delivery in Vascular Environments, [website](https://doi.org/10.3390/mi17101120)
 
 * **[MethodsX 2026]** Non-survival rat endovascular testbed for early-stage evaluation of untethered magnetic microrobots, [website](https://www.sciencedirect.com/science/article/pii/S221501612600124X)
 
@@ -423,6 +427,8 @@
 
 * **[MICCAI 2026]** Weakly-Supervised Coronary Artery Segmentation from DSA Sequence via Motion-Aware Modeling, [website](https://papers.miccai.org/miccai-2026/1153-Paper0033.html)
 
+* **[Arxiv 2026.10]** Temporal Diffusion Bridge Model for Vessel Extraction Using Physics-informed Synthetic Data, [website](https://arxiv.org/abs/2610.14105)
+
 * **[Front. Radiol. 2026]** Topology-preserving coronary vessel segmentation in X-ray angiography using ResNet50-MASAG-UNet, [website](https://doi.org/10.3389/fradi.2026.1949450)
 
 ## 6.4 2D–3D Registration and Multi-View Matching - 二维–三维配准与多视角匹配
@@ -435,11 +441,15 @@
 
 * **[IJCARS 2023]** Automated image fusion during endovascular aneurysm repair: a feasibility and accuracy study, [website](https://doi.org/10.1007/s11548-023-02832-2)
 
-* **[CVPR 2024]** Intraoperative 2D/3D Image Registration via Differentiable X-ray Rendering, [website](https://openaccess.thecvf.com/content/CVPR2024/html/Gopalakrishnan_Intraoperative_2D3D_Image_Registration_via_Differentiable_X-ray_Rendering_CVPR_2024_paper.html)
-
 * **[TMI 2024]** 3D/2D Vessel Registration Based on Monte Carlo Tree Search and Manifold Regularization, [website](https://doi.org/10.1109/TMI.2023.3347896)
 
+* **[CVPR 2024]** Intraoperative 2D/3D Image Registration via Differentiable X-ray Rendering, [website](https://openaccess.thecvf.com/content/CVPR2024/html/Gopalakrishnan_Intraoperative_2D3D_Image_Registration_via_Differentiable_X-ray_Rendering_CVPR_2024_paper.html)
+
+* **[Eur. Radiol. Exp. 2024]** Vessel-based CTA-image to spatial anatomy registration using tracked catheter position data: preclinical evaluation of in vivo accuracy, [website](https://doi.org/10.1186/s41747-024-00499-1)
+
 * **[IJCARS 2025]** Improving automatic cerebral 3D-2D CTA-DSA registration, [website](https://doi.org/10.1007/s11548-025-03412-2)
+
+* **[IJCARS 2025]** Spatiotemporally constrained 3D reconstruction from biplanar digital subtraction angiography, [website](https://doi.org/10.1007/s11548-025-03427-9)
 
 * **[MICCAI 2026]** Anatomy-Grounded Synthetic Coronary Angiography for Geometry-Informed Multi-View Matching, [website](https://papers.miccai.org/miccai-2026/0059-Paper6167.html)
 
