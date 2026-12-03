@@ -303,6 +303,8 @@
 
 * **[TBME 2026]** Autonomous Patient-Specific Geometry-Aware Planning and Control Framework for Robotic Transcatheter Tricuspid Valve Intervention, [website](https://doi.org/10.1109/TBME.2026.3725663)
 
+* **[RAL 2026]** Autonomous Robotic Occluder Deployment With FBG Force Based Assessment in Left Atrial Appendage Closure, [website](https://doi.org/10.1109/LRA.2026.3706927)
+
 * **[J. Robot. Surg. 2026]** A robotic simulation platform for fluoroscopy-guided catheter navigation in transcatheter tricuspid valve intervention: system development and proof-of-concept applications, [website](https://doi.org/10.1007/s11701-026-03852-1)
 
 * **[TASE 2026.9]** Perception-Guided Endovascular Navigation via Fuzzy Pose Correction and Short-Horizon Diffusion Policy Learning With In-Vivo Validation, [website](https://ieeexplore.ieee.org/abstract/document/11707691)
@@ -385,11 +387,15 @@
 
 * **[MLHC 2026]** Scaling up fine-grained intracranial vessel annotations in computed tomography angiography, [website](https://proceedings.mlr.press/v340/lin26a.html)
 
+* **[Arxiv 2026.8]** ImageCAS-X: a dataset and benchmark for coronary artery segmentation and centerline extraction in coronary CT angiography, [website](https://arxiv.org/abs/2608.30404), [dataset](https://zenodo.org/records/21887809)
+
 * **[MICCAI 2026]** Robust automatic brain vessel segmentation in 3D CTA scans using dynamic 4D-CTA data, [website](https://doi.org/10.1007/978-3-032-38085-2_43)
 
 * **[Arxiv 2026.11]** Beyond Segmentation: Enriching ImageCAS with Coronary Ostia Landmarks, Rooted Centerline Graphs, and Open-Weight Localization Models, [website](https://arxiv.org/abs/2611.09714)
 
 * **[J. Imaging Inform. Med. 2026]** Fully Automated Segmentation of Chronic Total Occlusion Lesions on Coronary CT Angiography Using Deep Learning, [website](https://doi.org/10.1007/s10278-026-02503-z)
+
+* **[Arxiv 2026.11]** An Automated Framework Integrating Deep Learning and Anatomical Reasoning for Cardiac Phenotyping From CCTA, [website](https://arxiv.org/abs/2611.32114)
 
 ### DSA / X-Ray Angiography - 数字减影与 X 线血管造影
 
@@ -413,13 +419,17 @@
 
 * **[Arxiv 2026.1]** Few-Shot Video Object Segmentation in X-Ray Angiography Using Local Matching and Spatio-Temporal Consistency Loss, [website](https://arxiv.org/abs/2601.00988)
 
-* **[AAAI 2026]** VasoMIM: Vascular Anatomy-Aware Masked Image Modeling for Vessel Segmentation, [website](https://ojs.aaai.org/index.php/AAAI/article/view/42503)
+* **[Med. Phys. 2026]** Iterative joint learning integrating temporal and geometric information for vessel segmentation in X-ray coronary angiography, [website](https://doi.org/10.1002/mp.70317)
+
+* **[Arxiv 2026.3]** Uncertainty-Aware Concept and Motion Segmentation for Semi-Supervised Angiography Videos, [website](https://arxiv.org/abs/2603.00881)
 
 * **[JBHI 2026]** Self-Supervised X-Ray Coronary Angiography Segmentation with Vessel-Aware Synthesis Learning, [website](https://doi.org/10.1109/JBHI.2026.3685986)
 
 * **[Sci. Rep. 2026]** Wavelet-enhanced spatiotemporal connectivity-preserving network for intracranial artery segmentation in DSA sequences, [website](https://doi.org/10.1038/s41598-026-51440-y)
 
 * **[Med. Image Anal. 2026]** VCC-DSA: A novel vascular consistency constrained DSA imaging model for motion artifact suppression, [website](https://doi.org/10.1016/j.media.2026.104070)
+
+* **[Eur. Heart J. Digit. Health 2026]** The current state of artificial intelligence-based invasive coronary angiography image analysis: a systematic review, [website](https://doi.org/10.1093/ehjdh/ztag110)
 
 * **[Biomed. Signal Process. Control 2026]** MSA-UNet3+: Multi-Scale Attention UNet3+ with New Supervised Prototypical Contrastive Loss for Coronary DSA Image Segmentation, [website](https://doi.org/10.1016/j.bspc.2026.110539)
 
@@ -430,6 +440,10 @@
 * **[Arxiv 2026.10]** Temporal Diffusion Bridge Model for Vessel Extraction Using Physics-informed Synthetic Data, [website](https://arxiv.org/abs/2610.14105)
 
 * **[Front. Radiol. 2026]** Topology-preserving coronary vessel segmentation in X-ray angiography using ResNet50-MASAG-UNet, [website](https://doi.org/10.3389/fradi.2026.1949450)
+
+* **[TBME 2026]** Vascular Anatomy-Aware Self-Supervised Pre-Training for X-Ray Angiogram Analysis, [website](https://doi.org/10.1109/TBME.2026.3745895), [AAAI 2026 conference version](https://ojs.aaai.org/index.php/AAAI/article/view/42503), [dataset](https://huggingface.co/datasets/waha2000huang/XA-170K)
+
+* **[Arxiv 2026.10]** Self-training for cross-centre coronary vessel segmentation in X-ray angiography using pre-contrast frame subtraction, [website](https://arxiv.org/abs/2610.40302)
 
 ## 6.4 2D–3D Registration and Multi-View Matching - 二维–三维配准与多视角匹配
 
@@ -458,6 +472,8 @@
 * **[Nature 2026]** Rapid patient-specific neural networks for X-ray to volume registration, [website](https://doi.org/10.1038/s41586-026-11045-x)
 
 * **[Med. Image Anal. 2026]** Two-stage robust 3D CTA–2D DSA alignment via vascular-aware rigid and pyramid-based hierarchical non-rigid registration, [website](https://www.sciencedirect.com/science/article/pii/S1361841526002197)
+
+* **[Arxiv 2026.11]** Every IVUS Frame in Its Place: A Zero-Install Browser Tool for Registering Intravascular Ultrasound to the Coronary Angiogram, and a Path to Angiography-Only Plaque Imaging, [website](https://arxiv.org/abs/2611.28089)
 
 <section id="Contributors"></section>
 
