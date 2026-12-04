@@ -170,6 +170,10 @@
 
 * **[Science Advances 2025]** A magnetically actuated microcatheter with soft rotatable tip for enhanced endovascular access and treatment efficiency, [website](https://doi.org/10.1126/sciadv.adv1682)
 
+* **[J. Vasc. Surg. Cases Innov. Tech. 2025]** In vitro renal artery stenting using a steerable guide wire navigated by a mobile electromagnetic field, [website](https://doi.org/10.1016/j.jvscit.2025.101842)
+
+* **[IROS 2025]** Magnetically Actuated Steerable Catheter with Redundant DoF for Cardiovascular Interventions, [website](https://doi.org/10.1109/IROS60139.2025.11245860)
+
 * **[Nat. Comm. 2026]** Magnetically controlled microrobotic system for programmable stiffness tuning and active steering of microcatheters, [website](https://www.nature.com/articles/s41467-025-67638-z)
 
 * **[Science Advances 2026]** Optoacoustically augmented magnetic guidewire for radiation-free minimally invasive therapies, [website](https://doi.org/10.1126/sciadv.aea0201)
@@ -200,9 +204,13 @@
 
 * **[Science Advances 2021]** Ultrasound Doppler-guided real-time navigation of a magnetic microswarm for active endovascular delivery, [website](https://doi.org/10.1126/sciadv.abe5914)
 
+* **[ACS Nano 2022]** Real-Time Ultrasound Doppler Tracking and Autonomous Navigation of a Miniature Helical Robot for Accelerating Thrombolysis in Dynamic Blood Flow, [website](https://doi.org/10.1021/acsnano.1c07830)
+
 * **[Adv. Intell. Syst. 2022]** Mobile Ultrasound Tracking and Magnetic Control for Long-Distance Endovascular Navigation of Untethered Miniature Robots against Pulsatile Flow, [website](https://doi.org/10.1002/aisy.202100144)
 
 * **[Nat. Comm. 2022]** Adaptive wireless millirobotic locomotion into distal vasculature, [website](https://www.nature.com/articles/s41467-022-32059-9)
+
+* **[Micromachines 2023]** Identification of the Position of a Tethered Delivery Catheter to Retrieve an Untethered Magnetic Robot in a Vascular Environment, [website](https://doi.org/10.3390/mi14040724)
 
 * **[Science Advances 2023]** Swarming magnetic nanorobots bio-interfaced by heparinoid-polymer brushes for in vivo safe synergistic thrombolysis, [website](https://doi.org/10.1126/sciadv.adk7251)
 
@@ -222,6 +230,8 @@
 
 * **[Science Advances 2026]** Systemic-to-local nanorobot thrombolysis, [website](https://doi.org/10.1126/sciadv.aed9464)
 
+* **[MethodsX 2026]** Non-survival rat endovascular testbed for early-stage evaluation of untethered magnetic microrobots, [website](https://www.sciencedirect.com/science/article/pii/S221501612600124X)
+
 * **[Microsyst. Nanoeng. 2026]** Ultrasound-guided closed-loop control of magnetic hydrogel microrobots with adaptive gait switching, [website](https://doi.org/10.1038/s41378-026-01372-4)
 
 * **[Nat. Biomed. Eng. 2026]** A miniature endovascular soft robot for active blood flow regulation in occluded vessels, [website](https://doi.org/10.1038/s41551-026-01771-y)
@@ -231,8 +241,6 @@
 * **[Mater. Today Bio 2026]** A magnetic nanorobot with guided aggregation and thrombin-triggered coagulation for endovascular embolization, [website](https://doi.org/10.1016/j.mtbio.2026.103596)
 
 * **[Micromachines 2026]** Magnetically Actuated Hydrogel-Based Microrobotic Structures with X-Ray Visibility for Targeted Drug Delivery in Vascular Environments, [website](https://doi.org/10.3390/mi17101120)
-
-* **[MethodsX 2026]** Non-survival rat endovascular testbed for early-stage evaluation of untethered magnetic microrobots, [website](https://www.sciencedirect.com/science/article/pii/S221501612600124X)
 
 * **[Small Methods 2026]** Design and Navigation of Magnetic Micro/Nanorobotic Swarms in Complex Endovascular Networks: From Swarm Dynamics to Targeted Therapeutics, [website](https://doi.org/10.1002/smtd.71185)
 
@@ -371,6 +379,8 @@
 
 * **[Scientific Reports 2026]** Innovative electromagnetic catheter tracking using giant magnetoresistive sensors and field-free-point method, [website](https://doi.org/10.1038/s41598-026-79168-9)
 
+* **[Arxiv 2026.12]** A Vision Model for Localisation and Motion Prediction in Autonomous Guidewire Navigation, [website](https://arxiv.org/abs/2612.01074)
+
 ## 6.3 Vascular Anatomy Segmentation and Centerlines - 血管解剖分割与中心线提取
 
 ### CTA / CCTA - CT 血管成像
@@ -460,6 +470,8 @@
 * **[CVPR 2024]** Intraoperative 2D/3D Image Registration via Differentiable X-ray Rendering, [website](https://openaccess.thecvf.com/content/CVPR2024/html/Gopalakrishnan_Intraoperative_2D3D_Image_Registration_via_Differentiable_X-ray_Rendering_CVPR_2024_paper.html)
 
 * **[Eur. Radiol. Exp. 2024]** Vessel-based CTA-image to spatial anatomy registration using tracked catheter position data: preclinical evaluation of in vivo accuracy, [website](https://doi.org/10.1186/s41747-024-00499-1)
+
+* **[TMI 2025]** Morphology-Based Non-Rigid Registration of Coronary Computed Tomography and Intravascular Images Through Virtual Catheter Path Optimization, [website](https://doi.org/10.1109/TMI.2024.3474053)
 
 * **[IJCARS 2025]** Improving automatic cerebral 3D-2D CTA-DSA registration, [website](https://doi.org/10.1007/s11548-025-03412-2)
 
