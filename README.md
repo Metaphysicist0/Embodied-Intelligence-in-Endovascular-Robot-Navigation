@@ -138,6 +138,8 @@
 
 * **[Ann. Biomed. Eng. 2026.7]** Haptic Portable Robotic Device for Automated Guidewire or Catheter Navigation in Endovascular Procedures, [website](https://doi.org/10.1007/s10439-026-04315-2)
 
+* **[TIM 2026]** Sensorless Estimation of Distributed Contact Forces for Interventional Guidewires Using a Planar Elastic Rod Model, [website](https://doi.org/10.1109/TIM.2026.3723488)
+
 * **[Nat. Biomed. Eng. 2026]** Iontronic tip-sensing guidewires, [website](https://doi.org/10.1038/s41551-025-01548-9)
 
 * **[IJCARS 2026]** Contactless robotic system for linear catheter advancement using magnetic actuation, [website](https://doi.org/10.1007/s11548-026-03751-8)
@@ -178,6 +180,8 @@
 
 * **[Science Advances 2026]** Optoacoustically augmented magnetic guidewire for radiation-free minimally invasive therapies, [website](https://doi.org/10.1126/sciadv.aea0201)
 
+* **[RAL 2026]** Design and Actuation of a Multipole Ring Magnet for Navigating Endovascular Magnetic Instruments, [website](https://doi.org/10.1109/LRA.2025.3648609)
+
 * **[TIM 2026]** Intravascular Ultrasound Robot Based on a Permanent Magnet System: Magnetic-Actuated Imaging and Magnetic Localization Navigation, [website](https://doi.org/10.1109/TIM.2026.3670533)
 
 * **[SmartBot 2026]** Design and Control of a Dual-Coil Magnetic Guidewire for Smooth and Adaptive Curvature Steering in Vascular Intervention, [website](https://doi.org/10.1002/smb2.70025)
@@ -185,6 +189,8 @@
 * **[TMech 2026]** An Attraction-Repulsion Dual-Mode Magnetically Actuated Guidewire for Superselective Navigation in Endovascular Intervention, [website](https://doi.org/10.1109/TMECH.2026.3695292)
 
 * **[Adv. Healthcare Mater. 2026]** Magnetic Control of Intravascular Collaborative Robotic (Cobot) Guidewire: Neurovascular Intervention Studies in Phantom and Swine Models, [website](https://doi.org/10.1002/adhm.71365)
+
+* **[CIS-RAM 2026]** Uncertainty-Resilient Fuzzy Reinforcement Learning for Autonomous Endovascular Navigation of Magnetic Vascular Catheter Robots, [website](https://doi.org/10.1109/CIS-RAM71614.2026.11668487)
 
 * **[J. Vasc. Surg. Cases Innov. Tech. 2026]** In vitro fenestrated endovascular aortic repair deployment and cannulation using an electromagnetically steerable guide wire, [website](https://doi.org/10.1016/j.jvscit.2026.102301)
 
@@ -227,6 +233,10 @@
 * **[Science 2025]** Clinically ready magnetic microrobots for targeted therapies, [website](https://pubmed.ncbi.nlm.nih.gov/41231973/)
 
 * **[Bioact. Mater. 2026]** Cocklebur-inspired magnetic nanomotors for targeted thrombus therapy, [website](https://doi.org/10.1016/j.bioactmat.2025.09.029)
+
+* **[Biomed. Microdevices 2026]** Magnetically-guided, stimuli-responsive microdevices for endovascular therapy, [website](https://doi.org/10.1007/s10544-026-00791-4)
+
+* **[Adv. Funct. Mater. 2026]** Physiologically Adaptive Soft Millirobot for Atraumatic Endovascular Therapy, [website](https://doi.org/10.1002/adfm.202531400)
 
 * **[Science Advances 2026]** Systemic-to-local nanorobot thrombolysis, [website](https://doi.org/10.1126/sciadv.aed9464)
 
@@ -370,6 +380,8 @@
 * **[IJCARS 2026]** Catheter detection and segmentation in X-ray images via multi-task learning, [website](https://doi.org/10.1007/s11548-025-03461-7)
 
 * **[IJCARS 2026]** Toward real-time autonomous navigation: transformer-based catheter tip tracking in fluoroscopy, [website](https://doi.org/10.1007/s11548-026-03647-7)
+
+* **[ICMA 2026]** A Multi-Scale U-Net for Guidewire Segmentation in Vascular Interventional Images, [website](https://doi.org/10.1109/ICMA69663.2026.11647488)
 
 * **[J. Imaging Inform. Med. 2026]** A Temporal-Consistency Segmentation-Inpainting Virtual Subtraction for Roadmap Imaging, [website](https://doi.org/10.1007/s10278-026-02211-8)
 
