@@ -150,6 +150,8 @@
 
 * **[IJMRCAS 2026]** A Novel Hybrid Gripper for Endovascular Interventions Using Collaborative Robotic Arms, [website](https://doi.org/10.1002/rcs.70253)
 
+* **[npj Biomed. Innov. 2026]** Handheld-controlled multi-directional bending guidewire prototype for endovascular navigation, [website](https://doi.org/10.1038/s44385-026-00116-3)
+
 ## 4.1 Magnetic Guidewires and Catheters - 磁控导丝与导管
 
 * **[Catheter. Cardiovasc. Interv. 2008]** A randomized comparison of the magnetic navigation system versus conventional percutaneous coronary intervention, [website](https://doi.org/10.1002/ccd.21674)
@@ -243,6 +245,10 @@
 * **[MethodsX 2026]** Non-survival rat endovascular testbed for early-stage evaluation of untethered magnetic microrobots, [website](https://www.sciencedirect.com/science/article/pii/S221501612600124X)
 
 * **[Microsyst. Nanoeng. 2026]** Ultrasound-guided closed-loop control of magnetic hydrogel microrobots with adaptive gait switching, [website](https://doi.org/10.1038/s41378-026-01372-4)
+
+* **[ACS Nano 2026]** Design and Applications of Magnetically Actuated Microrobots in Endovascular Embolization, [website](https://doi.org/10.1021/acsnano.6c04864)
+
+* **[BioRob 2026]** Dissolvable Sugar-Based Untethered Magnetic Robots Enabling X-Ray-Guided Navigation in Three-Dimensional Vascular Environments, [website](https://doi.org/10.1109/BioRob66782.2026.11681638)
 
 * **[Nat. Biomed. Eng. 2026]** A miniature endovascular soft robot for active blood flow regulation in occluded vessels, [website](https://doi.org/10.1038/s41551-026-01771-y)
 
@@ -375,6 +381,8 @@
 
 * **[Comput. Med. Imaging Graph. 2025]** Lightweight wavelet convolutional network for guidewire segmentation, [website](https://doi.org/10.1016/j.compmedimag.2025.102618)
 
+* **[IROS 2025]** Real-Time 3D Guidewire Reconstruction from Intraoperative DSA Images for Robot-Assisted Endovascular Interventions, [website](https://doi.org/10.1109/IROS60139.2025.11246843)
+
 * **[Comput. Methods Programs Biomed. 2025]** MitraClip device automated localization in 3D transesophageal echocardiography via deep learning, [website](https://doi.org/10.1016/j.cmpb.2025.109083)
 
 * **[IJCARS 2026]** Catheter detection and segmentation in X-ray images via multi-task learning, [website](https://doi.org/10.1007/s11548-025-03461-7)
@@ -459,9 +467,13 @@
 
 * **[MICCAI 2026]** Weakly-Supervised Coronary Artery Segmentation from DSA Sequence via Motion-Aware Modeling, [website](https://papers.miccai.org/miccai-2026/1153-Paper0033.html)
 
+* **[JBHI 2026]** Point-Supervised Coronary Semantic Segmentation in X-Ray Angiographic Images, [website](https://doi.org/10.1109/JBHI.2026.3670247)
+
 * **[Arxiv 2026.10]** Temporal Diffusion Bridge Model for Vessel Extraction Using Physics-informed Synthetic Data, [website](https://arxiv.org/abs/2610.14105)
 
 * **[Front. Radiol. 2026]** Topology-preserving coronary vessel segmentation in X-ray angiography using ResNet50-MASAG-UNet, [website](https://doi.org/10.3389/fradi.2026.1949450)
+
+* **[Bioengineering 2026]** DCD-VMUNet: A Dynamic Multi-Scale and Geometry-Aware Network for Coronary Vessel and Stenosis Segmentation in X-Ray Angiography, [website](https://doi.org/10.3390/bioengineering13101111)
 
 * **[TBME 2026]** Vascular Anatomy-Aware Self-Supervised Pre-Training for X-Ray Angiogram Analysis, [website](https://doi.org/10.1109/TBME.2026.3745895), [AAAI 2026 conference version](https://ojs.aaai.org/index.php/AAAI/article/view/42503), [dataset](https://huggingface.co/datasets/waha2000huang/XA-170K)
 
