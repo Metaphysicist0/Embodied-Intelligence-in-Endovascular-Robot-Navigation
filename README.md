@@ -148,6 +148,8 @@
 
 * **[Arxiv 2026.11]** Remote Teleoperation of Endovascular Robots: A Network Emulation Framework for Systematic Performance Evaluation, [website](https://arxiv.org/abs/2611.24280)
 
+* **[Adv. Healthcare Mater. 2026]** Magnetically Guided Swelling Hydrogel Coils for Adaptive Embolization of Irregular Aneurysms, [website](https://doi.org/10.1002/adhm.72016)
+
 * **[IJMRCAS 2026]** A Novel Hybrid Gripper for Endovascular Interventions Using Collaborative Robotic Arms, [website](https://doi.org/10.1002/rcs.70253)
 
 * **[npj Biomed. Innov. 2026]** Handheld-controlled multi-directional bending guidewire prototype for endovascular navigation, [website](https://doi.org/10.1038/s44385-026-00116-3)
@@ -202,6 +204,8 @@
 
 * **[AJNR 2026]** Robotic Intracranial Navigation Using a Magnetically Steerable Guidewire: In Vitro Feasibility Study and Comparison of Performance with Standard Devices for Stroke Treatment, [website](https://doi.org/10.3174/ajnr.A9361)
 
+* **[Soft Robotics 2026]** A Soft Magnetic Jamming Method Enabling Variable Stiffness and Active Steering for Robotic Catheter, [website](https://doi.org/10.1177/21695172261459211)
+
 * **[Sens. Actuators A Phys. 2026]** A magnetically actuated catheter robot integrating forward- and side-looking intravascular ultrasound, [website](https://doi.org/10.1016/j.sna.2026.118396)
 
 ## 4.2 Untethered Magnetic Milli-, Micro- and Nanorobots - 无缆磁驱毫米与微纳机器人
@@ -235,6 +239,8 @@
 * **[Science 2025]** Clinically ready magnetic microrobots for targeted therapies, [website](https://pubmed.ncbi.nlm.nih.gov/41231973/)
 
 * **[Bioact. Mater. 2026]** Cocklebur-inspired magnetic nanomotors for targeted thrombus therapy, [website](https://doi.org/10.1016/j.bioactmat.2025.09.029)
+
+* **[Macromol. Biosci. 2026]** Thrombus Removal with Magnetically Actuated Micro-Transformers, [website](https://doi.org/10.1002/mabi.202500652)
 
 * **[Biomed. Microdevices 2026]** Magnetically-guided, stimuli-responsive microdevices for endovascular therapy, [website](https://doi.org/10.1007/s10544-026-00791-4)
 
