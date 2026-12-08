@@ -154,6 +154,8 @@
 
 * **[npj Biomed. Innov. 2026]** Handheld-controlled multi-directional bending guidewire prototype for endovascular navigation, [website](https://doi.org/10.1038/s44385-026-00116-3)
 
+* **[Cardiovasc. Eng. Technol. 2026]** What Determines the Three-Dimensional Trajectory of Chronic Total Occlusion (CTO) Guidewires? An Engineering Study of the Principles of CTO-guidewire Control, [website](https://doi.org/10.1007/s13239-026-00858-6)
+
 ## 4.1 Magnetic Guidewires and Catheters - 磁控导丝与导管
 
 * **[Catheter. Cardiovasc. Interv. 2008]** A randomized comparison of the magnetic navigation system versus conventional percutaneous coronary intervention, [website](https://doi.org/10.1002/ccd.21674)
@@ -319,6 +321,8 @@
 
 * **[TMech 2026]** Compact Design and Image-Space Pose Control of a Robot for Tendon-Driven Concentric Catheters in Mitral Repair Interventions, [website](https://doi.org/10.1109/TMECH.2025.3602061)
 
+* **[RAL 2026]** Toward AI Autonomous Navigation for Mechanical Thrombectomy Using Hierarchical Modular Multi-Agent Reinforcement Learning (HM-MARL), [website](https://ieeexplore.ieee.org/abstract/document/11395986)
+
 * **[TMech 2026]** Robotic Steerable Sheath for Left Atrial Appendage Occlusion, [website](https://doi.org/10.1109/TMECH.2026.3689692)
 
 * **[ICRA 2026]** Vision-Based Reasoning with Topology-Encoded Graphs for Anatomical Path Disambiguation in Robot-Assisted Endovascular Navigation, [website](https://doi.org/10.1109/ICRA57385.2026.11697225)
@@ -326,6 +330,8 @@
 * **[Arxiv 2026.6]** Vision-Language Procedural Reasoning for Context-Aware Reward Modeling of Robotic Endovascular Guidewire Navigation, [website](https://arxiv.org/abs/2606.30698)
 
 * **[ICRA 2026]** Sample-Efficient Learning with Online Expert Correction for Autonomous Catheter Steering in Endovascular Bifurcation Navigation, [website](https://ieeexplore.ieee.org/abstract/document/11696341)
+
+* **[Inf. Fusion 2026]** A hierarchical information policy fusion framework with multimodal large language models for autonomous guidewire navigation in endovascular procedures, [website](https://www.sciencedirect.com/science/article/pii/S1566253525011777)
 
 * **[Arxiv 2026.7]** Learning Expert Strategy for Autonomous Robotic Endovascular Intervention via Decoupled Procedural Execution, [website](https://arxiv.org/abs/2607.00066)
 
@@ -335,9 +341,13 @@
 
 * **[RAL 2026]** Autonomous Robotic Occluder Deployment With FBG Force Based Assessment in Left Atrial Appendage Closure, [website](https://doi.org/10.1109/LRA.2026.3706927)
 
+* **[Bioengineering 2026]** AI-Driven Robotic PCI: A Perception-to-Action Framework for Coronary Guidewire Control, [website](https://www.mdpi.com/2306-5354/13/8/848)
+
 * **[J. Robot. Surg. 2026]** A robotic simulation platform for fluoroscopy-guided catheter navigation in transcatheter tricuspid valve intervention: system development and proof-of-concept applications, [website](https://doi.org/10.1007/s11701-026-03852-1)
 
 * **[TASE 2026.9]** Perception-Guided Endovascular Navigation via Fuzzy Pose Correction and Short-Horizon Diffusion Policy Learning With In-Vivo Validation, [website](https://ieeexplore.ieee.org/abstract/document/11707691)
+
+* **[MICCAI 2026]** CAG-WM: A Synthetic-Data-Driven Coronary World Model for Autonomous Guidewire Navigation, [website](https://doi.org/10.1007/978-3-032-38236-8_11)
 
 * **[Arxiv 2026.10]** A 2D Image Feedback-Based Autonomous Endovascular Navigation Method: A Perception and Control Framework, [website](https://arxiv.org/abs/2610.21481)
 
@@ -348,12 +358,6 @@
 * **[Arxiv 2026.11]** Clinician-AI Collaboration in Endovascular Neurointerventions: In-Vitro User Study of Copilot Assistance Modes for Robotic Navigation Across the Autonomy Spectrum, [website](https://arxiv.org/abs/2611.03446)
 
 * **[Arxiv 2026.11]** A Prior Knowledge-Based Deep Reinforcement Learning Method Enhancing Autonomous Guidewire Navigation Training Effect for Endovascular Surgeries, [website](https://arxiv.org/abs/2611.37128)
-
-* **[RAL 2026]** Toward AI Autonomous Navigation for Mechanical Thrombectomy Using Hierarchical Modular Multi-Agent Reinforcement Learning (HM-MARL), [website](https://ieeexplore.ieee.org/abstract/document/11395986)
-
-* **[Inf. Fusion 2026]** A hierarchical information policy fusion framework with multimodal large language models for autonomous guidewire navigation in endovascular procedures, [website](https://www.sciencedirect.com/science/article/pii/S1566253525011777)
-
-* **[Bioengineering 2026]** AI-Driven Robotic PCI: A Perception-to-Action Framework for Coronary Guidewire Control, [website](https://www.mdpi.com/2306-5354/13/8/848)
 
 * **[RBME 2026]** Advancing Embodied Intelligence in Robotic-Assisted Endovascular Procedures: A Systematic Review of AI Solutions, [website](https://doi.org/10.1109/RBME.2025.3641383)
 
@@ -484,6 +488,8 @@
 * **[TBME 2026]** Vascular Anatomy-Aware Self-Supervised Pre-Training for X-Ray Angiogram Analysis, [website](https://doi.org/10.1109/TBME.2026.3745895), [AAAI 2026 conference version](https://ojs.aaai.org/index.php/AAAI/article/view/42503), [dataset](https://huggingface.co/datasets/waha2000huang/XA-170K)
 
 * **[Arxiv 2026.10]** Self-training for cross-centre coronary vessel segmentation in X-ray angiography using pre-contrast frame subtraction, [website](https://arxiv.org/abs/2610.40302)
+
+* **[J. Imaging Inform. Med. 2026]** HTC-SGA Former: A Hybrid Transformer-CNN Network with Self-Guided Attention and a New Boundary-Weighted Adaptive Loss for Coronary DSA Vessel Segmentation, [website](https://doi.org/10.1007/s10278-026-02553-3)
 
 ## 6.4 2D–3D Registration and Multi-View Matching - 二维–三维配准与多视角匹配
 
