@@ -182,6 +182,8 @@
 
 * **[IROS 2025]** Magnetically Actuated Steerable Catheter with Redundant DoF for Cardiovascular Interventions, [website](https://doi.org/10.1109/IROS60139.2025.11245860)
 
+* **[TASE 2025]** An Ultrasound-Guided Real-Time Automatic Navigation Framework for Magnetic Guidewire Robots to Improve Interventional Surgery, [website](https://doi.org/10.1109/TASE.2025.3615271)
+
 * **[Nat. Comm. 2026]** Magnetically controlled microrobotic system for programmable stiffness tuning and active steering of microcatheters, [website](https://www.nature.com/articles/s41467-025-67638-z)
 
 * **[Science Advances 2026]** Optoacoustically augmented magnetic guidewire for radiation-free minimally invasive therapies, [website](https://doi.org/10.1126/sciadv.aea0201)
@@ -303,7 +305,7 @@
 
 * **[ICRA 2025]** VascularPilot3D: Toward a 3D Fully Autonomous Navigation for Endovascular Robotics, [website](https://ieeexplore.ieee.org/abstract/document/11127370)
 
-* **[ICRA 2025]** Sim4EndoR: A Reinforcement Learning Centered Simulation Platform for Task Automation of Endovascular Robotics, [website](https://arxiv.org/abs/2504.05330)
+* **[ICRA 2025]** Sim4EndoR: A Reinforcement Learning Centered Simulation Platform for Task Automation of Endovascular Robotics, [website](https://doi.org/10.1109/ICRA55743.2025.11128596), [arXiv](https://arxiv.org/abs/2504.05330)
 
 * **[IROS 2025]** SplineFormer: An Explainable Transformer Network for Autonomous Endovascular Navigation, [website](https://doi.org/10.1109/IROS60139.2025.11246898)
 
@@ -312,6 +314,8 @@
 * **[TMRB 2025]** Experience-Based Fuzzy Logic Framework for Robot-Assisted Endovascular Intervention, [website](https://ieeexplore.ieee.org/abstract/document/11145181)
 
 * **[Comput. Biol. Med. 2025]** Learning-Based Autonomous Navigation, Benchmark Environments and Simulation Framework for Endovascular Interventions, [website](https://doi.org/10.1016/j.compbiomed.2025.110844)
+
+* **[IJCARS 2025]** A simulation environment for robot-assisted endovascular interventions, [website](https://doi.org/10.1007/s11548-025-03458-2)
 
 * **[MedComm 2025]** Unleashing the Potential: First-in-Human Evaluation of Automatic Robotic-Assisted Endovascular Aortic Repair for Standardized Therapies, [website](https://doi.org/10.1002/mco2.70489)
 
@@ -332,6 +336,8 @@
 * **[ICRA 2026]** Sample-Efficient Learning with Online Expert Correction for Autonomous Catheter Steering in Endovascular Bifurcation Navigation, [website](https://ieeexplore.ieee.org/abstract/document/11696341)
 
 * **[Inf. Fusion 2026]** A hierarchical information policy fusion framework with multimodal large language models for autonomous guidewire navigation in endovascular procedures, [website](https://www.sciencedirect.com/science/article/pii/S1566253525011777)
+
+* **[IJCARS 2026]** Catheter monitoring in intelligent endovascular navigation systems: interactive simulations and mixed reality for enhanced navigational awareness, [website](https://doi.org/10.1007/s11548-026-03731-y)
 
 * **[Arxiv 2026.7]** Learning Expert Strategy for Autonomous Robotic Endovascular Intervention via Decoupled Procedural Execution, [website](https://arxiv.org/abs/2607.00066)
 
