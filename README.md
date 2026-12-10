@@ -445,7 +445,13 @@
 
 ### DSA / X-Ray Angiography - 数字减影与 X 线血管造影
 
+* **[Sci. Rep. 2019]** Deep learning segmentation of major vessels in X-ray coronary angiography, [website](https://doi.org/10.1038/s41598-019-53254-7)
+
+* **[BMC Med. Imaging 2020]** Coronary artery segmentation in angiographic videos utilizing spatial-temporal information, [website](https://doi.org/10.1186/s12880-020-00509-9)
+
 * **[ICCV 2021]** Self-Supervised Vessel Segmentation via Adversarial Learning, [website](https://openaccess.thecvf.com/content/ICCV2021/html/Ma_Self-Supervised_Vessel_Segmentation_via_Adversarial_Learning_ICCV_2021_paper.html)
+
+* **[Int. J. Cardiovasc. Imaging 2023]** Coronary X-ray angiography segmentation using Artificial Intelligence: a multicentric validation study of a deep learning model, [website](https://doi.org/10.1007/s10554-023-02839-5)
 
 * **[Comput. Biol. Med. 2023]** Enhancing percutaneous coronary intervention with heuristic path planning and deep-learning-based vascular segmentation, [website](https://doi.org/10.1016/j.compbiomed.2023.107540)
 
@@ -496,6 +502,8 @@
 * **[Arxiv 2026.10]** Self-training for cross-centre coronary vessel segmentation in X-ray angiography using pre-contrast frame subtraction, [website](https://arxiv.org/abs/2610.40302)
 
 * **[J. Imaging Inform. Med. 2026]** HTC-SGA Former: A Hybrid Transformer-CNN Network with Self-Guided Attention and a New Boundary-Weighted Adaptive Loss for Coronary DSA Vessel Segmentation, [website](https://doi.org/10.1007/s10278-026-02553-3)
+
+* **[Arxiv 2026.12]** PIAD: Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers in X-ray Coronary Angiography Videos, [website](https://arxiv.org/abs/2612.04932), [code](https://github.com/bigOrange123456789/PIAD)
 
 ## 6.4 2D–3D Registration and Multi-View Matching - 二维–三维配准与多视角匹配
 
