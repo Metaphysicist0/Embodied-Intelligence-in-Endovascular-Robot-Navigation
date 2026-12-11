@@ -120,6 +120,8 @@
 
 * **[EClinicalMedicine 2019]** Long Distance Tele-Robotic-Assisted Percutaneous Coronary Intervention: A Report of First-in-Human Experience, [website](https://pmc.ncbi.nlm.nih.gov/articles/PMC6833466/)
 
+* **[RAL 2020]** Design, Modeling, and Control of a Coaxially Aligned Steerable (COAST) Guidewire Robot, [website](https://doi.org/10.1109/LRA.2020.3004782)
+
 * **[IJMRCAS 2022]** Guidewire simulation of endovascular intervention: A systematic review, [website](https://onlinelibrary.wiley.com/doi/abs/10.1002/rcs.2444) **导丝建模**
 
 * **[JACC Cardiovasc. Interv. 2024]** First-in-Man Experience of Robotic-Assisted Transcatheter Edge-to-Edge Repair With Pure Echo Guidance, [website](https://doi.org/10.1016/j.jcin.2024.03.022)
@@ -245,6 +247,8 @@
 * **[Bioact. Mater. 2026]** Cocklebur-inspired magnetic nanomotors for targeted thrombus therapy, [website](https://doi.org/10.1016/j.bioactmat.2025.09.029)
 
 * **[Macromol. Biosci. 2026]** Thrombus Removal with Magnetically Actuated Micro-Transformers, [website](https://doi.org/10.1002/mabi.202500652)
+
+* **[Adv. Mater. 2026]** Magnetic Milli-Spinner for Robotic Endovascular Surgery, [website](https://doi.org/10.1002/adma.202508180)
 
 * **[Biomed. Microdevices 2026]** Magnetically-guided, stimuli-responsive microdevices for endovascular therapy, [website](https://doi.org/10.1007/s10544-026-00791-4)
 
@@ -387,6 +391,8 @@
 
 ## 6.2 Device Detection, Segmentation and Tracking - 器械识别、分割与跟踪
 
+* **[Med. Phys. 2024]** Topology observing 3D device reconstruction from continuous-sweep limited angle fluoroscopy, [website](https://doi.org/10.1002/mp.16954)
+
 * **[Arxiv 2024.8]** CathAction: A Benchmark for Endovascular Intervention Understanding, [website](https://arxiv.org/abs/2408.13126), [MICCAI 2026 clinical expansion](https://endomiccai.github.io/cathation/), [human segmentation training set (143 MB)](https://huggingface.co/datasets/airvlab/CathAction/blob/main/segmentation_human_train.zip)
 
 * **[ACCV 2024]** Guide3D: A Bi-planar X-ray Dataset for Guidewire Segmentation and 3D Reconstruction, [website](https://openaccess.thecvf.com/content/ACCV2024/html/Jianu_Guide3D_A_Bi-planar_X-ray_Dataset_for_Guidewire_Segmentation_and_3D_ACCV_2024_paper.html)
@@ -446,6 +452,8 @@
 ### DSA / X-Ray Angiography - 数字减影与 X 线血管造影
 
 * **[Sci. Rep. 2019]** Deep learning segmentation of major vessels in X-ray coronary angiography, [website](https://doi.org/10.1038/s41598-019-53254-7)
+
+* **[BMC Med. Imaging 2020]** Coronary angiography video segmentation method for assisting cardiovascular disease interventional treatment, [website](https://doi.org/10.1186/s12880-020-00460-9)
 
 * **[BMC Med. Imaging 2020]** Coronary artery segmentation in angiographic videos utilizing spatial-temporal information, [website](https://doi.org/10.1186/s12880-020-00509-9)
 
