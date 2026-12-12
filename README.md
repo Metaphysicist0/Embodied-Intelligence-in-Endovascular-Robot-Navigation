@@ -236,6 +236,8 @@
 
 * **[Science Robotics 2024]** Tracking and navigation of a microswarm under laser speckle contrast imaging for targeted delivery, [website](https://doi.org/10.1126/scirobotics.adh1978)
 
+* **[Science Robotics 2024]** Human-scale navigation of magnetic microrobots in hepatic arteries, [website](https://doi.org/10.1126/scirobotics.adh8702)
+
 * **[Research 2024]** Thermal and Magnetic Dual-Responsive Catheter-Assisted Shape Memory Microrobots for Multistage Vascular Embolization, [website](https://doi.org/10.34133/research.0339)
 
 * **[Commun. Eng. 2024]** Ex vivo validation of magnetically actuated intravascular untethered robots in a clinical setting, [website](https://www.nature.com/articles/s44172-024-00215-2)
@@ -358,6 +360,8 @@
 * **[TASE 2026.9]** Perception-Guided Endovascular Navigation via Fuzzy Pose Correction and Short-Horizon Diffusion Policy Learning With In-Vivo Validation, [website](https://ieeexplore.ieee.org/abstract/document/11707691)
 
 * **[MICCAI 2026]** CAG-WM: A Synthetic-Data-Driven Coronary World Model for Autonomous Guidewire Navigation, [website](https://doi.org/10.1007/978-3-032-38236-8_11)
+
+* **[IROS 2026]** Toward Safe Autonomous Robotic Endovascular Interventions using World Models, [website](https://doi.org/10.1109/IROS61738.2026.11777161), [arXiv](https://arxiv.org/abs/2604.20151)
 
 * **[Arxiv 2026.10]** A 2D Image Feedback-Based Autonomous Endovascular Navigation Method: A Perception and Control Framework, [website](https://arxiv.org/abs/2610.21481)
 
@@ -512,6 +516,8 @@
 * **[J. Imaging Inform. Med. 2026]** HTC-SGA Former: A Hybrid Transformer-CNN Network with Self-Guided Attention and a New Boundary-Weighted Adaptive Loss for Coronary DSA Vessel Segmentation, [website](https://doi.org/10.1007/s10278-026-02553-3)
 
 * **[Arxiv 2026.12]** PIAD: Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers in X-ray Coronary Angiography Videos, [website](https://arxiv.org/abs/2612.04932), [code](https://github.com/bigOrange123456789/PIAD)
+
+* **[Arxiv 2026.12]** Generative AI Synthesizes Pathology-Preserving Cerebral Angiography Sequences for Downstream Clinical Applications, [website](https://arxiv.org/abs/2612.08180)
 
 ## 6.4 2D–3D Registration and Multi-View Matching - 二维–三维配准与多视角匹配
 
