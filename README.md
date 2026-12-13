@@ -439,6 +439,8 @@
 
 * **[Comput. Med. Imaging Graph. 2023]** ImageCAS: A large-scale dataset and benchmark for coronary artery segmentation based on computed tomography angiography images, [website](https://www.sciencedirect.com/science/article/pii/S0895611123001052)
 
+* **[Med. Biol. Eng. Comput. 2025]** A continuous-action deep reinforcement learning-based agent for coronary artery centerline extraction in coronary CT angiography images, [website](https://doi.org/10.1007/s11517-025-03284-3)
+
 * **[Comput. Biol. Med. 2026]** Deep generative models for vessel segmentation in CT angiography of the brain, [website](https://doi.org/10.1016/j.compbiomed.2025.111432)
 
 * **[MLHC 2026]** Scaling up fine-grained intracranial vessel annotations in computed tomography angiography, [website](https://proceedings.mlr.press/v340/lin26a.html)
@@ -447,9 +449,13 @@
 
 * **[MICCAI 2026]** Robust automatic brain vessel segmentation in 3D CTA scans using dynamic 4D-CTA data, [website](https://doi.org/10.1007/978-3-032-38085-2_43)
 
+* **[Comput. Med. Imaging Graph. 2026]** Global–Local Feature Fusion and SIREN-enhanced geometric supervision for coronary artery segmentation in CCTA, [website](https://doi.org/10.1016/j.compmedimag.2026.102809)
+
 * **[Arxiv 2026.11]** Beyond Segmentation: Enriching ImageCAS with Coronary Ostia Landmarks, Rooted Centerline Graphs, and Open-Weight Localization Models, [website](https://arxiv.org/abs/2611.09714)
 
 * **[J. Imaging Inform. Med. 2026]** Fully Automated Segmentation of Chronic Total Occlusion Lesions on Coronary CT Angiography Using Deep Learning, [website](https://doi.org/10.1007/s10278-026-02503-z)
+
+* **[J. Imaging Inform. Med. 2026]** Physics-Informed Implicit Neural Networks for 3D Coronary Artery Reconstruction, [website](https://doi.org/10.1007/s10278-026-02523-9)
 
 * **[Arxiv 2026.11]** An Automated Framework Integrating Deep Learning and Anatomical Reasoning for Cardiac Phenotyping From CCTA, [website](https://arxiv.org/abs/2611.32114)
 
@@ -536,6 +542,8 @@
 * **[Eur. Radiol. Exp. 2024]** Vessel-based CTA-image to spatial anatomy registration using tracked catheter position data: preclinical evaluation of in vivo accuracy, [website](https://doi.org/10.1186/s41747-024-00499-1)
 
 * **[TMI 2025]** Morphology-Based Non-Rigid Registration of Coronary Computed Tomography and Intravascular Images Through Virtual Catheter Path Optimization, [website](https://doi.org/10.1109/TMI.2024.3474053)
+
+* **[Med. Image Anal. 2025]** AutoFOX: An automated cross-modal 3D fusion framework of coronary X-ray angiography and OCT, [website](https://doi.org/10.1016/j.media.2024.103432)
 
 * **[IJCARS 2025]** Improving automatic cerebral 3D-2D CTA-DSA registration, [website](https://doi.org/10.1007/s11548-025-03412-2)
 
