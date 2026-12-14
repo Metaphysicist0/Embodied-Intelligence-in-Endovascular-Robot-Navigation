@@ -132,6 +132,8 @@
 
 * **[JACC Cardiovasc. Interv. 2025]** First-in-Man Study of Robotic-Assisted Transcatheter Edge-to-Edge Repair, [website](https://doi.org/10.1016/j.jcin.2025.01.437)
 
+* **[JAMA Neurol. 2025]** Use of a Robot-Assisted Thrombectomy System in Acute Ischemic Stroke, [website](https://doi.org/10.1001/jamaneurol.2025.0418)
+
 * **[Arxiv 2026.2]** An Anatomy-Specific Guidewire Shaping Robot for Improved Vascular Navigation, [website](https://arxiv.org/abs/2602.04050)
 
 * **[JACC Cardiovasc. Interv. 2026]** Fully Teleoperated Peripheral Endovascular Interventions With a Novel Robotic System: A First in Human Study, [website](https://doi.org/10.1016/j.jcin.2025.12.021)
@@ -149,6 +151,8 @@
 * **[CVIR Endovascular 2026]** Portable endovascular disposable robotic assistant (PEDRA) for image-guided peripheral endovascular interventions: technical feasibility, safety, and future implications, [website](https://doi.org/10.1186/s42155-026-00789-2)
 
 * **[Arxiv 2026.11]** Remote Teleoperation of Endovascular Robots: A Network Emulation Framework for Systematic Performance Evaluation, [website](https://arxiv.org/abs/2611.24280)
+
+* **[Card. Fail. Rev. 2026]** First-in-the-world Remote, Transatlantic Robotic-Guided Thrombectomy in a Perfused Human Cadaveric Model Using the Sentante Endovascular Robotic Platform, [website](https://doi.org/10.15420/cfr.2026.23), [full text](https://discovery.dundee.ac.uk/ws/portalfiles/portal/182280473/CFR_Grunwald_WEB.pdf)
 
 * **[Adv. Healthcare Mater. 2026]** Magnetically Guided Swelling Hydrogel Coils for Adaptive Embolization of Irregular Aneurysms, [website](https://doi.org/10.1002/adhm.72016)
 
@@ -524,6 +528,8 @@
 * **[Arxiv 2026.12]** PIAD: Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers in X-ray Coronary Angiography Videos, [website](https://arxiv.org/abs/2612.04932), [code](https://github.com/bigOrange123456789/PIAD)
 
 * **[Arxiv 2026.12]** Generative AI Synthesizes Pathology-Preserving Cerebral Angiography Sequences for Downstream Clinical Applications, [website](https://arxiv.org/abs/2612.08180)
+
+* **[Pattern Recognit. Lett. 2026]** Segmentation of coronary arteries from DSA via Mamba-based deep learning: Pretrained with generated big data and fine-tuned with real small ones, [website](https://doi.org/10.1016/j.patrec.2026.09.037)
 
 ## 6.4 2D–3D Registration and Multi-View Matching - 二维–三维配准与多视角匹配
 
