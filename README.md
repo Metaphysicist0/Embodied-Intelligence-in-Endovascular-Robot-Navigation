@@ -138,6 +138,8 @@
 
 * **[JACC Cardiovasc. Interv. 2026]** Fully Teleoperated Peripheral Endovascular Interventions With a Novel Robotic System: A First in Human Study, [website](https://doi.org/10.1016/j.jcin.2025.12.021)
 
+* **[Cardiovasc. Intervent. Radiol. 2026]** Evaluation of Fully Teleoperated Robotic Endovascular Interventions with Haptic Feedback: The SENTANTE Endovascular Robotic System, [website](https://doi.org/10.1007/s00270-026-04375-w)
+
 * **[Arxiv 2026.7]** A Compact Top-Loading Robot for Endovascular Interventions: Design, Control and Evaluation, [website](https://arxiv.org/abs/2607.11779)
 
 * **[Ann. Biomed. Eng. 2026.7]** Haptic Portable Robotic Device for Automated Guidewire or Catheter Navigation in Endovascular Procedures, [website](https://doi.org/10.1007/s10439-026-04315-2)
@@ -465,6 +467,8 @@
 
 ### DSA / X-Ray Angiography - 数字减影与 X 线血管造影
 
+* **[MICCAI 2016]** Extraction of Coronary Vessels in Fluoroscopic X-Ray Sequences Using Vessel Correspondence Optimization, [website](https://doi.org/10.1007/978-3-319-46726-9_36)
+
 * **[Sci. Rep. 2019]** Deep learning segmentation of major vessels in X-ray coronary angiography, [website](https://doi.org/10.1038/s41598-019-53254-7)
 
 * **[BMC Med. Imaging 2020]** Coronary angiography video segmentation method for assisting cardiovascular disease interventional treatment, [website](https://doi.org/10.1186/s12880-020-00460-9)
@@ -503,11 +507,13 @@
 
 * **[Med. Image Anal. 2026]** VCC-DSA: A novel vascular consistency constrained DSA imaging model for motion artifact suppression, [website](https://doi.org/10.1016/j.media.2026.104070)
 
+* **[J. Imaging Inform. Med. 2026]** ARIADNE: A Perception-Reasoning Synergy Framework for Trustworthy Coronary Angiography Analysis, [website](https://doi.org/10.1007/s10278-026-02010-1), [code](https://github.com/qimingfan10/ARIADNE)
+
 * **[Eur. Heart J. Digit. Health 2026]** The current state of artificial intelligence-based invasive coronary angiography image analysis: a systematic review, [website](https://doi.org/10.1093/ehjdh/ztag110)
 
 * **[Biomed. Signal Process. Control 2026]** MSA-UNet3+: Multi-Scale Attention UNet3+ with New Supervised Prototypical Contrastive Loss for Coronary DSA Image Segmentation, [website](https://doi.org/10.1016/j.bspc.2026.110539)
 
-* **[MICCAI 2026]** Temporal Phase-Difference Guided Spatiotemporal Learning for DSA Vessel Segmentation, [website](https://papers.miccai.org/miccai-2026/1038-Paper1936.html)
+* **[MICCAI 2026]** Temporal Phase-Difference Guided Spatiotemporal Learning for DSA Vessel Segmentation, [website](https://papers.miccai.org/miccai-2026/1038-Paper1936.html), [publisher](https://doi.org/10.1007/978-3-032-38085-2_52), [code](https://github.com/kkk123lll/FPD-SegDSA)
 
 * **[MICCAI 2026]** Weakly-Supervised Coronary Artery Segmentation from DSA Sequence via Motion-Aware Modeling, [website](https://papers.miccai.org/miccai-2026/1153-Paper0033.html)
 
@@ -555,7 +561,7 @@
 
 * **[IJCARS 2025]** Spatiotemporally constrained 3D reconstruction from biplanar digital subtraction angiography, [website](https://doi.org/10.1007/s11548-025-03427-9)
 
-* **[MICCAI 2026]** Anatomy-Grounded Synthetic Coronary Angiography for Geometry-Informed Multi-View Matching, [website](https://papers.miccai.org/miccai-2026/0059-Paper6167.html)
+* **[MICCAI 2026]** Anatomy-Grounded Synthetic Coronary Angiography for Geometry-Informed Multi-View Matching, [website](https://papers.miccai.org/miccai-2026/0059-Paper6167.html), [publisher](https://doi.org/10.1007/978-3-032-38186-6_1), [code and data](https://github.com/medipixel/GIMM)
 
 * **[MICCAI 2026]** 3D Cerebrovascular Shape Completion from Biplane Angiography and CTA Prior, [website](https://doi.org/10.1007/978-3-032-38186-6_39)
 
