@@ -214,11 +214,11 @@
 
 * **[Actuators 2026]** Hybrid Path Planning and Reinforcement Learning-Based Magnetic Guidewire Navigation in Cardiac Intervention, [website](https://www.mdpi.com/2076-0825/15/10/538)
 
-* **[AJNR 2026]** Robotic Intracranial Navigation Using a Magnetically Steerable Guidewire: In Vitro Feasibility Study and Comparison of Performance with Standard Devices for Stroke Treatment, [website](https://doi.org/10.3174/ajnr.A9361)
+* **[Sens. Actuators A Phys. 2026]** A magnetically actuated catheter robot integrating forward- and side-looking intravascular ultrasound, [website](https://doi.org/10.1016/j.sna.2026.118396)
+
+* **[AJNR 2026]** Robotic Intracranial Navigation Using a Magnetically Steerable Guidewire: In Vitro Feasibility Study and Comparison of Performance with Standard Devices for Stroke Treatment, [website](https://doi.org/10.3174/ajnr.A9361), [publication record](https://pubmed.ncbi.nlm.nih.gov/42014173/)
 
 * **[Soft Robotics 2026]** A Soft Magnetic Jamming Method Enabling Variable Stiffness and Active Steering for Robotic Catheter, [website](https://doi.org/10.1177/21695172261459211)
-
-* **[Sens. Actuators A Phys. 2026]** A magnetically actuated catheter robot integrating forward- and side-looking intravascular ultrasound, [website](https://doi.org/10.1016/j.sna.2026.118396)
 
 ## 4.2 Untethered Magnetic Milli-, Micro- and Nanorobots - 无缆磁驱毫米与微纳机器人
 
@@ -449,7 +449,11 @@
 
 * **[Comput. Biol. Med. 2026]** Deep generative models for vessel segmentation in CT angiography of the brain, [website](https://doi.org/10.1016/j.compbiomed.2025.111432)
 
+* **[medRxiv 2026.5]** TopBrain Segmentation Challenge for Whole Brain Vessel Anatomy, [website](https://www.medrxiv.org/content/10.64898/2026.05.28.26354312v1.full), [official dataset page](https://topbrain2025.grand-challenge.org/data/)
+
 * **[MLHC 2026]** Scaling up fine-grained intracranial vessel annotations in computed tomography angiography, [website](https://proceedings.mlr.press/v340/lin26a.html)
+
+* **[NEJM AI 2026]** The TopCoW Challenge — Topology-Aware Circle of Willis Segmentation for CT and MR Angiography, [website](https://doi.org/10.1056/AIdbp2500994), [dataset](https://zenodo.org/records/15692630)
 
 * **[Arxiv 2026.8]** ImageCAS-X: a dataset and benchmark for coronary artery segmentation and centerline extraction in coronary CT angiography, [website](https://arxiv.org/abs/2608.30404), [dataset](https://zenodo.org/records/21887809)
 
@@ -520,6 +524,8 @@
 * **[JBHI 2026]** Point-Supervised Coronary Semantic Segmentation in X-Ray Angiographic Images, [website](https://doi.org/10.1109/JBHI.2026.3670247)
 
 * **[Arxiv 2026.10]** Temporal Diffusion Bridge Model for Vessel Extraction Using Physics-informed Synthetic Data, [website](https://arxiv.org/abs/2610.14105)
+
+* **[Phys. Med. 2026]** Quantitative assessment of video frame interpolation in coronary angiography using a novel spatio-temporal blur metric, [website](https://doi.org/10.1016/j.ejmp.2026.107181), [code](https://github.com/davidcaldwell-medphys/3d_blur_metric)
 
 * **[Front. Radiol. 2026]** Topology-preserving coronary vessel segmentation in X-ray angiography using ResNet50-MASAG-UNet, [website](https://doi.org/10.3389/fradi.2026.1949450)
 
