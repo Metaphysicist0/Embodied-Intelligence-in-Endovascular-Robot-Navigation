@@ -549,6 +549,8 @@
 
 * **[TMI 2013]** Registration of 3D+t coronary CTA and monoplane 2D+t X-ray angiography, [website](https://pubmed.ncbi.nlm.nih.gov/23392343/)
 
+* **[MICCAI 2014]** Model-Guided Extraction of Coronary Vessel Structures in 2D X-Ray Angiograms, [website](https://doi.org/10.1007/978-3-319-10470-6_74)
+
 * **[IJCARS 2018]** 3D–2D registration in endovascular image-guided surgery: evaluation of state-of-the-art methods on cerebral angiograms, [website](https://doi.org/10.1007/s11548-017-1678-2)
 
 * **[IJCARS 2023]** Automated image fusion during endovascular aneurysm repair: a feasibility and accuracy study, [website](https://doi.org/10.1007/s11548-023-02832-2)
