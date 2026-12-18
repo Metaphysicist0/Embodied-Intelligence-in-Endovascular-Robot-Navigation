@@ -433,6 +433,8 @@
 
 * **[Arxiv 2026.12]** A Vision Model for Localisation and Motion Prediction in Autonomous Guidewire Navigation, [website](https://arxiv.org/abs/2612.01074)
 
+* **[Eur. Radiol. Exp. 2026]** Photon-counting CTA for the assessment of intracranial vascular implants: an exploratory comparison with flat panel CTA, [website](https://doi.org/10.1186/s41747-026-00866-0)
+
 ## 6.3 Vascular Anatomy Segmentation and Centerlines - 血管解剖分割与中心线提取
 
 ### CTA / CCTA - CT 血管成像
@@ -537,7 +539,7 @@
 
 * **[J. Imaging Inform. Med. 2026]** HTC-SGA Former: A Hybrid Transformer-CNN Network with Self-Guided Attention and a New Boundary-Weighted Adaptive Loss for Coronary DSA Vessel Segmentation, [website](https://doi.org/10.1007/s10278-026-02553-3)
 
-* **[Arxiv 2026.12]** PIAD: Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers in X-ray Coronary Angiography Videos, [website](https://arxiv.org/abs/2612.04932), [code](https://github.com/bigOrange123456789/PIAD)
+* **[Arxiv 2026.12]** PIAD: Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers in X-ray Coronary Angiography Videos, [website](https://arxiv.org/abs/2612.04932), [code](https://github.com/bigOrange123456789/PIAD) (accepted to AAAI-27 Main Technical Track; per arXiv)
 
 * **[Arxiv 2026.12]** Generative AI Synthesizes Pathology-Preserving Cerebral Angiography Sequences for Downstream Clinical Applications, [website](https://arxiv.org/abs/2612.08180)
 
