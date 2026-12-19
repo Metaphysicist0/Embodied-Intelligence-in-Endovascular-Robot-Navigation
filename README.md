@@ -543,6 +543,8 @@
 
 * **[Arxiv 2026.12]** Generative AI Synthesizes Pathology-Preserving Cerebral Angiography Sequences for Downstream Clinical Applications, [website](https://arxiv.org/abs/2612.08180)
 
+* **[Scientific Data 2026]** Towards Comprehensive Coronary Vessel Segmentation: A Fine-grained and Expert-Validated Dataset, [website](https://doi.org/10.1038/s41597-026-08758-z)
+
 * **[Pattern Recognit. Lett. 2026]** Segmentation of coronary arteries from DSA via Mamba-based deep learning: Pretrained with generated big data and fine-tuned with real small ones, [website](https://doi.org/10.1016/j.patrec.2026.09.037)
 
 ## 6.4 2D–3D Registration and Multi-View Matching - 二维–三维配准与多视角匹配
