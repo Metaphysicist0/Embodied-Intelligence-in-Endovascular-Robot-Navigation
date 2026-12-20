@@ -401,6 +401,8 @@
 
 ## 6.2 Device Detection, Segmentation and Tracking - 器械识别、分割与跟踪
 
+* **[TMI 2013]** Interventional Tool Tracking Using Discrete Optimization, [website](https://doi.org/10.1109/TMI.2012.2228879)
+
 * **[Med. Phys. 2024]** Topology observing 3D device reconstruction from continuous-sweep limited angle fluoroscopy, [website](https://doi.org/10.1002/mp.16954)
 
 * **[Arxiv 2024.8]** CathAction: A Benchmark for Endovascular Intervention Understanding, [website](https://arxiv.org/abs/2408.13126), [MICCAI 2026 clinical expansion](https://endomiccai.github.io/cathation/), [human segmentation training set (143 MB)](https://huggingface.co/datasets/airvlab/CathAction/blob/main/segmentation_human_train.zip)
