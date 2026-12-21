@@ -525,6 +525,8 @@
 
 * **[MICCAI 2026]** Weakly-Supervised Coronary Artery Segmentation from DSA Sequence via Motion-Aware Modeling, [website](https://papers.miccai.org/miccai-2026/1153-Paper0033.html)
 
+* **[MICCAI 2026]** Modeling Clinical Workflow for SYNTAX Scoring from Coronary Angiography Videos, [website](https://doi.org/10.1007/978-3-032-38091-3_42), [code](https://github.com/VersaceSu7/SYNTAX_score_777)
+
 * **[JBHI 2026]** Point-Supervised Coronary Semantic Segmentation in X-Ray Angiographic Images, [website](https://doi.org/10.1109/JBHI.2026.3670247)
 
 * **[Arxiv 2026.10]** Temporal Diffusion Bridge Model for Vessel Extraction Using Physics-informed Synthetic Data, [website](https://arxiv.org/abs/2610.14105)
