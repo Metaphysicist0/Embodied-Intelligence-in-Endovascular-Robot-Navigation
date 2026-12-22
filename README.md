@@ -164,6 +164,8 @@
 
 * **[Cardiovasc. Eng. Technol. 2026]** What Determines the Three-Dimensional Trajectory of Chronic Total Occlusion (CTO) Guidewires? An Engineering Study of the Principles of CTO-guidewire Control, [website](https://doi.org/10.1007/s13239-026-00858-6)
 
+* **[Structural Heart 2027]** Transcontinental Telerobotic Transcatheter Mitral Edge-to-Edge Repair With Pure Echocardiographic Guidance, [website](https://doi.org/10.1016/j.shj.2026.101150)
+
 ## 4.1 Magnetic Guidewires and Catheters - 磁控导丝与导管
 
 * **[Catheter. Cardiovasc. Interv. 2008]** A randomized comparison of the magnetic navigation system versus conventional percutaneous coronary intervention, [website](https://doi.org/10.1002/ccd.21674)
@@ -379,6 +381,8 @@
 
 * **[Arxiv 2026.11]** A Prior Knowledge-Based Deep Reinforcement Learning Method Enhancing Autonomous Guidewire Navigation Training Effect for Endovascular Surgeries, [website](https://arxiv.org/abs/2611.37128)
 
+* **[TBME 2026]** Asymmetric Hybrid Control with Behavioral Extraction for Flexible Instrument Elastic Rebound Suppression in Robotic Endovascular Procedures, [website](https://doi.org/10.1109/TBME.2026.3761374), [publication record](https://pubmed.ncbi.nlm.nih.gov/43192023/)
+
 * **[RBME 2026]** Advancing Embodied Intelligence in Robotic-Assisted Endovascular Procedures: A Systematic Review of AI Solutions, [website](https://doi.org/10.1109/RBME.2025.3641383)
 
 * **[TRO 2026]** Bending-Aware Vision Co-Pilot for Intelligent Robotic Assistance in Endovascular Intervention, [website](https://www.ieee-ras.org/news/bending-aware-vision-co-pilot-for-intelligent-robotic-assistance-in-endovascular-intervention/)
@@ -428,6 +432,8 @@
 * **[J. Imaging Inform. Med. 2026]** A Temporal-Consistency Segmentation-Inpainting Virtual Subtraction for Roadmap Imaging, [website](https://doi.org/10.1007/s10278-026-02211-8)
 
 * **[MICCAI 2026]** RDE-Seg: Role-Disentangled Experts with Residual Routing and Anatomy Constraints for DSA Guidewire Segmentation, [website](https://doi.org/10.1007/978-3-032-38085-2_42)
+
+* **[MICCAI 2026]** VDSB-GWSyn: Diffusion Schrödinger Bridge for Controllable and Anatomically Feasible Guidewire Synthesis in Coronary Angiography, [website](https://doi.org/10.1007/978-3-032-38236-8_56)
 
 * **[npj Biomed. Innov. 2026]** Real-time XR-based 6-DOF catheter tracking enhances cardiac intervention navigation efficiency and depth perception, [website](https://doi.org/10.1038/s44385-026-00122-5)
 
@@ -520,6 +526,8 @@
 * **[Eur. Heart J. Digit. Health 2026]** The current state of artificial intelligence-based invasive coronary angiography image analysis: a systematic review, [website](https://doi.org/10.1093/ehjdh/ztag110)
 
 * **[Biomed. Signal Process. Control 2026]** MSA-UNet3+: Multi-Scale Attention UNet3+ with New Supervised Prototypical Contrastive Loss for Coronary DSA Image Segmentation, [website](https://doi.org/10.1016/j.bspc.2026.110539)
+
+* **[Neurocomputing 2026]** TRACS: A generalizable triple attention network for self-supervised coronary vessel segmentation, [website](https://doi.org/10.1016/j.neucom.2026.133748)
 
 * **[MICCAI 2026]** Temporal Phase-Difference Guided Spatiotemporal Learning for DSA Vessel Segmentation, [website](https://papers.miccai.org/miccai-2026/1038-Paper1936.html), [publisher](https://doi.org/10.1007/978-3-032-38085-2_52), [code](https://github.com/kkk123lll/FPD-SegDSA)
 
