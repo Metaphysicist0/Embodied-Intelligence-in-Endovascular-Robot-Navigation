@@ -262,6 +262,8 @@
 
 * **[Biomed. Microdevices 2026]** Magnetically-guided, stimuli-responsive microdevices for endovascular therapy, [website](https://doi.org/10.1007/s10544-026-00791-4)
 
+* **[Arxiv 2026.4]** A transformable slender microrobot inspired by nematode parasites for interventional endovascular surgery, [website](https://arxiv.org/abs/2604.13513)
+
 * **[Adv. Funct. Mater. 2026]** Physiologically Adaptive Soft Millirobot for Atraumatic Endovascular Therapy, [website](https://doi.org/10.1002/adfm.202531400)
 
 * **[Science Advances 2026]** Systemic-to-local nanorobot thrombolysis, [website](https://doi.org/10.1126/sciadv.aed9464)
@@ -333,11 +335,11 @@
 
 * **[MedComm 2025]** Unleashing the Potential: First-in-Human Evaluation of Automatic Robotic-Assisted Endovascular Aortic Repair for Standardized Therapies, [website](https://doi.org/10.1002/mco2.70489)
 
-* **[TFS 2025]** Multi-Agent Fuzzy Reinforcement Learning with LLM for Cooperative Navigation of Endovascular Robotics, [website](https://ieeexplore.ieee.org/abstract/document/11078928)
-
 * **[J. Am. Heart Assoc. 2026]** A Position Statement on Endovascular Models and Effectiveness Metrics for Mechanical Thrombectomy Navigation, on Behalf of the Stakeholder Taskforce for Artificial Intelligence–Assisted Robotic Thrombectomy (START), [website](https://doi.org/10.1161/JAHA.125.044931)
 
 * **[TMech 2026]** Compact Design and Image-Space Pose Control of a Robot for Tendon-Driven Concentric Catheters in Mitral Repair Interventions, [website](https://doi.org/10.1109/TMECH.2025.3602061)
+
+* **[TFS 2026]** Multiagent Fuzzy Reinforcement Learning With LLM for Cooperative Navigation of Endovascular Robotics, [website](https://doi.org/10.1109/TFUZZ.2025.3585934)
 
 * **[RAL 2026]** Toward AI Autonomous Navigation for Mechanical Thrombectomy Using Hierarchical Modular Multi-Agent Reinforcement Learning (HM-MARL), [website](https://ieeexplore.ieee.org/abstract/document/11395986)
 
@@ -420,6 +422,8 @@
 * **[Comput. Med. Imaging Graph. 2025]** Lightweight wavelet convolutional network for guidewire segmentation, [website](https://doi.org/10.1016/j.compmedimag.2025.102618)
 
 * **[IROS 2025]** Real-Time 3D Guidewire Reconstruction from Intraoperative DSA Images for Robot-Assisted Endovascular Interventions, [website](https://doi.org/10.1109/IROS60139.2025.11246843)
+
+* **[Sensors 2025]** MSLNet and Perceptual Grouping for Guidewire Segmentation and Localization, [website](https://doi.org/10.3390/s25206426), [code](https://github.com/barbua/MSLNet)
 
 * **[Comput. Methods Programs Biomed. 2025]** MitraClip device automated localization in 3D transesophageal echocardiography via deep learning, [website](https://doi.org/10.1016/j.cmpb.2025.109083)
 
@@ -555,7 +559,7 @@
 
 * **[Arxiv 2026.12]** Generative AI Synthesizes Pathology-Preserving Cerebral Angiography Sequences for Downstream Clinical Applications, [website](https://arxiv.org/abs/2612.08180)
 
-* **[Scientific Data 2026]** Towards Comprehensive Coronary Vessel Segmentation: A Fine-grained and Expert-Validated Dataset, [website](https://doi.org/10.1038/s41597-026-08758-z)
+* **[Scientific Data 2026]** Towards Comprehensive Coronary Vessel Segmentation: A Fine-grained and Expert-Validated Dataset, [website](https://doi.org/10.1038/s41597-026-08758-z), [code](https://github.com/ruining-gi/CCAP)
 
 * **[Pattern Recognit. Lett. 2026]** Segmentation of coronary arteries from DSA via Mamba-based deep learning: Pretrained with generated big data and fine-tuned with real small ones, [website](https://doi.org/10.1016/j.patrec.2026.09.037)
 
