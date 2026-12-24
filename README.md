@@ -244,6 +244,8 @@
 
 * **[Science Robotics 2024]** Tracking and navigation of a microswarm under laser speckle contrast imaging for targeted delivery, [website](https://doi.org/10.1126/scirobotics.adh1978)
 
+* **[Science Robotics 2024]** Magnetic soft microfiberbots for robotic embolization, [website](https://doi.org/10.1126/scirobotics.adh2479)
+
 * **[Science Robotics 2024]** Human-scale navigation of magnetic microrobots in hepatic arteries, [website](https://doi.org/10.1126/scirobotics.adh8702)
 
 * **[Research 2024]** Thermal and Magnetic Dual-Responsive Catheter-Assisted Shape Memory Microrobots for Multistage Vascular Embolization, [website](https://doi.org/10.34133/research.0339)
@@ -560,6 +562,8 @@
 * **[Arxiv 2026.12]** Generative AI Synthesizes Pathology-Preserving Cerebral Angiography Sequences for Downstream Clinical Applications, [website](https://arxiv.org/abs/2612.08180)
 
 * **[Scientific Data 2026]** Towards Comprehensive Coronary Vessel Segmentation: A Fine-grained and Expert-Validated Dataset, [website](https://doi.org/10.1038/s41597-026-08758-z), [code](https://github.com/ruining-gi/CCAP)
+
+* **[Front. Cardiovasc. Med. 2026]** A hospital-agnostic vision foundation model for coronary vessel segmentation and stenosis assessment on invasive coronary angiography, [website](https://doi.org/10.3389/fcvm.2026.1919994)
 
 * **[Pattern Recognit. Lett. 2026]** Segmentation of coronary arteries from DSA via Mamba-based deep learning: Pretrained with generated big data and fine-tuned with real small ones, [website](https://doi.org/10.1016/j.patrec.2026.09.037)
 
