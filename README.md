@@ -409,6 +409,12 @@
 
 ## 6.2 Device Detection, Segmentation and Tracking - 器械识别、分割与跟踪
 
+* **[MICCAI 2010]** A Machine Learning Approach for Deformable Guide-Wire Tracking in Fluoroscopic Sequences, [website](https://doi.org/10.1007/978-3-642-15711-0_43)
+
+* **[MICCAI 2010]** Guide-Wire Extraction through Perceptual Organization of Local Segments in Fluoroscopic Images, [website](https://doi.org/10.1007/978-3-642-15711-0_55)
+
+* **[Med. Eng. Phys. 2010]** Guidewire tracking during endovascular neurosurgery, [website](https://doi.org/10.1016/j.medengphy.2010.05.006)
+
 * **[TMI 2013]** Interventional Tool Tracking Using Discrete Optimization, [website](https://doi.org/10.1109/TMI.2012.2228879)
 
 * **[Med. Phys. 2024]** Topology observing 3D device reconstruction from continuous-sweep limited angle fluoroscopy, [website](https://doi.org/10.1002/mp.16954)
