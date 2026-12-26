@@ -303,6 +303,8 @@
 
 * **[TRO 2023]** Autonomous navigation for robot-assisted intraluminal and endovascular procedures: A systematic review, [website](https://ieeexplore.ieee.org/abstract/document/10124062/)
 
+* **[ISMR 2024]** Using Neural Networks to Model Hysteretic Kinematics in Tendon-Actuated Continuum Robots, [website](https://ieeexplore.ieee.org/document/10585775/), [arXiv](https://arxiv.org/abs/2404.07168)
+
 * **[IJCARS 2024]** Autonomous navigation of catheters and guidewires in mechanical thrombectomy using inverse reinforcement learning, [website](https://doi.org/10.1007/s11548-024-03208-w)
 
 * **[Arxiv 2024.11]** Robotic transcatheter tricuspid valve replacement with hybrid enhanced intelligence: a new paradigm and first-in-vivo study, [website](https://arxiv.org/abs/2411.12478)
@@ -314,6 +316,8 @@
 * **[TMech 2024]** Transferring Virtual Surgical Skills to Reality: AI Agents Mastering Surgical Decision-Making in Vascular Interventional Robotics, [website](https://ieeexplore.ieee.org/abstract/document/10598392)
 
 * **[IROS 2024]** Autonomous Guidewire Navigation in Dynamic Environments, [website](https://ieeexplore.ieee.org/abstract/document/10801651)
+
+* **[RAL 2025]** Comparison of Classical, Neural Network and Hybrid Models for Hysteretic Single-tendon Catheter Kinematics, [website](https://doi.org/10.1109/LRA.2024.3504321)
 
 * **[TBME 2025.2]** Imitation Learning for Path Planning in Cardiac Percutaneous Interventions, [website](https://ieeexplore.ieee.org/abstract/document/10887073/)
 
@@ -403,7 +407,7 @@
 
 * **[Expert Syst. 2025]** CADICA: A new dataset for coronary artery disease detection by using invasive coronary angiography, [website](https://doi.org/10.1111/exsy.13708)
 
-* **[Arxiv 2026.7]** A Multi-Center Dataset and Benchmark for SYNTAX Segmentation of Coronary Angiograms, [website](https://arxiv.org/abs/2607.22139), [dataset](https://zenodo.org/records/19958730)
+* **[Arxiv 2026.7]** A Multi-Center Dataset and Benchmark for SYNTAX Segmentation of Coronary Angiograms, [website](https://arxiv.org/abs/2607.22139), [dataset](https://zenodo.org/records/19958730), [code](https://github.com/cvlab-ai/cardiag-benchmark) (accepted to WACV 2027; per arXiv)
 
 * **[Comput. Methods Programs Biomed. 2026]** AngioCAD: A public x-ray angiography dataset and an adaptive fusion framework for stenosis detection, [website](https://doi.org/10.1016/j.cmpb.2026.109368)
 
