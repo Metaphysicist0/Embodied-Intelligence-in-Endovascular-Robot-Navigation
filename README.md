@@ -27,6 +27,24 @@
 
 Clinical trials and guidelines below establish the clinical indications, patient outcomes and procedural context of conventional endovascular therapy; they do not establish the clinical efficacy of robotic autonomy. Robot-specific clinical evidence is collected in [Section 4](#robotics), and sensor-guided clinical evidence in [Section 7](#multimodal-interaction).
 
+## 1.0 Panvascular Medicine and Polyvascular Disease - 泛血管医学与多血管床疾病
+
+Panvascular medicine treats the vascular system as an interconnected whole, linking diseases across coronary, cerebrovascular, aortic, renal and peripheral vascular territories. Polyvascular disease is a narrower clinical phenotype, typically indicating disease in at least two vascular beds; structural heart procedures via vascular access are included separately for their shared interventional technologies, not classified as atherosclerosis. Foundational reference: Lanzer and Topol (eds.), [Pan Vascular Medicine: Integrated Clinical Management](https://doi.org/10.1007/978-3-642-56225-9) (Springer, 2002).
+
+* **[JAMA 2010]** Comparative determinants of 4-year cardiovascular event rates in stable outpatients at risk of or with atherothrombosis, [website](https://doi.org/10.1001/jama.2010.1322) (REACH Registry; polyvascular disease associated with higher cardiovascular risk)
+
+* **[NEJM 2017]** Rivaroxaban with or without Aspirin in Stable Cardiovascular Disease, [website](https://doi.org/10.1056/NEJMoa1709118) (COMPASS; RCT, 27,395 participants with stable atherosclerotic vascular disease)
+
+* **[Eur. Heart J. 2022]** Panvascular medicine: an emerging discipline focusing on atherosclerotic diseases, [website](https://doi.org/10.1093/eurheartj/ehac448) (disciplinary framework)
+
+* **[The Innovation 2023]** Unwavering excellence: How to be a competent cardiovascular doctor in “panvascular medicine +”, [website](https://doi.org/10.1016/j.xinn.2023.100489) (multidisciplinary framework)
+
+* **[Cardiol. Plus 2024]** Pan-vascular disease: what we have done in the past and what we can do in the future?, [website](https://doi.org/10.1097/CP9.0000000000000078) (editorial)
+
+* **[Natl. Med. J. China 2024]** Chinese expert consensus on antithrombotic therapy of panvascular diseases (2024 edition), [website](https://doi.org/10.3760/cma.j.cn112137-20231101-00959) (Chinese consensus)
+
+* **[Eur. Heart J. 2024]** 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases, [website](https://doi.org/10.1093/eurheartj/ehae179) (clinical guideline; includes polyvascular disease)
+
 ## 1.1 Coronary Intervention - 冠状动脉介入
 
 * **[NEJM 2009]** Fractional Flow Reserve versus Angiography for Guiding Percutaneous Coronary Intervention, [website](https://doi.org/10.1056/NEJMoa0807611) (FAME; multicenter RCT, 1,005 patients)
@@ -214,16 +232,18 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 
 # 4. Endovascular Robotics - 血管介入手术机器人
 
+* **[JACC 2006]** Remote-Control Percutaneous Coronary Interventions: Concept, Validation, and First-in-Humans Pilot Clinical Trial, [website](https://doi.org/10.1016/j.jacc.2005.09.024) (human pilot, 18 patients)
+
 * **[JACC 2013]** Safety and Feasibility of Robotic Percutaneous Coronary Intervention: PRECISE (Percutaneous Robotically-Enhanced Coronary Intervention) Study, [website](https://doi.org/10.1016/j.jacc.2012.12.045)
 
+
+* **[JACC Cardiovasc. Interv. 2016]** Feasibility and Safety of Robotic Peripheral Vascular Interventions: Results of the RAPID Trial, [website](https://doi.org/10.1016/j.jcin.2016.07.002) (prospective single-arm trial, 20 patients)
 
 * **[JACC Cardiovasc. Interv. 2017]** Demonstration of the Safety and Feasibility of Robotically Assisted Percutaneous Coronary Intervention in Complex Coronary Lesions: Results of the CORA-PCI Study (Complex Robotically Assisted Percutaneous Coronary Intervention), [website](https://doi.org/10.1016/j.jcin.2017.03.050) (nonrandomized comparison, 315 patients; 334 procedures)
 
 * **[EClinicalMedicine 2019]** Long Distance Tele-Robotic-Assisted Percutaneous Coronary Intervention: A Report of First-in-Human Experience, [website](https://pmc.ncbi.nlm.nih.gov/articles/PMC6833466/)
 
 * **[J. Neurointerv. Surg. 2020]** First-in-human, robotic-assisted neuroendovascular intervention, [website](https://doi.org/10.1136/neurintsurg-2019-015671.rep) (human case report)
-
-* **[RAL 2020]** Design, Modeling, and Control of a Coaxially Aligned Steerable (COAST) Guidewire Robot, [website](https://doi.org/10.1109/LRA.2020.3004782)
 
 * **[Neurosurgery 2021]** First in Man Pilot Feasibility Study in Extracranial Carotid Robotic-Assisted Endovascular Intervention, [website](https://doi.org/10.1093/neuros/nyaa461) (human pilot feasibility study)
 
@@ -245,21 +265,13 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 
 * **[J. Soc. Cardiovasc. Angiogr. Interv. 2025]** Robotic-Assisted Percutaneous Coronary Intervention: Final Results of the PRECISION and PRECISION GRX Studies, [website](https://doi.org/10.1016/j.jscai.2025.103655) (two prospective single-arm registries, 1,734 procedures; no manual PCI comparator)
 
-* **[Arxiv 2026.2]** An Anatomy-Specific Guidewire Shaping Robot for Improved Vascular Navigation, [website](https://arxiv.org/abs/2602.04050)
-
 * **[JACC Cardiovasc. Interv. 2026]** Fully Teleoperated Peripheral Endovascular Interventions With a Novel Robotic System: A First in Human Study, [website](https://doi.org/10.1016/j.jcin.2025.12.021)
 
 * **[Cardiovasc. Intervent. Radiol. 2026]** Evaluation of Fully Teleoperated Robotic Endovascular Interventions with Haptic Feedback: The SENTANTE Endovascular Robotic System, [website](https://doi.org/10.1007/s00270-026-04375-w)
 
-* **[Arxiv 2026.7]** A Compact Top-Loading Robot for Endovascular Interventions: Design, Control and Evaluation, [website](https://arxiv.org/abs/2607.11779)
-
-* **[Ann. Biomed. Eng. 2026.7]** Haptic Portable Robotic Device for Automated Guidewire or Catheter Navigation in Endovascular Procedures, [website](https://doi.org/10.1007/s10439-026-04315-2)
-
 * **[TIM 2026]** Sensorless Estimation of Distributed Contact Forces for Interventional Guidewires Using a Planar Elastic Rod Model, [website](https://doi.org/10.1109/TIM.2026.3723488)
 
 * **[Nat. Biomed. Eng. 2026]** Iontronic tip-sensing guidewires, [website](https://doi.org/10.1038/s41551-025-01548-9)
-
-* **[IJCARS 2026]** Contactless robotic system for linear catheter advancement using magnetic actuation, [website](https://doi.org/10.1007/s11548-026-03751-8)
 
 * **[CVIR Endovascular 2026]** Portable endovascular disposable robotic assistant (PEDRA) for image-guided peripheral endovascular interventions: technical feasibility, safety, and future implications, [website](https://doi.org/10.1186/s42155-026-00789-2)
 
@@ -268,10 +280,6 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 * **[Card. Fail. Rev. 2026]** First-in-the-world Remote, Transatlantic Robotic-Guided Thrombectomy in a Perfused Human Cadaveric Model Using the Sentante Endovascular Robotic Platform, [website](https://doi.org/10.15420/cfr.2026.23), [full text](https://discovery.dundee.ac.uk/ws/portalfiles/portal/182280473/CFR_Grunwald_WEB.pdf)
 
 * **[Adv. Healthcare Mater. 2026]** Magnetically Guided Swelling Hydrogel Coils for Adaptive Embolization of Irregular Aneurysms, [website](https://doi.org/10.1002/adhm.72016)
-
-* **[IJMRCAS 2026]** A Novel Hybrid Gripper for Endovascular Interventions Using Collaborative Robotic Arms, [website](https://doi.org/10.1002/rcs.70253)
-
-* **[npj Biomed. Innov. 2026]** Handheld-controlled multi-directional bending guidewire prototype for endovascular navigation, [website](https://doi.org/10.1038/s44385-026-00116-3)
 
 * **[Cardiovasc. Eng. Technol. 2026]** What Determines the Three-Dimensional Trajectory of Chronic Total Occlusion (CTO) Guidewires? An Engineering Study of the Principles of CTO-guidewire Control, [website](https://doi.org/10.1007/s13239-026-00858-6)
 
@@ -286,6 +294,8 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 * **[Soft Robotics 2019]** A Magnetically Controlled Soft Microrobot Steering a Guidewire in a Three-Dimensional Phantom Vascular Network, [website](https://doi.org/10.1089/soro.2018.0019)
 
 * **[Science Robotics 2019]** Ferromagnetic soft continuum robots, [website](https://doi.org/10.1126/scirobotics.aax7329)
+
+* **[Nat. Comm. 2020]** Flow driven robotic navigation of microengineered endovascular probes, [website](https://doi.org/10.1038/s41467-020-20195-z)
 
 * **[Science Robotics 2022]** Telerobotic neurovascular interventions with magnetic manipulation, [website](https://doi.org/10.1126/scirobotics.abg9907)
 
@@ -407,6 +417,84 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 
 * **[Small Methods 2026]** Design and Navigation of Magnetic Micro/Nanorobotic Swarms in Complex Endovascular Networks: From Swarm Dynamics to Targeted Therapeutics, [website](https://doi.org/10.1002/smtd.71185)
 
+## 4.3 Endovascular Robot Hardware and Mechanism Design - 血管介入机器人本体与硬件设计
+
+This section covers physical endovascular robot platforms, instrument actuation and mechanical transmission, sterile interfaces, steerable guidewires/catheters, continuum and soft robots. Clinical robot-system studies remain above; magnetically steered intravascular tools are in Section 4.1, wireless miniature robots in Section 4.2, sensor and interaction technologies in [Section 7](#multimodal-interaction). Hardware-specific studies need not include learning-based control.
+
+### 4.3.1 Proximal Actuation, Drive Mechanisms and Robot Platforms - 近端驱动、执行机构及机器人平台
+
+* **[EuroIntervention 2005]** Concept, design and pre-clinical studies for remote control percutaneous coronary interventions, [website](https://eurointervention.pcronline.com/article/concept-design-and-pre-clinical-studies-for-remote-control-percutaneous-coronary-interventions) (preclinical prototype)
+
+* **[Proc. Inst. Mech. Eng. H 2017]** An assembly-type master–slave catheter and guidewire driving system for vascular intervention, [website](https://doi.org/10.1177/0954411916679328)
+
+* **[Robot. Comput. Integr. Manuf. 2019]** Endovascular intervention robot with multi-manipulators for surgical procedures: Dexterity, adaptability, and practicability, [website](https://doi.org/10.1016/j.rcim.2018.09.004) (bench and porcine validation)
+
+* **[Biosensors 2021]** A Vascular Intervention Assist Device Using Bi-Motional Roller Cartridge Structure and Clinical Evaluation, [website](https://doi.org/10.3390/bios11090329) (bench, animal, and two-patient coronary angiography pilot)
+
+* **[TBME 2021]** An MR-Safe Endovascular Robotic Platform: Design, Control, and Ex-Vivo Evaluation, [website](https://doi.org/10.1109/TBME.2021.3065146) (ex vivo)
+
+* **[TMRB 2023]** The Catheter and Guidewire Operating Systems of Vascular Interventional Surgical Robots: A Systematic Review, [website](https://doi.org/10.1109/TMRB.2023.3272049)
+
+* **[TBME 2023]** In-Vivo Validation of a Novel Robotic Platform for Endovascular Intervention, [website](https://doi.org/10.1109/TBME.2022.3227734) (porcine evaluation)
+
+* **[Med. Biol. Eng. Comput. 2023]** Design and evaluation of vascular interventional robot system for complex coronary artery lesions, [website](https://doi.org/10.1007/s11517-023-02775-5)
+
+* **[IJMRCAS 2024]** Design and evaluation of a wearable vascular interventional surgical robot system, [website](https://doi.org/10.1002/rcs.2616) (phantom and animal evaluation)
+
+* **[Eng. Sci. Technol. Int. J. 2024]** Evolution and current state of robotic catheters for endovascular surgery: A comprehensive review, [website](https://doi.org/10.1016/j.jestch.2024.101789)
+
+* **[TMRB 2024]** Telemanipulated Vascular Intervention System for Minimally Invasive Surgery, [website](https://doi.org/10.1109/TMRB.2024.3473299)
+
+* **[npj Robotics 2025]** Dual Active Tilted Roller Actuation System (DATRAS) with an electromagnetic actuation system for vascular intervention, [website](https://doi.org/10.1038/s44182-025-00023-6)
+
+* **[Smart Mater. Struct. 2026]** A dual-microgripper biomimetic feeding system for vascular intervention using piezo-actuation and compliant mechanism, [website](https://doi.org/10.1088/1361-665X/ae7b95)
+
+* **[Arxiv 2026.7]** A Compact Top-Loading Robot for Endovascular Interventions: Design, Control and Evaluation, [website](https://arxiv.org/abs/2607.11779)
+
+* **[Ann. Biomed. Eng. 2026.7]** Haptic Portable Robotic Device for Automated Guidewire or Catheter Navigation in Endovascular Procedures, [website](https://doi.org/10.1007/s10439-026-04315-2)
+
+* **[TMech 2026]** LegoBot: Modular, Compact, Device-Agnostic Robot for Endovascular Catheter and Guidewire Manipulation in Stroke Thrombectomy, [website](https://doi.org/10.1109/TMECH.2026.3695773)
+
+* **[IJCARS 2026]** Contactless robotic system for linear catheter advancement using magnetic actuation, [website](https://doi.org/10.1007/s11548-026-03751-8)
+
+* **[IJMRCAS 2026]** A Novel Hybrid Gripper for Endovascular Interventions Using Collaborative Robotic Arms, [website](https://doi.org/10.1002/rcs.70253)
+
+### 4.3.2 Steerable Guidewires, Catheters and Continuum Robots - 可转向导丝导管与连续体机器人
+
+* **[RAL 2020]** Design, Modeling, and Control of a Coaxially Aligned Steerable (COAST) Guidewire Robot, [website](https://doi.org/10.1109/LRA.2020.3004782)
+
+* **[Science Robotics 2021]** Soft robotic steerable microcatheter for the endovascular treatment of cerebral disorders, [website](https://doi.org/10.1126/scirobotics.abf0601) (porcine in vivo validation; handheld hydraulic steering)
+
+* **[TMRB 2022]** Towards the Design and Development of a Robotic Transcatheter Delivery System for Mitral Valve Implant, [website](https://doi.org/10.1109/TMRB.2022.3215522)
+
+* **[RAL 2023]** Telerobotic Transcatheter Delivery System for Mitral Valve Implant, [website](https://doi.org/10.1109/LRA.2023.3265592)
+
+* **[Science Advances 2023]** A multifunctional soft robot for cardiac interventions, [website](https://doi.org/10.1126/sciadv.adi5559)
+
+* **[EMBC 2024]** Teleoperated Navigation of a Robotically Steerable Guidewire under Fluoroscopy in a Flow Environment, [website](https://doi.org/10.1109/EMBC53108.2024.10782920)
+
+* **[RAL 2024]** Design and Modeling of a Compact Spooling Mechanism for the COAST Guidewire Robot, [website](https://doi.org/10.1109/LRA.2024.3447466)
+
+* **[Sci. Rep. 2024]** Design, analysis, and demonstration of the COAST guidewire robot with middle tube rotation for endovascular interventions, [website](https://doi.org/10.1038/s41598-024-75871-7)
+
+* **[npj Robotics 2025]** A variable stiffness robotically steerable guidewire for endovascular interventions, [website](https://doi.org/10.1038/s44182-025-00029-0)
+
+* **[TMRB 2025]** Serially-Connected Soft Continuum Robots for Endovascular Emergencies, [website](https://doi.org/10.1109/TMRB.2025.3583160) (benchtop vascular model)
+
+* **[RAL 2025]** Towards a Tendon-Driven Robotically Steerable Guidewire with a Retractable Distal Balloon, [website](https://doi.org/10.1109/LRA.2025.3590303)
+
+* **[Arxiv 2025.12]** Evaluating the Navigation Capabilities of a Modified COAST Guidewire Robot in an Anatomical Phantom Model, [website](https://arxiv.org/abs/2512.13477)
+
+* **[Arxiv 2026.2]** An Anatomy-Specific Guidewire Shaping Robot for Improved Vascular Navigation, [website](https://arxiv.org/abs/2602.04050)
+
+* **[Arxiv 2026.7]** Development of a Handheld Actuation Mechanism for a Tendon-driven Robotically Steered Guidewire, [website](https://arxiv.org/abs/2607.24629)
+
+* **[Arxiv 2026.7]** Modular Robotic Catheters for Endovascular Aneurysm Repair, [website](https://arxiv.org/abs/2607.25807)
+
+* **[Ann. Biomed. Eng. 2026]** MitraNav: Design and Modeling of a Robotic System for Transseptal Mitral Valve Replacement with Dock Catheter Task-Space Control, [website](https://doi.org/10.1007/s10439-026-04154-1)
+
+* **[npj Biomed. Innov. 2026]** Handheld-controlled multi-directional bending guidewire prototype for endovascular navigation, [website](https://doi.org/10.1038/s44385-026-00116-3)
+
 <section id="paper_list"></section>
 
 # 5. Paper Lists regarding Endovascular Robot Navigation - 血管介入机器人自主导航论文列表
@@ -481,8 +569,6 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 * **[IJCARS 2026]** Catheter monitoring in intelligent endovascular navigation systems: interactive simulations and mixed reality for enhanced navigational awareness, [website](https://doi.org/10.1007/s11548-026-03731-y)
 
 * **[Arxiv 2026.7]** Learning Expert Strategy for Autonomous Robotic Endovascular Intervention via Decoupled Procedural Execution, [website](https://arxiv.org/abs/2607.00066)
-
-* **[TMech 2026]** LegoBot: Modular, Compact, Device-Agnostic Robot for Endovascular Catheter and Guidewire Manipulation in Stroke Thrombectomy, [website](https://doi.org/10.1109/TMECH.2026.3695773)
 
 * **[TBME 2026]** Autonomous Patient-Specific Geometry-Aware Planning and Control Framework for Robotic Transcatheter Tricuspid Valve Intervention, [website](https://doi.org/10.1109/TBME.2026.3725663)
 
