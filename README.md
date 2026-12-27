@@ -252,6 +252,8 @@
 
 * **[Commun. Eng. 2024]** Ex vivo validation of magnetically actuated intravascular untethered robots in a clinical setting, [website](https://www.nature.com/articles/s44172-024-00215-2)
 
+* **[Nat. Mach. Intell. 2025]** Active exploration and reconstruction of vascular networks using microrobot swarms, [website](https://doi.org/10.1038/s42256-025-01012-y)
+
 * **[Science Advances 2025]** Femtosecond laser–assisted printing of hard magnetic microrobots for swimming upstream in subcentimeter-per-second blood flow, [website](https://doi.org/10.1126/sciadv.adw1272)
 
 * **[Science 2025]** Clinically ready magnetic microrobots for targeted therapies, [website](https://pubmed.ncbi.nlm.nih.gov/41231973/)
@@ -266,6 +268,8 @@
 
 * **[Arxiv 2026.4]** A transformable slender microrobot inspired by nematode parasites for interventional endovascular surgery, [website](https://arxiv.org/abs/2604.13513)
 
+* **[Adv. Mater. 2026]** Liquid Metal Microrobots for Magnetically Guided Transvascular Navigation, [website](https://doi.org/10.1002/adma.202518382)
+
 * **[Adv. Funct. Mater. 2026]** Physiologically Adaptive Soft Millirobot for Atraumatic Endovascular Therapy, [website](https://doi.org/10.1002/adfm.202531400)
 
 * **[Science Advances 2026]** Systemic-to-local nanorobot thrombolysis, [website](https://doi.org/10.1126/sciadv.aed9464)
@@ -276,11 +280,15 @@
 
 * **[ACS Nano 2026]** Design and Applications of Magnetically Actuated Microrobots in Endovascular Embolization, [website](https://doi.org/10.1021/acsnano.6c04864)
 
+* **[Science Advances 2026]** Physics-constrained learning framework for trustworthy microrobot navigation autonomy, [website](https://doi.org/10.1126/sciadv.aef7326), [code](https://github.com/jiachizhao/PhysicsConstrainedLearningforMicrorobots)
+
 * **[BioRob 2026]** Dissolvable Sugar-Based Untethered Magnetic Robots Enabling X-Ray-Guided Navigation in Three-Dimensional Vascular Environments, [website](https://doi.org/10.1109/BioRob66782.2026.11681638)
 
 * **[Nat. Biomed. Eng. 2026]** A miniature endovascular soft robot for active blood flow regulation in occluded vessels, [website](https://doi.org/10.1038/s41551-026-01771-y)
 
 * **[Arxiv 2026.8]** Contrast-Free Autonomous Navigation of Untethered Endovascular Microrobots Using Single-Plane Fluoroscopy, [website](https://arxiv.org/abs/2608.30220)
+
+* **[Nat. Mach. Intell. 2026]** Minute-scale training for microrobot navigation, [website](https://doi.org/10.1038/s42256-026-01305-w), [code](https://github.com/yinghansun/mr-nav), [dataset](https://doi.org/10.5281/zenodo.21719761)
 
 * **[Mater. Today Bio 2026]** A magnetic nanorobot with guided aggregation and thrombin-triggered coagulation for endovascular embolization, [website](https://doi.org/10.1016/j.mtbio.2026.103596)
 
@@ -391,6 +399,8 @@
 
 * **[TBME 2026]** Asymmetric Hybrid Control with Behavioral Extraction for Flexible Instrument Elastic Rebound Suppression in Robotic Endovascular Procedures, [website](https://doi.org/10.1109/TBME.2026.3761374), [publication record](https://pubmed.ncbi.nlm.nih.gov/43192023/)
 
+* **[Intell. Robot. 2026]** Guidewire contact force estimation via stereo vision for cerebrovascular intervention, [website](https://doi.org/10.20517/ir.2026.48)
+
 * **[RBME 2026]** Advancing Embodied Intelligence in Robotic-Assisted Endovascular Procedures: A Systematic Review of AI Solutions, [website](https://doi.org/10.1109/RBME.2025.3641383)
 
 * **[TRO 2026]** Bending-Aware Vision Co-Pilot for Intelligent Robotic Assistance in Endovascular Intervention, [website](https://www.ieee-ras.org/news/bending-aware-vision-co-pilot-for-intelligent-robotic-assistance-in-endovascular-intervention/)
@@ -407,7 +417,7 @@
 
 * **[Expert Syst. 2025]** CADICA: A new dataset for coronary artery disease detection by using invasive coronary angiography, [website](https://doi.org/10.1111/exsy.13708)
 
-* **[Arxiv 2026.7]** A Multi-Center Dataset and Benchmark for SYNTAX Segmentation of Coronary Angiograms, [website](https://arxiv.org/abs/2607.22139), [dataset](https://zenodo.org/records/19958730), [code](https://github.com/cvlab-ai/cardiag-benchmark) (accepted to WACV 2027; per arXiv)
+* **[Arxiv 2026.7]** A Multi-Center Dataset and Benchmark for SYNTAX Segmentation of Coronary Angiograms, [website](https://arxiv.org/abs/2607.22139), [dataset](https://zenodo.org/records/19958730), [code](https://github.com/cvlab-ai/cardiag-benchmark) (accepted as an oral at WACV 2027; [official program](https://wacv.thecvf.com/Conferences/2027/Orals))
 
 * **[Comput. Methods Programs Biomed. 2026]** AngioCAD: A public x-ray angiography dataset and an adaptive fusion framework for stenosis detection, [website](https://doi.org/10.1016/j.cmpb.2026.109368)
 
