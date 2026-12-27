@@ -654,17 +654,3 @@ If you find this repository helpful, please consider citing:
   doi     = {10.1109/TRO.2026.3747246}
 }
 ```
-
-<section id="license"></section>
-
-# 🏷️ License - 许可证
-This repository is released under the MIT license. See [LICENSE](./LICENSE) for additional details.
-
-
-<section id="star-history"></section>
-
-# ⭐️ Star History - Star历史
-
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=Metaphysicist0/Embodied-Intelligence-in-Endovascular-Robot-Navigation&type=Date)](https://www.star-history.com/#Metaphysicist0/Embodied-Intelligence-in-Endovascular-Robot-Navigation&Date)
