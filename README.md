@@ -13,12 +13,59 @@
     <li><a href="#robotics">4. Endovascular Robotics - 血管介入手术机器人</a>
     <li><a href="#paper_list">5. Paper Lists regarding Endovascular Robot Navigation - 血管介入机器人自主导航论文列表</a></li>
     <li><a href="#medical-imaging">6. Medical Imaging for Endovascular Intervention - 血管介入医学影像</a></li>
-    <li><a href="#Contributors">7. Contributors and Institutes</a></li>
+    <li><a href="#multimodal-interaction">7. Multimodal Perception and Human–Robot Interaction for Endovascular Intervention - 血管介入多模态感知与人机交互</a></li>
+    <li><a href="#Contributors">8. Contributors and Institutes</a></li>
     <li><a href="#cite">👍 Citation - 引用</a></li>
     <li><a href="#license">🏷️ License - 许可证</a></li>
     <li><a href="#star-history">⭐️ Star History - Star历史</a></li>
   </ul>
 </nav>
+
+<section id="start"></section>
+
+# 1. Medical Background - 血管介入手术医学背景
+
+Clinical trials and guidelines below establish the clinical indications, patient outcomes and procedural context of conventional endovascular therapy; they do not establish the clinical efficacy of robotic autonomy. Robot-specific clinical evidence is collected in [Section 4](#robotics), and sensor-guided clinical evidence in [Section 7](#multimodal-interaction).
+
+## 1.1 Coronary Intervention - 冠状动脉介入
+
+* **[NEJM 2009]** Fractional Flow Reserve versus Angiography for Guiding Percutaneous Coronary Intervention, [website](https://doi.org/10.1056/NEJMoa0807611) (FAME; multicenter RCT, 1,005 patients)
+
+* **[NEJM 2018]** Five-Year Outcomes with PCI Guided by Fractional Flow Reserve, [website](https://doi.org/10.1056/NEJMoa1803538) (FAME 2; randomized comparison, 888 patients)
+
+* **[Eur. Heart J. 2024]** 2024 ESC Guidelines for the management of chronic coronary syndromes, [website](https://doi.org/10.1093/eurheartj/ehae177) (clinical guideline)
+
+## 1.2 Neurovascular Intervention - 神经血管介入
+
+* **[Lancet 2016]** Endovascular thrombectomy after large-vessel ischaemic stroke: a meta-analysis of individual patient data from five randomised trials, [website](https://doi.org/10.1016/S0140-6736(16)00163-X) (HERMES; individual-patient-data meta-analysis)
+
+* **[NEJM 2018]** Thrombectomy 6 to 24 Hours after Stroke with a Mismatch between Deficit and Infarct, [website](https://doi.org/10.1056/NEJMoa1706442) (DAWN; RCT)
+
+* **[NEJM 2018]** Thrombectomy for Stroke at 6 to 16 Hours with Selection by Perfusion Imaging, [website](https://doi.org/10.1056/NEJMoa1713973) (DEFUSE 3; RCT)
+
+* **[NEJM 2023]** Trial of Endovascular Thrombectomy for Large Ischemic Strokes, [website](https://doi.org/10.1056/NEJMoa2214403) (SELECT2; RCT)
+
+* **[Stroke 2026]** 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association, [website](https://doi.org/10.1161/STR.0000000000000513) (clinical guideline)
+
+## 1.3 Aortic and Peripheral Vascular Intervention - 主动脉及外周血管介入
+
+* **[Lancet 2016]** Endovascular versus open repair of abdominal aortic aneurysm in 15-years' follow-up of the UK endovascular aneurysm repair trial 1 (EVAR trial 1): a randomised controlled trial, [website](https://doi.org/10.1016/S0140-6736(16)31135-7) (RCT, 1,252 patients)
+
+* **[NEJM 2022]** Surgery or Endovascular Therapy for Chronic Limb-Threatening Ischemia, [website](https://doi.org/10.1056/NEJMoa2207899) (BEST-CLI; RCT, 1,830 patients in two cohorts)
+
+* **[Eur. J. Vasc. Endovasc. Surg. 2024]** European Society for Vascular Surgery (ESVS) 2024 Clinical Practice Guidelines on the Management of Abdominal Aorto-Iliac Artery Aneurysms, [website](https://doi.org/10.1016/j.ejvs.2023.11.002) (clinical guideline)
+
+## 1.4 Transcatheter Structural Heart Intervention - 经导管结构性心脏病介入
+
+* **[NEJM 2018]** Percutaneous Repair or Medical Treatment for Secondary Mitral Regurgitation, [website](https://doi.org/10.1056/NEJMoa1805374) (MITRA-FR; RCT, 304 patients)
+
+* **[NEJM 2018]** Transcatheter Mitral-Valve Repair in Patients with Heart Failure, [website](https://doi.org/10.1056/NEJMoa1806640) (COAPT; RCT)
+
+* **[NEJM 2019]** Transcatheter Aortic-Valve Replacement with a Balloon-Expandable Valve in Low-Risk Patients, [website](https://doi.org/10.1056/NEJMoa1814052) (PARTNER 3; RCT, 1,000 patients)
+
+* **[NEJM 2023]** Transcatheter Aortic-Valve Replacement in Low-Risk Patients at Five Years, [website](https://doi.org/10.1056/NEJMoa2307447) (PARTNER 3; follow-up of the same randomized cohort)
+
+* **[Eur. Heart J. 2025]** 2025 ESC/EACTS Guidelines for the management of valvular heart disease, [website](https://doi.org/10.1093/eurheartj/ehaf194) (clinical guideline)
 
 <section id="info"></section>
 
@@ -39,6 +86,8 @@
 * **[RAL 2023]** Learning Needle Pick-and-Place Without Expert Demonstrations, [website](https://ieeexplore.ieee.org/abstract/document/10100702)
 
 * **[JMLR 2023]** LapGym - An Open Source Framework for Reinforcement Learning in Robot-Assisted Laparoscopic Surgery, [website](https://www.jmlr.org/papers/v24/23-0207.html)
+
+* **[Nat. Med. 2024]** The IDEAL framework for surgical robotics: development, comparative evaluation and long-term monitoring, [website](https://doi.org/10.1038/s41591-023-02732-7)
 
 * **[Nat. Comm. 2024]** AI co-pilot bronchoscope robot, [website](https://www.nature.com/articles/s41467-023-44385-7)
 
@@ -98,17 +147,67 @@
 
 * **[IROS 2025]** Jacobian Exploratory Dual-Phase Reinforcement Learning for Dynamic Endoluminal Navigation of Deformable Continuum Robots, [website](https://arxiv.org/abs/2509.00329)
 
+* **[Arxiv 2026.4]** Open-H-Embodiment: A Large-Scale Dataset for Enabling Foundation Models in Medical Robotics, [website](https://arxiv.org/abs/2604.21017), [project](https://open-h.github.io/open-h-embodiment/)
+
+* **[Arxiv 2026.8]** NVIDIA Cosmos-H-Dreams: Real-Time Generative Physics Simulation for Surgical Robotics, [website](https://arxiv.org/abs/2608.24199)
+
 * **[RAL 2026]** Execution-Level Correction for Surgical Robot Automation via Residual Policy Learning from Human Interventions, [website](https://doi.org/10.1109/LRA.2026.3749514)
 
 <section id="algorithm"></section>
 
 # 3. Algorithm - 算法理论
 
+Representative general-purpose embodied AI methods relevant to learning, perception–action coupling, cross-embodiment transfer, world models and constraint-aware control. These works are not evidence of clinical safety or efficacy.
+
+* **[RSS 2023]** Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware, [website](https://www.roboticsproceedings.org/rss19/p016.html) (ACT)
+
+* **[RSS 2023]** RT-1: Robotics Transformer for Real-World Control at Scale, [website](https://www.roboticsproceedings.org/rss19/p025.html)
+
+* **[RSS 2023]** Diffusion Policy: Visuomotor Policy Learning via Action Diffusion, [website](https://www.roboticsproceedings.org/rss19/p026.html)
+
+* **[CoRL 2023]** RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control, [website](https://proceedings.mlr.press/v229/zitkovich23a.html)
+
 * **[TPAMI 2023]** Human-Guided Reinforcement Learning With Sim-to-Real Transfer for Autonomous Navigation, [website](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10250993)
 
-* **[Arxiv 2024.6]** OpenVLA: An Open-Source Vision-Language-Action Model, [website](https://openvla.github.io/)
+* **[ICRA 2024]** Open X-Embodiment: Robotic Learning Datasets and RT-X Models, [website](https://doi.org/10.1109/ICRA57147.2024.10611477)
 
-* **[Arxiv 2024.10]** π₀: Vision-Language-Action Flow Model for General Robot Control, [website](https://www.physicalintelligence.company/blog/pi0)
+* **[RSS 2024]** Octo: An Open-Source Generalist Robot Policy, [website](https://roboticsproceedings.org/rss20/p090.html)
+
+* **[RSS 2024]** POLICEd RL: Learning Closed-Loop Robot Control Policies with Provable Satisfaction of Hard Constraints, [website](https://www.roboticsproceedings.org/rss20/p104.html)
+
+* **[RSS 2024]** DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset, [website](https://roboticsproceedings.org/rss20/p120.html)
+
+* **[CoRL 2024]** OpenVLA: An Open-Source Vision-Language-Action Model, [website](https://proceedings.mlr.press/v270/kim25c.html), [project](https://openvla.github.io/) (PMLR proceedings published 2025)
+
+* **[Arxiv 2025.3]** GR00T N1: An Open Foundation Model for Generalist Humanoid Robots, [website](https://arxiv.org/abs/2503.14734)
+
+* **[Nature 2025]** Mastering diverse control tasks through world models, [website](https://doi.org/10.1038/s41586-025-08744-2) (DreamerV3)
+
+* **[Arxiv 2025.4]** π₀.₅: a Vision-Language-Action Model with Open-World Generalization, [website](https://arxiv.org/abs/2504.16054)
+
+* **[Arxiv 2025.6]** V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning, [website](https://arxiv.org/abs/2506.09985)
+
+* **[RSS 2025]** π₀: A Vision-Language-Action Flow Model for General Robot Control, [website](https://roboticsproceedings.org/rss21/p010.html), [project](https://www.physicalintelligence.company/blog/pi0)
+
+* **[RSS 2025]** FAST: Efficient Action Tokenization for Vision-Language-Action Models, [website](https://roboticsproceedings.org/rss21/p012.html)
+
+* **[RSS 2025]** Unified World Models: Coupling Video and Action Diffusion for Pretraining on Large Robotic Datasets, [website](https://roboticsproceedings.org/rss21/p015.html)
+
+* **[RSS 2025]** Reactive Diffusion Policy: Slow-Fast Visual-Tactile Policy Learning for Contact-Rich Manipulation, [website](https://roboticsproceedings.org/rss21/p052.html)
+
+* **[ICML 2025]** One-Step Diffusion Policy: Fast Visuomotor Policies via Diffusion Distillation, [website](https://proceedings.mlr.press/v267/wang25ba.html)
+
+* **[CoRL 2025]** CDP: Towards Robust Autoregressive Visuomotor Policy Learning via Causal Diffusion, [website](https://proceedings.mlr.press/v305/ma25c.html)
+
+* **[Arxiv 2026.1]** Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning, [website](https://arxiv.org/abs/2601.16163)
+
+* **[Arxiv 2026.2]** World Action Models are Zero-shot Policies, [website](https://arxiv.org/abs/2602.15922)
+
+* **[Arxiv 2026.5]** GE-Sim 2.0: A Roadmap Towards Comprehensive Closed-loop Video World Simulators for Robotic Manipulation, [website](https://arxiv.org/abs/2605.27491)
+
+* **[ICML 2026]** Discrete Diffusion VLA: Bringing Discrete Diffusion to Action Decoding in Vision-Language-Action Policies, [website](https://proceedings.mlr.press/v306/liang26l.html)
+
+* **[Arxiv 2026.12]** DreamPulse: Multi-Rate RGB-Event Sensing for World Action Models, [website](https://arxiv.org/abs/2612.01440)
 
 
 <section id="robotics"></section>
@@ -118,13 +217,23 @@
 * **[JACC 2013]** Safety and Feasibility of Robotic Percutaneous Coronary Intervention: PRECISE (Percutaneous Robotically-Enhanced Coronary Intervention) Study, [website](https://doi.org/10.1016/j.jacc.2012.12.045)
 
 
+* **[JACC Cardiovasc. Interv. 2017]** Demonstration of the Safety and Feasibility of Robotically Assisted Percutaneous Coronary Intervention in Complex Coronary Lesions: Results of the CORA-PCI Study (Complex Robotically Assisted Percutaneous Coronary Intervention), [website](https://doi.org/10.1016/j.jcin.2017.03.050) (nonrandomized comparison, 315 patients; 334 procedures)
+
 * **[EClinicalMedicine 2019]** Long Distance Tele-Robotic-Assisted Percutaneous Coronary Intervention: A Report of First-in-Human Experience, [website](https://pmc.ncbi.nlm.nih.gov/articles/PMC6833466/)
+
+* **[J. Neurointerv. Surg. 2020]** First-in-human, robotic-assisted neuroendovascular intervention, [website](https://doi.org/10.1136/neurintsurg-2019-015671.rep) (human case report)
 
 * **[RAL 2020]** Design, Modeling, and Control of a Coaxially Aligned Steerable (COAST) Guidewire Robot, [website](https://doi.org/10.1109/LRA.2020.3004782)
 
+* **[Neurosurgery 2021]** First in Man Pilot Feasibility Study in Extracranial Carotid Robotic-Assisted Endovascular Intervention, [website](https://doi.org/10.1093/neuros/nyaa461) (human pilot feasibility study)
+
 * **[IJMRCAS 2022]** Guidewire simulation of endovascular intervention: A systematic review, [website](https://onlinelibrary.wiley.com/doi/abs/10.1002/rcs.2444) **导丝建模**
 
+* **[J. Neurointerv. Surg. 2024]** Evaluation of effectiveness and safety of the CorPath GRX robotic system in endovascular embolization procedures of cerebral aneurysms, [website](https://doi.org/10.1136/jnis-2023-020161) (prospective multicenter study, 117 patients)
+
 * **[JACC Cardiovasc. Interv. 2024]** First-in-Man Experience of Robotic-Assisted Transcatheter Edge-to-Edge Repair With Pure Echo Guidance, [website](https://doi.org/10.1016/j.jcin.2024.03.022)
+
+* **[Stroke Vasc. Neurol. 2024]** Efficacy and safety of a neurointerventional operation robotic assistance system in cerebral angiography, [website](https://doi.org/10.1136/svn-2022-002260) (multicenter RCT, 260 enrolled; 257 completed)
 
 * **[JACC Cardiovasc. Interv. 2024]** First-in-Man Experience of Telerobotic Transcatheter Edge-to-Edge Repair With Pure Echo Guidance, [website](https://doi.org/10.1016/j.jcin.2024.08.026)
 
@@ -133,6 +242,8 @@
 * **[JACC Cardiovasc. Interv. 2025]** First-in-Man Study of Robotic-Assisted Transcatheter Edge-to-Edge Repair, [website](https://doi.org/10.1016/j.jcin.2025.01.437)
 
 * **[JAMA Neurol. 2025]** Use of a Robot-Assisted Thrombectomy System in Acute Ischemic Stroke, [website](https://doi.org/10.1001/jamaneurol.2025.0418)
+
+* **[J. Soc. Cardiovasc. Angiogr. Interv. 2025]** Robotic-Assisted Percutaneous Coronary Intervention: Final Results of the PRECISION and PRECISION GRX Studies, [website](https://doi.org/10.1016/j.jscai.2025.103655) (two prospective single-arm registries, 1,734 procedures; no manual PCI comparator)
 
 * **[Arxiv 2026.2]** An Anatomy-Specific Guidewire Shaping Robot for Improved Vascular Navigation, [website](https://arxiv.org/abs/2602.04050)
 
@@ -622,6 +733,50 @@
 * **[Med. Image Anal. 2026]** Two-stage robust 3D CTA–2D DSA alignment via vascular-aware rigid and pyramid-based hierarchical non-rigid registration, [website](https://www.sciencedirect.com/science/article/pii/S1361841526002197)
 
 * **[Arxiv 2026.11]** Every IVUS Frame in Its Place: A Zero-Install Browser Tool for Registering Intravascular Ultrasound to the Coronary Angiogram, and a Path to Angiography-Only Plaque Imaging, [website](https://arxiv.org/abs/2611.28089)
+
+<section id="multimodal-interaction"></section>
+
+# 7. Multimodal Perception and Human–Robot Interaction for Endovascular Intervention - 血管介入多模态感知与人机交互
+
+This section focuses specifically on endovascular intervention: multimodal catheter and guidewire perception, fusion of medical images with shape/force/proprioceptive measurements, haptic interfaces, shared autonomy, and their evaluation. Related robotic systems and navigation studies (including SENTANTE, force-aware control, Bending-Aware Vision Co-Pilot, and clinician–AI copilot user studies) remain in [Sections 4](#robotics) and [5](#paper_list); image-specific methods remain in [Section 6](#medical-imaging).
+
+## 7.1 Multimodal Sensing, Shape and Force Estimation - 多模态传感、形状及力觉估计
+
+* **[IJCARS 2019]** Fiber optical shape sensing of flexible instruments for endovascular navigation, [website](https://doi.org/10.1007/s11548-019-02059-0)
+
+* **[IJMRCAS 2020]** Force calibration for an endovascular robotic system with proximal force measurement, [website](https://doi.org/10.1002/rcs.2045)
+
+* **[IEEE Sensors J. 2021]** Fiber Bragg Grating-Based Force Sensing in Robot-Assisted Cardiac Interventions: A Review, [website](https://ieeexplore.ieee.org/document/9358204/)
+
+* **[IEEE Sensors J. 2021]** Robust Catheter Tracking by Fusing Electromagnetic Tracking, Fiber Bragg Grating and Sparse Fluoroscopic Images, [website](https://doi.org/10.1109/JSEN.2021.3107036)
+
+* **[BMC Surg. 2023]** Multi-mode information fusion navigation system for robot-assisted vascular interventional surgery, [website](https://doi.org/10.1186/s12893-023-01944-5)
+
+* **[RAL 2023]** Simultaneous Shape and Tip Force Sensing for the COAST Guidewire Robot, [website](https://doi.org/10.1109/LRA.2023.3267008)
+
+* **[RAL 2026]** Dynamic Referencing for 3D Localization of Fiber-Optic Shape Estimation in Endovascular Interventions, [website](https://ieeexplore.ieee.org/document/11299411/)
+
+## 7.2 Human–Robot Interaction, Haptic Feedback and Shared Autonomy - 人机交互、力反馈与共享自主
+
+* **[TRO 2019]** A Novel Robot-Assisted Endovascular Catheterization System With Haptic Force Feedback, [website](https://doi.org/10.1109/TRO.2019.2896763)
+
+* **[ICRA 2020]** Collaborative Robot-Assisted Endovascular Catheterization with Generative Adversarial Imitation Learning, [website](https://doi.org/10.1109/ICRA40945.2020.9196912)
+
+* **[Sensors 2023]** A Novel Master–Slave Interventional Surgery Robot with Force Feedback and Collaborative Operation, [website](https://doi.org/10.3390/s23073584)
+
+* **[IEEE Trans. Haptics 2025]** Development of an Intuitive Interface With Haptic Enhancement for Robot-Assisted Endovascular Intervention, [website](https://doi.org/10.1109/TOH.2023.3346479)
+
+* **[IJMRCAS 2026]** A Deep Learning-Based Human–Robot Collaborative Navigation Framework for Vascular Interventional Surgery, [website](https://doi.org/10.1002/rcs.70125)
+
+## 7.3 Clinical Evidence for Sensor-Guided Endovascular Intervention - 传感引导血管介入临床证据
+
+* **[Eur. J. Vasc. Endovasc. Surg. 2021]** First in Human Clinical Feasibility Study of Endovascular Navigation with Fiber Optic RealShape (FORS) Technology, [website](https://doi.org/10.1016/j.ejvs.2020.10.016) (prospective feasibility cohort, 22 patients; image guidance, not robot autonomy)
+
+* **[J. Vasc. Surg. 2024]** The effect of Fiber Optic RealShape technology on the reduction of radiation during complex endovascular surgery, [website](https://doi.org/10.1016/j.jvs.2023.11.002) (matched observational comparison, 19 FORS vs 45 conventional cases)
+
+* **[Eur. J. Vasc. Endovasc. Surg. 2026]** Use of Fibre Optic RealShape Technology during Complex Endovascular Aortic Repair: Results of a Transatlantic Registry, [website](https://doi.org/10.1016/j.ejvs.2026.04.029) (prospective multicenter observational registry, 313 complex EVARs; online ahead of print)
+
+* **[J. Endovasc. Ther. 2026]** Early Experience of Fiber Optic RealShape Technology in Endovascular Interventions for Peripheral Artery Disease: A Prospective Single-Center Study, [website](https://doi.org/10.1177/15266028261489173) (prospective single-center study; online ahead of print)
 
 <section id="Contributors"></section>
 
