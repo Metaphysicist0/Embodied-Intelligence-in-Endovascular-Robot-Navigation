@@ -29,11 +29,13 @@ Clinical trials and guidelines below establish the clinical indications, patient
 
 ## 1.0 Panvascular Medicine and Polyvascular Disease - 泛血管医学与多血管床疾病
 
-Panvascular medicine treats the vascular system as an interconnected whole, linking diseases across coronary, cerebrovascular, aortic, renal and peripheral vascular territories. Polyvascular disease is a narrower clinical phenotype, typically indicating disease in at least two vascular beds; structural heart procedures via vascular access are included separately for their shared interventional technologies, not classified as atherosclerosis. Foundational reference: Lanzer and Topol (eds.), [Pan Vascular Medicine: Integrated Clinical Management](https://doi.org/10.1007/978-3-642-56225-9) (Springer, 2002).
+Panvascular medicine treats the vascular system as an interconnected whole, linking diseases across coronary, cerebrovascular, aortic, renal and peripheral vascular territories. Polyvascular disease is a narrower clinical phenotype, typically indicating disease in at least two vascular beds; structural heart procedures via vascular access are included separately for their shared interventional technologies, not classified as atherosclerosis. Foundational reference: Lanzer and Topol (eds.), [Pan Vascular Medicine: Integrated Clinical Management](https://doi.org/10.1007/978-3-642-56225-9) (Springer, 2002). For the complementary device–vessel research framework, see [Section 4.3](#robotics).
 
 * **[JAMA 2010]** Comparative determinants of 4-year cardiovascular event rates in stable outpatients at risk of or with atherothrombosis, [website](https://doi.org/10.1001/jama.2010.1322) (REACH Registry; polyvascular disease associated with higher cardiovascular risk)
 
 * **[NEJM 2017]** Rivaroxaban with or without Aspirin in Stable Cardiovascular Disease, [website](https://doi.org/10.1056/NEJMoa1709118) (COMPASS; RCT, 27,395 participants with stable atherosclerotic vascular disease)
+
+* **[JAMA Netw. Open 2022]** Prevalence and Vascular Distribution of Multiterritorial Atherosclerosis Among Community-Dwelling Adults in Southeast China, [website](https://doi.org/10.1001/jamanetworkopen.2022.18307) (PRECISE baseline; 3,067 adults, eight vascular territories; 82.8% multiterritorial plaque and 13.4% multiterritorial stenosis, not symptomatic disease prevalence)
 
 * **[Eur. Heart J. 2022]** Panvascular medicine: an emerging discipline focusing on atherosclerotic diseases, [website](https://doi.org/10.1093/eurheartj/ehac448) (disciplinary framework)
 
@@ -44,6 +46,10 @@ Panvascular medicine treats the vascular system as an interconnected whole, link
 * **[Natl. Med. J. China 2024]** Chinese expert consensus on antithrombotic therapy of panvascular diseases (2024 edition), [website](https://doi.org/10.3760/cma.j.cn112137-20231101-00959) (Chinese consensus)
 
 * **[Eur. Heart J. 2024]** 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases, [website](https://doi.org/10.1093/eurheartj/ehae179) (clinical guideline; includes polyvascular disease)
+
+* **[Postgrad. Med. J. 2026]** A clinical staging system for panvascular disease, [website](https://doi.org/10.1093/postmj/qgaf151) (proposed four-stage disease framework; not a validated staging system)
+
+* **[J. Stroke Cerebrovasc. Dis. 2026]** Serum lipid profiles and the burden of polyvascular atherosclerosis: a cross-sectional CTA-based study in a Chinese cohort, [website](https://doi.org/10.1016/j.jstrokecerebrovasdis.2026.108715) (BHC-C registry subset; 719 patients with combined coronary, extracranial and intracranial CTA)
 
 ## 1.1 Coronary Intervention - 冠状动脉介入
 
@@ -67,7 +73,11 @@ Panvascular medicine treats the vascular system as an interconnected whole, link
 
 ## 1.3 Aortic and Peripheral Vascular Intervention - 主动脉及外周血管介入
 
+* **[NEJM 2014]** Stenting and Medical Therapy for Atherosclerotic Renal-Artery Stenosis, [website](https://doi.org/10.1056/NEJMoa1310753) (CORAL; 947 randomized, 931 analyzed; no significant primary composite benefit of stenting added to medical therapy)
+
 * **[Lancet 2016]** Endovascular versus open repair of abdominal aortic aneurysm in 15-years' follow-up of the UK endovascular aneurysm repair trial 1 (EVAR trial 1): a randomised controlled trial, [website](https://doi.org/10.1016/S0140-6736(16)31135-7) (RCT, 1,252 patients)
+
+* **[Hypertension 2022]** Revascularization for Renovascular Disease: A Scientific Statement From the American Heart Association, [website](https://doi.org/10.1161/HYP.0000000000000217) (clinical scientific statement on selected renovascular disease presentations)
 
 * **[NEJM 2022]** Surgery or Endovascular Therapy for Chronic Limb-Threatening Ischemia, [website](https://doi.org/10.1056/NEJMoa2207899) (BEST-CLI; RCT, 1,830 patients in two cohorts)
 
@@ -165,7 +175,11 @@ Panvascular medicine treats the vascular system as an interconnected whole, link
 
 * **[IROS 2025]** Jacobian Exploratory Dual-Phase Reinforcement Learning for Dynamic Endoluminal Navigation of Deformable Continuum Robots, [website](https://arxiv.org/abs/2509.00329)
 
+* **[Arxiv 2025.12]** SurgWorld: Learning Surgical Robot Policies from Videos via World Modeling, [website](https://arxiv.org/abs/2512.23162)
+
 * **[Arxiv 2026.4]** Open-H-Embodiment: A Large-Scale Dataset for Enabling Foundation Models in Medical Robotics, [website](https://arxiv.org/abs/2604.21017), [project](https://open-h.github.io/open-h-embodiment/)
+
+* **[Arxiv 2026.8]** Surgical WAM: A World-Action Model for Data-Efficient Surgical Robot Learning, [website](https://arxiv.org/abs/2608.11204)
 
 * **[Arxiv 2026.8]** NVIDIA Cosmos-H-Dreams: Real-Time Generative Physics Simulation for Surgical Robotics, [website](https://arxiv.org/abs/2608.24199)
 
@@ -227,6 +241,8 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 
 * **[Arxiv 2026.12]** DreamPulse: Multi-Rate RGB-Event Sensing for World Action Models, [website](https://arxiv.org/abs/2612.01440)
 
+* **[Arxiv 2026.12]** Motion World Models for Robot Control, [website](https://arxiv.org/abs/2612.41448)
+
 
 <section id="robotics"></section>
 
@@ -249,6 +265,8 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 
 * **[IJMRCAS 2022]** Guidewire simulation of endovascular intervention: A systematic review, [website](https://onlinelibrary.wiley.com/doi/abs/10.1002/rcs.2444) **导丝建模**
 
+* **[EuroIntervention 2023]** Evaluation of the R-One robotic system for percutaneous coronary intervention: the R-EVOLUTION study, [website](https://doi.org/10.4244/EIJ-D-22-00642) (prospective single-arm study, 62 patients; technical success 59/62, manual conversion 3/62)
+
 * **[J. Neurointerv. Surg. 2024]** Evaluation of effectiveness and safety of the CorPath GRX robotic system in endovascular embolization procedures of cerebral aneurysms, [website](https://doi.org/10.1136/jnis-2023-020161) (prospective multicenter study, 117 patients)
 
 * **[JACC Cardiovasc. Interv. 2024]** First-in-Man Experience of Robotic-Assisted Transcatheter Edge-to-Edge Repair With Pure Echo Guidance, [website](https://doi.org/10.1016/j.jcin.2024.03.022)
@@ -261,19 +279,27 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 
 * **[JACC Cardiovasc. Interv. 2025]** First-in-Man Study of Robotic-Assisted Transcatheter Edge-to-Edge Repair, [website](https://doi.org/10.1016/j.jcin.2025.01.437)
 
-* **[JAMA Neurol. 2025]** Use of a Robot-Assisted Thrombectomy System in Acute Ischemic Stroke, [website](https://doi.org/10.1001/jamaneurol.2025.0418)
+* **[JAMA Neurol. 2025]** Use of a Robot-Assisted Thrombectomy System in Acute Ischemic Stroke, [website](https://doi.org/10.1001/jamaneurol.2025.0418) (RATIONAL; prospective exploratory series, 10 patients; joystick-controlled thrombectomy stage only; planned manual procedural steps remain)
 
 * **[J. Soc. Cardiovasc. Angiogr. Interv. 2025]** Robotic-Assisted Percutaneous Coronary Intervention: Final Results of the PRECISION and PRECISION GRX Studies, [website](https://doi.org/10.1016/j.jscai.2025.103655) (two prospective single-arm registries, 1,734 procedures; no manual PCI comparator)
+
+* **[J. Geriatr. Cardiol. 2025]** Robot-assisted percutaneous coronary intervention: a prospective, multicenter, randomized controlled, non-inferiority clinical trial, [website](https://doi.org/10.26599/1671-5411.2025.08.008) (ETcath200; 152 randomized; lower operator exposure, longer procedure and fluoroscopy times; planned bedside steps)
 
 * **[JACC Cardiovasc. Interv. 2026]** Fully Teleoperated Peripheral Endovascular Interventions With a Novel Robotic System: A First in Human Study, [website](https://doi.org/10.1016/j.jcin.2025.12.021)
 
 * **[Cardiovasc. Intervent. Radiol. 2026]** Evaluation of Fully Teleoperated Robotic Endovascular Interventions with Haptic Feedback: The SENTANTE Endovascular Robotic System, [website](https://doi.org/10.1007/s00270-026-04375-w)
+
+* **[J. Neurointerv. Surg. 2026]** Safety and efficacy of cerebral robot assisted angiography: randomized comparison of robotic versus manual procedures, [website](https://doi.org/10.1136/jnis-2025-023412) (PANVIS-A; multicenter RCT, 130 patients; lower primary-operator radiation dose; diagnostic angiography)
+
+* **[AsiaIntervention 2026]** A randomised clinical trial investigating robotic-assisted percutaneous coronary intervention: the PARTY trial, [website](https://doi.org/10.4244/AIJ-D-25-00066) (148 randomized; primary patient radiation endpoint not significant by intention to treat; lower operator exposure; manual conversion 7/72 robotic assignments)
 
 * **[TIM 2026]** Sensorless Estimation of Distributed Contact Forces for Interventional Guidewires Using a Planar Elastic Rod Model, [website](https://doi.org/10.1109/TIM.2026.3723488)
 
 * **[Nat. Biomed. Eng. 2026]** Iontronic tip-sensing guidewires, [website](https://doi.org/10.1038/s41551-025-01548-9)
 
 * **[CVIR Endovascular 2026]** Portable endovascular disposable robotic assistant (PEDRA) for image-guided peripheral endovascular interventions: technical feasibility, safety, and future implications, [website](https://doi.org/10.1186/s42155-026-00789-2)
+
+* **[Catheter. Cardiovasc. Interv. 2026]** Comparative Outcomes of Robotic-Assisted Versus Manual Percutaneous Coronary Intervention Using a Four-Channel Robotic Platform, [website](https://doi.org/10.1002/ccd.71035) (online-first; pilot, 10 robotic vs 30 manual; dual-wire side-branch protection in 3 robotic cases; procedures longer)
 
 * **[Arxiv 2026.11]** Remote Teleoperation of Endovascular Robots: A Network Emulation Framework for Systematic Performance Evaluation, [website](https://arxiv.org/abs/2611.24280)
 
@@ -419,7 +445,9 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 
 ## 4.3 Endovascular Robot Hardware and Mechanism Design - 血管介入机器人本体与硬件设计
 
-This section covers physical endovascular robot platforms, instrument actuation and mechanical transmission, sterile interfaces, steerable guidewires/catheters, continuum and soft robots. Clinical robot-system studies remain above; magnetically steered intravascular tools are in Section 4.1, wireless miniature robots in Section 4.2, sensor and interaction technologies in [Section 7](#multimodal-interaction). Hardware-specific studies need not include learning-based control.
+This section covers physical endovascular robot platforms, instrument actuation and mechanical transmission, sterile interfaces, steerable guidewires/catheters, continuum and soft robots. Clinical robot-system studies remain above; magnetically steered intravascular tools are in Section 4.1, wireless miniature robots in Section 4.2, sensor and interaction technologies in [Section 7](#multimodal-interaction). Hardware-specific studies need not include learning-based control. The four-channel robotic PCI clinical pilot is listed in [Section 4](#robotics) with the patient comparisons.
+
+* **[Eur. Heart J. 2025]** The foundation and development of China’s National Basic Science Center for panvascular interventional complex systems: pioneering device-vessel suitcordance research, [website](https://doi.org/10.1093/eurheartj/ehaf418) (device–vessel research framework, not a clinical comparison)
 
 ### 4.3.1 Proximal Actuation, Drive Mechanisms and Robot Platforms - 近端驱动、执行机构及机器人平台
 
@@ -828,6 +856,8 @@ This section focuses specifically on endovascular intervention: multimodal cathe
 
 ## 7.1 Multimodal Sensing, Shape and Force Estimation - 多模态传感、形状及力觉估计
 
+Related studies include the planar distributed contact-force estimator in [Section 4](#robotics) and the stereo X-ray plus proximal-motion-history tip-force estimator in [Section 5](#paper_list); neither is a human clinical force validation.
+
 * **[IJCARS 2019]** Fiber optical shape sensing of flexible instruments for endovascular navigation, [website](https://doi.org/10.1007/s11548-019-02059-0)
 
 * **[IJMRCAS 2020]** Force calibration for an endovascular robotic system with proximal force measurement, [website](https://doi.org/10.1002/rcs.2045)
@@ -840,7 +870,13 @@ This section focuses specifically on endovascular intervention: multimodal cathe
 
 * **[RAL 2023]** Simultaneous Shape and Tip Force Sensing for the COAST Guidewire Robot, [website](https://doi.org/10.1109/LRA.2023.3267008)
 
+* **[RAL 2025]** Sensor-Free Strategy for Estimating Guidewire/Catheter Shape and Contact Force in Endovascular Interventions, [website](https://doi.org/10.1109/LRA.2024.3504236) (model-based phantom evaluation)
+
 * **[RAL 2026]** Dynamic Referencing for 3D Localization of Fiber-Optic Shape Estimation in Endovascular Interventions, [website](https://ieeexplore.ieee.org/document/11299411/)
+
+* **[ICUFN 2026]** From Synchronized Testbed to MaskForceNet: End-to-End Force Estimation for Neurovascular Guidewires, [website](https://doi.org/10.1109/ICUFN69619.2026.11628688) (biplane video and robot kinematic priors; bench force estimation)
+
+* **[Med. Biol. Eng. Comput. 2026]** Visual estimation of guidewire contact forces by integrating multi-scale features and region mask, [website](https://doi.org/10.1007/s11517-026-03690-1) (planar images; predefined contact regions on a printed phantom)
 
 ## 7.2 Human–Robot Interaction, Haptic Feedback and Shared Autonomy - 人机交互、力反馈与共享自主
 
