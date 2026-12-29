@@ -69,6 +69,8 @@ Panvascular medicine treats the vascular system as an interconnected whole, link
 
 * **[NEJM 2023]** Trial of Endovascular Thrombectomy for Large Ischemic Strokes, [website](https://doi.org/10.1056/NEJMoa2214403) (SELECT2; RCT)
 
+* **[Radiology 2025]** Stent-Assisted Angioplasty in Symptomatic Intracranial Stenosis without Adjacent Branch Atheromatous Disease: A Randomized Trial with Patients Selected by Using Three-Dimensional Rotational Angiography, [website](https://doi.org/10.1148/radiol.243860) (150 randomized; stenting vs medical therapy; no significant difference in primary clinical composite endpoint)
+
 * **[Stroke 2026]** 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association, [website](https://doi.org/10.1161/STR.0000000000000513) (clinical guideline)
 
 ## 1.3 Aortic and Peripheral Vascular Intervention - 主动脉及外周血管介入
@@ -94,6 +96,8 @@ Panvascular medicine treats the vascular system as an interconnected whole, link
 * **[NEJM 2023]** Transcatheter Aortic-Valve Replacement in Low-Risk Patients at Five Years, [website](https://doi.org/10.1056/NEJMoa2307447) (PARTNER 3; follow-up of the same randomized cohort)
 
 * **[Eur. Heart J. 2025]** 2025 ESC/EACTS Guidelines for the management of valvular heart disease, [website](https://doi.org/10.1093/eurheartj/ehaf194) (clinical guideline)
+
+* **[JASE 2026]** Guidelines for the Intraprocedural Imaging for Mitral Valve Transcatheter Edge-to-Edge Repair (M-TEER): Recommendations from the American Society of Echocardiography, [website](https://doi.org/10.1016/j.echo.2026.03.003) (clinical guideline), [correction](https://doi.org/10.1016/j.echo.2026.07.012)
 
 <section id="info"></section>
 
@@ -183,6 +187,10 @@ Panvascular medicine treats the vascular system as an interconnected whole, link
 
 * **[Arxiv 2026.8]** NVIDIA Cosmos-H-Dreams: Real-Time Generative Physics Simulation for Surgical Robotics, [website](https://arxiv.org/abs/2608.24199)
 
+* **[Arxiv 2026.9]** Scanning While Imagining: A Scene-Graph World Model for Robotic Ultrasound Navigation, [website](https://arxiv.org/abs/2609.32837) (CT-supervised anatomical graph prediction; registered phantom navigation)
+
+* **[Arxiv 2026.12]** Fully autonomous long-horizon robotic in vivo surgery enabled by structural priors and embodied foundation model, [website](https://arxiv.org/abs/2612.09684) (SharpSurg; three live pigs, five surgeon takeover events; preprint)
+
 * **[RAL 2026]** Execution-Level Correction for Surgical Robot Automation via Residual Policy Learning from Human Interventions, [website](https://doi.org/10.1109/LRA.2026.3749514)
 
 <section id="algorithm"></section>
@@ -241,6 +249,12 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 
 * **[Arxiv 2026.12]** DreamPulse: Multi-Rate RGB-Event Sensing for World Action Models, [website](https://arxiv.org/abs/2612.01440)
 
+* **[Arxiv 2026.12]** Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting, [website](https://arxiv.org/abs/2612.36153)
+
+* **[Arxiv 2026.12]** PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh, [website](https://arxiv.org/abs/2612.37657)
+
+* **[Arxiv 2026.12]** GRAM: Geometric Relational Action Model for Robotic Manipulation, [website](https://arxiv.org/abs/2612.40603)
+
 * **[Arxiv 2026.12]** Motion World Models for Robot Control, [website](https://arxiv.org/abs/2612.41448)
 
 
@@ -253,7 +267,11 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 * **[JACC 2013]** Safety and Feasibility of Robotic Percutaneous Coronary Intervention: PRECISE (Percutaneous Robotically-Enhanced Coronary Intervention) Study, [website](https://doi.org/10.1016/j.jacc.2012.12.045)
 
 
+* **[J. Endovasc. Ther. 2015]** Feasibility and Safety of Renal and Visceral Target Vessel Cannulation Using Robotically Steerable Catheters During Complex Endovascular Aortic Procedures, [website](https://doi.org/10.1177/1526602815573228) (Magellan; 15 patients, 30/37 target vessels robotically cannulated, 7 manual rescues)
+
 * **[JACC Cardiovasc. Interv. 2016]** Feasibility and Safety of Robotic Peripheral Vascular Interventions: Results of the RAPID Trial, [website](https://doi.org/10.1016/j.jcin.2016.07.002) (prospective single-arm trial, 20 patients)
+
+* **[Eur. J. Vasc. Endovasc. Surg. 2017]** Robotic Arch Catheter Placement Reduces Cerebral Embolization During Thoracic Endovascular Aortic Repair (TEVAR), [website](https://doi.org/10.1016/j.ejvs.2016.10.017) (11 patients; within-patient comparison, transcranial Doppler surrogate rather than clinical stroke outcome)
 
 * **[JACC Cardiovasc. Interv. 2017]** Demonstration of the Safety and Feasibility of Robotically Assisted Percutaneous Coronary Intervention in Complex Coronary Lesions: Results of the CORA-PCI Study (Complex Robotically Assisted Percutaneous Coronary Intervention), [website](https://doi.org/10.1016/j.jcin.2017.03.050) (nonrandomized comparison, 315 patients; 334 procedures)
 
@@ -285,9 +303,13 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 
 * **[J. Geriatr. Cardiol. 2025]** Robot-assisted percutaneous coronary intervention: a prospective, multicenter, randomized controlled, non-inferiority clinical trial, [website](https://doi.org/10.26599/1671-5411.2025.08.008) (ETcath200; 152 randomized; lower operator exposure, longer procedure and fluoroscopy times; planned bedside steps)
 
-* **[JACC Cardiovasc. Interv. 2026]** Fully Teleoperated Peripheral Endovascular Interventions With a Novel Robotic System: A First in Human Study, [website](https://doi.org/10.1016/j.jcin.2025.12.021)
+* **[Cardiovasc. Revasc. Med. 2026]** Evaluation of the CorPath-GRX technIQ automated movements during robotic-PCI (NAVIGATE GRX study), [website](https://doi.org/10.1016/j.carrev.2025.05.027) (49 patients, 55 vessels; technIQ ON vs OFF, no established clinical advantage)
 
-* **[Cardiovasc. Intervent. Radiol. 2026]** Evaluation of Fully Teleoperated Robotic Endovascular Interventions with Haptic Feedback: The SENTANTE Endovascular Robotic System, [website](https://doi.org/10.1007/s00270-026-04375-w)
+* **[JACC Cardiovasc. Interv. 2026]** Fully Teleoperated Peripheral Endovascular Interventions With a Novel Robotic System: A First in Human Study, [website](https://doi.org/10.1016/j.jcin.2025.12.021) (SENTANTE first-in-human, 10 patients; 10 diagnostic and 11 therapeutic procedures; manual device loading and removal, no haptic-off comparator)
+
+* **[Cardiovasc. Intervent. Radiol. 2026]** Evaluation of Fully Teleoperated Robotic Endovascular Interventions with Haptic Feedback: The SENTANTE Endovascular Robotic System, [website](https://doi.org/10.1007/s00270-026-04375-w) (preclinical; 6 swine, 18 procedures)
+
+* **[JVIR 2026]** In Vivo Evaluation of a Disposable Endovascular Robotic System for Arterial Peripheral Vascular Interventions: A Multicenter Feasibility Study, [website](https://doi.org/10.1016/j.jvir.2026.108591) (ACCESS-PVI; prospective single-arm study, 20 patients; 20/20 robotic target-navigation success, not full robotic treatment)
 
 * **[J. Neurointerv. Surg. 2026]** Safety and efficacy of cerebral robot assisted angiography: randomized comparison of robotic versus manual procedures, [website](https://doi.org/10.1136/jnis-2025-023412) (PANVIS-A; multicenter RCT, 130 patients; lower primary-operator radiation dose; diagnostic angiography)
 
@@ -297,13 +319,13 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 
 * **[Nat. Biomed. Eng. 2026]** Iontronic tip-sensing guidewires, [website](https://doi.org/10.1038/s41551-025-01548-9)
 
-* **[CVIR Endovascular 2026]** Portable endovascular disposable robotic assistant (PEDRA) for image-guided peripheral endovascular interventions: technical feasibility, safety, and future implications, [website](https://doi.org/10.1186/s42155-026-00789-2)
+* **[CVIR Endovascular 2026]** Portable endovascular disposable robotic assistant (PEDRA) for image-guided peripheral endovascular interventions: technical feasibility, safety, and future implications, [website](https://doi.org/10.1186/s42155-026-00789-2) (retrospective 20-patient series; all procedures completed, 15/20 fully robotic target selection, 5 hardware-related manual conversions)
 
 * **[Catheter. Cardiovasc. Interv. 2026]** Comparative Outcomes of Robotic-Assisted Versus Manual Percutaneous Coronary Intervention Using a Four-Channel Robotic Platform, [website](https://doi.org/10.1002/ccd.71035) (online-first; pilot, 10 robotic vs 30 manual; dual-wire side-branch protection in 3 robotic cases; procedures longer)
 
 * **[Arxiv 2026.11]** Remote Teleoperation of Endovascular Robots: A Network Emulation Framework for Systematic Performance Evaluation, [website](https://arxiv.org/abs/2611.24280)
 
-* **[Card. Fail. Rev. 2026]** First-in-the-world Remote, Transatlantic Robotic-Guided Thrombectomy in a Perfused Human Cadaveric Model Using the Sentante Endovascular Robotic Platform, [website](https://doi.org/10.15420/cfr.2026.23), [full text](https://discovery.dundee.ac.uk/ws/portalfiles/portal/182280473/CFR_Grunwald_WEB.pdf)
+* **[Card. Fail. Rev. 2026]** First-in-the-world Remote, Transatlantic Robotic-Guided Thrombectomy in a Perfused Human Cadaveric Model Using the Sentante Endovascular Robotic Platform, [website](https://doi.org/10.15420/cfr.2026.23), [full text](https://discovery.dundee.ac.uk/ws/portalfiles/portal/182280473/CFR_Grunwald_WEB.pdf) (perfused cadaver study, 3 cadavers and 11 procedures; not live-patient evidence)
 
 * **[Adv. Healthcare Mater. 2026]** Magnetically Guided Swelling Hydrogel Coils for Adaptive Embolization of Irregular Aneurysms, [website](https://doi.org/10.1002/adhm.72016)
 
@@ -475,6 +497,8 @@ This section covers physical endovascular robot platforms, instrument actuation 
 
 * **[npj Robotics 2025]** Dual Active Tilted Roller Actuation System (DATRAS) with an electromagnetic actuation system for vascular intervention, [website](https://doi.org/10.1038/s44182-025-00023-6)
 
+* **[ASME DMD 2026]** Friction Characterization of a Roller-Drive Mechanism for Robotic Motion Control of Guidewires, [website](https://doi.org/10.1115/DMD2026-1086) (bench characterization of guidewire–catheter friction and roller traction)
+
 * **[Smart Mater. Struct. 2026]** A dual-microgripper biomimetic feeding system for vascular intervention using piezo-actuation and compliant mechanism, [website](https://doi.org/10.1088/1361-665X/ae7b95)
 
 * **[Arxiv 2026.7]** A Compact Top-Loading Robot for Endovascular Interventions: Design, Control and Evaluation, [website](https://arxiv.org/abs/2607.11779)
@@ -522,6 +546,8 @@ This section covers physical endovascular robot platforms, instrument actuation 
 * **[Ann. Biomed. Eng. 2026]** MitraNav: Design and Modeling of a Robotic System for Transseptal Mitral Valve Replacement with Dock Catheter Task-Space Control, [website](https://doi.org/10.1007/s10439-026-04154-1)
 
 * **[npj Biomed. Innov. 2026]** Handheld-controlled multi-directional bending guidewire prototype for endovascular navigation, [website](https://doi.org/10.1038/s44385-026-00116-3)
+
+* **[Adv. Mater. 2026]** Acoustic Micro-Guidewire With Imaging-Guided Steering for Interventional Therapy, [website](https://doi.org/10.1002/adma.76182) (online-first; acoustic steering and microvascular network navigation, preclinical)
 
 <section id="paper_list"></section>
 
@@ -624,7 +650,7 @@ This section covers physical endovascular robot platforms, instrument actuation 
 
 * **[TBME 2026]** Asymmetric Hybrid Control with Behavioral Extraction for Flexible Instrument Elastic Rebound Suppression in Robotic Endovascular Procedures, [website](https://doi.org/10.1109/TBME.2026.3761374), [publication record](https://pubmed.ncbi.nlm.nih.gov/43192023/)
 
-* **[Intell. Robot. 2026]** Guidewire contact force estimation via stereo vision for cerebrovascular intervention, [website](https://doi.org/10.20517/ir.2026.48)
+* **[Intell. Robot. 2026]** Guidewire contact force estimation via stereo vision for cerebrovascular intervention, [website](https://doi.org/10.20517/ir.2026.48) (stereo X-ray, registered anatomy and proximal motion history; tip-force phantom validation, 5 Hz image acquisition and 14 ms per-frame computation)
 
 * **[RBME 2026]** Advancing Embodied Intelligence in Robotic-Assisted Endovascular Procedures: A Systematic Review of AI Solutions, [website](https://doi.org/10.1109/RBME.2025.3641383)
 
@@ -798,6 +824,8 @@ This section covers physical endovascular robot platforms, instrument actuation 
 
 * **[TBME 2026]** Vascular Anatomy-Aware Self-Supervised Pre-Training for X-Ray Angiogram Analysis, [website](https://doi.org/10.1109/TBME.2026.3745895), [AAAI 2026 conference version](https://ojs.aaai.org/index.php/AAAI/article/view/42503), [dataset](https://huggingface.co/datasets/waha2000huang/XA-170K)
 
+* **[Sci. Rep. 2026]** Deep dynamic coronary roadmap guidance in percutaneous coronary intervention: a deep learning approach, [website](https://doi.org/10.1038/s41598-026-75662-2) (retrospective angiography; artery and catheter segmentation with motion compensation)
+
 * **[Arxiv 2026.10]** Self-training for cross-centre coronary vessel segmentation in X-ray angiography using pre-contrast frame subtraction, [website](https://arxiv.org/abs/2610.40302)
 
 * **[J. Imaging Inform. Med. 2026]** HTC-SGA Former: A Hybrid Transformer-CNN Network with Self-Guided Attention and a New Boundary-Weighted Adaptive Loss for Coronary DSA Vessel Segmentation, [website](https://doi.org/10.1007/s10278-026-02553-3)
@@ -870,6 +898,8 @@ Related studies include the planar distributed contact-force estimator in [Secti
 
 * **[RAL 2023]** Simultaneous Shape and Tip Force Sensing for the COAST Guidewire Robot, [website](https://doi.org/10.1109/LRA.2023.3267008)
 
+* **[TIM 2024]** Deep-Learning-Based Force Sensing Method for a Flexible Endovascular Surgery Robot, [website](https://doi.org/10.1109/TIM.2024.3381290) (robot motion and soft-gripper deformation; operating force/torque in phantom)
+
 * **[RAL 2025]** Sensor-Free Strategy for Estimating Guidewire/Catheter Shape and Contact Force in Endovascular Interventions, [website](https://doi.org/10.1109/LRA.2024.3504236) (model-based phantom evaluation)
 
 * **[RAL 2026]** Dynamic Referencing for 3D Localization of Fiber-Optic Shape Estimation in Endovascular Interventions, [website](https://ieeexplore.ieee.org/document/11299411/)
@@ -880,21 +910,37 @@ Related studies include the planar distributed contact-force estimator in [Secti
 
 ## 7.2 Human–Robot Interaction, Haptic Feedback and Shared Autonomy - 人机交互、力反馈与共享自主
 
+* **[IROS 2018]** Haptic Feedback and Dynamic Active Constraints for Robot-Assisted Endovascular Catheterization, [website](https://doi.org/10.1109/IROS.2018.8593628) (combined visual/haptic constraints; physical phantom, 10 non-clinical participants)
+
 * **[TRO 2019]** A Novel Robot-Assisted Endovascular Catheterization System With Haptic Force Feedback, [website](https://doi.org/10.1109/TRO.2019.2896763)
 
 * **[ICRA 2020]** Collaborative Robot-Assisted Endovascular Catheterization with Generative Adversarial Imitation Learning, [website](https://doi.org/10.1109/ICRA40945.2020.9196912)
 
 * **[Sensors 2023]** A Novel Master–Slave Interventional Surgery Robot with Force Feedback and Collaborative Operation, [website](https://doi.org/10.3390/s23073584)
 
+* **[IJCARS 2023]** Comparative verification of control methodology for robotic interventional neuroradiology procedures, [website](https://doi.org/10.1007/s11548-023-02991-2) (simulator comparison, 9 clinicians; no significant independent haptic on/off effect)
+
+* **[TVCG 2025]** Comparative Analysis of Interactive Modalities for Intuitive Endovascular Interventions, [website](https://doi.org/10.1109/TVCG.2024.3362628) (15-user phantom study; input and display modality comparison)
+
 * **[IEEE Trans. Haptics 2025]** Development of an Intuitive Interface With Haptic Enhancement for Robot-Assisted Endovascular Intervention, [website](https://doi.org/10.1109/TOH.2023.3346479)
+
+* **[CDBME 2025]** Experimental Comparison of Control Methods for Endovascular Robots with Haptic Feedback, [website](https://doi.org/10.1515/cdbme-2025-0314) (12 non-clinical participants in simulation; no significant reduction in peak interaction force)
 
 * **[IJMRCAS 2026]** A Deep Learning-Based Human–Robot Collaborative Navigation Framework for Vascular Interventional Surgery, [website](https://doi.org/10.1002/rcs.70125)
 
+* **[Adv. Intell. Syst. 2026]** A Multidimensional Perspective on Network Conditions in Telesurgery, [website](https://doi.org/10.1002/aisy.70546) (magnetic neurovascular teleoperation; optical phantom, 8 engineers)
+
+See also the network emulation study of endovascular teleoperation in [Section 4](#robotics).
+
 ## 7.3 Clinical Evidence for Sensor-Guided Endovascular Intervention - 传感引导血管介入临床证据
+
+See also the SENTANTE human teleoperation and haptic-feedback study in [Section 4](#robotics); there was no haptic-off comparison.
 
 * **[Eur. J. Vasc. Endovasc. Surg. 2021]** First in Human Clinical Feasibility Study of Endovascular Navigation with Fiber Optic RealShape (FORS) Technology, [website](https://doi.org/10.1016/j.ejvs.2020.10.016) (prospective feasibility cohort, 22 patients; image guidance, not robot autonomy)
 
 * **[J. Vasc. Surg. 2024]** The effect of Fiber Optic RealShape technology on the reduction of radiation during complex endovascular surgery, [website](https://doi.org/10.1016/j.jvs.2023.11.002) (matched observational comparison, 19 FORS vs 45 conventional cases)
+
+* **[Eur. Heart J. Imaging Methods Pract. 2026]** Artificial intelligence based fusion imaging streamlining mitral transcatheter edge-to-edge repair, [website](https://doi.org/10.1093/ehjimp/qyag048) (51 DeviceGuide-assisted procedures; user questionnaire, no comparator; imaging guidance rather than robot autonomy)
 
 * **[Eur. J. Vasc. Endovasc. Surg. 2026]** Use of Fibre Optic RealShape Technology during Complex Endovascular Aortic Repair: Results of a Transatlantic Registry, [website](https://doi.org/10.1016/j.ejvs.2026.04.029) (prospective multicenter observational registry, 313 complex EVARs; online ahead of print)
 
