@@ -99,6 +99,8 @@ Panvascular medicine treats the vascular system as an interconnected whole, link
 
 * **[JASE 2026]** Guidelines for the Intraprocedural Imaging for Mitral Valve Transcatheter Edge-to-Edge Repair (M-TEER): Recommendations from the American Society of Echocardiography, [website](https://doi.org/10.1016/j.echo.2026.03.003) (clinical guideline), [correction](https://doi.org/10.1016/j.echo.2026.07.012)
 
+* **[J. Thorac. Cardiovasc. Surg. 2026]** Real-World Outcomes after Simplified Mitral Valve Transcatheter Edge-to-Edge Repair under Sole Transesophageal Echocardiographic Guidance, [website](https://doi.org/10.1016/j.jtcvs.2026.07.018) (online-first; retrospective comparison, 386 patients (TEE only 286 vs TEE plus fluoroscopy 100); nonrobotic)
+
 <section id="info"></section>
 
 # 2. Embodied Intelligence in Medical Robotics - 医疗机器人具身智能
@@ -257,6 +259,8 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 
 * **[Arxiv 2026.12]** Motion World Models for Robot Control, [website](https://arxiv.org/abs/2612.41448)
 
+* **[Arxiv 2026.12]** Teaching World Action Models to Put the Future into Words, [website](https://arxiv.org/abs/2612.42047) (language and video future prediction; RoboLab benchmark)
+
 
 <section id="robotics"></section>
 
@@ -285,17 +289,21 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 
 * **[EuroIntervention 2023]** Evaluation of the R-One robotic system for percutaneous coronary intervention: the R-EVOLUTION study, [website](https://doi.org/10.4244/EIJ-D-22-00642) (prospective single-arm study, 62 patients; technical success 59/62, manual conversion 3/62)
 
+* **[JVIR 2023]** Robot-Assisted Transarterial Chemoembolization of Hepatocellular Carcinoma Using a Coaxial Microcatheter Driving Controller-Responder Robot System: Clinical Pilot Study, [website](https://doi.org/10.1016/j.jvir.2023.06.004) (nonrandomized pilot, 5 robotic vs 5 manual; 4/5 robotic technical success, 8/30 workflow steps robotized)
+
 * **[J. Neurointerv. Surg. 2024]** Evaluation of effectiveness and safety of the CorPath GRX robotic system in endovascular embolization procedures of cerebral aneurysms, [website](https://doi.org/10.1136/jnis-2023-020161) (prospective multicenter study, 117 patients)
 
 * **[JACC Cardiovasc. Interv. 2024]** First-in-Man Experience of Robotic-Assisted Transcatheter Edge-to-Edge Repair With Pure Echo Guidance, [website](https://doi.org/10.1016/j.jcin.2024.03.022)
 
-* **[Stroke Vasc. Neurol. 2024]** Efficacy and safety of a neurointerventional operation robotic assistance system in cerebral angiography, [website](https://doi.org/10.1136/svn-2022-002260) (multicenter RCT, 260 enrolled; 257 completed)
+* **[Stroke Vasc. Neurol. 2024]** Efficacy and safety of a neurointerventional operation robotic assistance system in cerebral angiography, [website](https://doi.org/10.1136/svn-2022-002260) (YDHB-NS01; multicenter RCT, 260 enrolled; 257 completed), [ERASE Ver 2.0 trial protocol](https://doi.org/10.1007/s10143-026-04577-3) (660 planned at 7 centers; no results)
+
+* **[J. Neurointerv. Surg. 2024]** Robotic Diagnostic Cerebral Angiography: A Multicenter Experience of 113 Patients, [website](https://doi.org/10.1136/jnis-2023-020448) (three-center retrospective series, 88/113 without unplanned manual conversion; no manual comparator)
 
 * **[JACC Cardiovasc. Interv. 2024]** First-in-Man Experience of Telerobotic Transcatheter Edge-to-Edge Repair With Pure Echo Guidance, [website](https://doi.org/10.1016/j.jcin.2024.08.026)
 
 * **[Int. J. Cardiovasc. Imaging 2024]** First-in-human robotic-assisted transcatheter mitral edge-to-edge repair for treatment of severe mitral regurgitation, [website](https://doi.org/10.1007/s10554-024-03227-3)
 
-* **[JACC Cardiovasc. Interv. 2025]** First-in-Man Study of Robotic-Assisted Transcatheter Edge-to-Edge Repair, [website](https://doi.org/10.1016/j.jcin.2025.01.437)
+* **[JACC Cardiovasc. Interv. 2025]** First-in-Man Study of Robotic-Assisted Transcatheter Edge-to-Edge Repair, [website](https://doi.org/10.1016/j.jcin.2025.01.437) (single-arm early clinical series, 9 patients, 2 remote; manual sheath placement and clip release; overlap with prior cases unverified)
 
 * **[JAMA Neurol. 2025]** Use of a Robot-Assisted Thrombectomy System in Acute Ischemic Stroke, [website](https://doi.org/10.1001/jamaneurol.2025.0418) (RATIONAL; prospective exploratory series, 10 patients; joystick-controlled thrombectomy stage only; planned manual procedural steps remain)
 
@@ -305,7 +313,11 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 
 * **[Cardiovasc. Revasc. Med. 2026]** Evaluation of the CorPath-GRX technIQ automated movements during robotic-PCI (NAVIGATE GRX study), [website](https://doi.org/10.1016/j.carrev.2025.05.027) (49 patients, 55 vessels; technIQ ON vs OFF, no established clinical advantage)
 
+* **[Chin. Neurosurg. J. 2026]** Clinical validation and literature review of robot-assisted cerebral angiography, [website](https://doi.org/10.1186/s41016-026-00426-w) (nonrandomized YDHB-NS01 comparison, 25 robot vs 25 manual; all completed; total room time and patient dose not significantly different)
+
 * **[JACC Cardiovasc. Interv. 2026]** Fully Teleoperated Peripheral Endovascular Interventions With a Novel Robotic System: A First in Human Study, [website](https://doi.org/10.1016/j.jcin.2025.12.021) (SENTANTE first-in-human, 10 patients; 10 diagnostic and 11 therapeutic procedures; manual device loading and removal, no haptic-off comparator)
+
+* **[Cardiovasc. Intervent. Radiol. 2026]** Clinical Feasibility of Robotic-Assisted Endovascular Visceral Interventions, [website](https://doi.org/10.1007/s00270-025-04340-z) (nonrandomized 18 robotic vs 27 manual; 16/18 robotic navigation successes; 2 unplanned manual conversions)
 
 * **[Cardiovasc. Intervent. Radiol. 2026]** Evaluation of Fully Teleoperated Robotic Endovascular Interventions with Haptic Feedback: The SENTANTE Endovascular Robotic System, [website](https://doi.org/10.1007/s00270-026-04375-w) (preclinical; 6 swine, 18 procedures)
 
@@ -313,11 +325,15 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 
 * **[J. Neurointerv. Surg. 2026]** Safety and efficacy of cerebral robot assisted angiography: randomized comparison of robotic versus manual procedures, [website](https://doi.org/10.1136/jnis-2025-023412) (PANVIS-A; multicenter RCT, 130 patients; lower primary-operator radiation dose; diagnostic angiography)
 
+* **[J. Robot. Surg. 2026]** Evaluating the CorPath GRX robotic system in cerebral aneurysm embolization and diagnostic angiography: a systematic review and single-arm meta-analysis, [website](https://doi.org/10.1007/s11701-026-03665-2) (7 studies, 265 patients; pooled single-arm evidence with substantial heterogeneity, not a new trial)
+
 * **[AsiaIntervention 2026]** A randomised clinical trial investigating robotic-assisted percutaneous coronary intervention: the PARTY trial, [website](https://doi.org/10.4244/AIJ-D-25-00066) (148 randomized; primary patient radiation endpoint not significant by intention to treat; lower operator exposure; manual conversion 7/72 robotic assignments)
 
 * **[TIM 2026]** Sensorless Estimation of Distributed Contact Forces for Interventional Guidewires Using a Planar Elastic Rod Model, [website](https://doi.org/10.1109/TIM.2026.3723488)
 
 * **[Nat. Biomed. Eng. 2026]** Iontronic tip-sensing guidewires, [website](https://doi.org/10.1038/s41551-025-01548-9)
+
+* **[AJNR 2026]** Robotic-Assisted versus Manual Diagnostic Cerebral Angiography: Comparative Outcomes and Learning Curve in a Large Single-Institution Cohort, [website](https://doi.org/10.3174/ajnr.A9651) (online-first; retrospective 214 robotic starts vs 636 manual; 39/214 conversions; no significant patient-dose or time difference)
 
 * **[CVIR Endovascular 2026]** Portable endovascular disposable robotic assistant (PEDRA) for image-guided peripheral endovascular interventions: technical feasibility, safety, and future implications, [website](https://doi.org/10.1186/s42155-026-00789-2) (retrospective 20-patient series; all procedures completed, 15/20 fully robotic target selection, 5 hardware-related manual conversions)
 
@@ -505,6 +521,8 @@ This section covers physical endovascular robot platforms, instrument actuation 
 
 * **[Ann. Biomed. Eng. 2026.7]** Haptic Portable Robotic Device for Automated Guidewire or Catheter Navigation in Endovascular Procedures, [website](https://doi.org/10.1007/s10439-026-04315-2)
 
+* **[J. Robot. Surg. 2026]** Feasibility of a novel multi-device robotic system for multiple neurointerventional procedures: pre-clinical validation in porcine models, [website](https://doi.org/10.1007/s11701-026-03736-4) (coaxial multi-device platform; three pigs, five procedure types, manual device exchange/loading)
+
 * **[TMech 2026]** LegoBot: Modular, Compact, Device-Agnostic Robot for Endovascular Catheter and Guidewire Manipulation in Stroke Thrombectomy, [website](https://doi.org/10.1109/TMECH.2026.3695773)
 
 * **[IJCARS 2026]** Contactless robotic system for linear catheter advancement using magnetic actuation, [website](https://doi.org/10.1007/s11548-026-03751-8)
@@ -538,6 +556,8 @@ This section covers physical endovascular robot platforms, instrument actuation 
 * **[Arxiv 2025.12]** Evaluating the Navigation Capabilities of a Modified COAST Guidewire Robot in an Anatomical Phantom Model, [website](https://arxiv.org/abs/2512.13477)
 
 * **[Arxiv 2026.2]** An Anatomy-Specific Guidewire Shaping Robot for Improved Vascular Navigation, [website](https://arxiv.org/abs/2602.04050)
+
+* **[TMech 2026]** On Integrating Friction Dynamics Into Cosserat Models for Tendon-Driven Continuum Manipulators, [website](https://doi.org/10.1109/TMECH.2026.3694254) (early access; dynamic tendon-sheath friction bench model on two commercial cardiac catheters)
 
 * **[Arxiv 2026.7]** Development of a Handheld Actuation Mechanism for a Tendon-driven Robotically Steered Guidewire, [website](https://arxiv.org/abs/2607.24629)
 
@@ -649,6 +669,8 @@ This section covers physical endovascular robot platforms, instrument actuation 
 * **[Arxiv 2026.11]** A Prior Knowledge-Based Deep Reinforcement Learning Method Enhancing Autonomous Guidewire Navigation Training Effect for Endovascular Surgeries, [website](https://arxiv.org/abs/2611.37128)
 
 * **[TBME 2026]** Asymmetric Hybrid Control with Behavioral Extraction for Flexible Instrument Elastic Rebound Suppression in Robotic Endovascular Procedures, [website](https://doi.org/10.1109/TBME.2026.3761374), [publication record](https://pubmed.ncbi.nlm.nih.gov/43192023/)
+
+* **[IJMRCAS 2026]** Context-Adaptive Distance-Field-Guided Refinement for Branch-Consistent Reference-Path Planning in Branched Vascular Lumens, [website](https://doi.org/10.1002/rcs.70277), [project page](https://github.com/ca-dfr-project/ca-dfr) (geometric path feasibility across 12 anatomies and exploratory guidewire simulation)
 
 * **[Intell. Robot. 2026]** Guidewire contact force estimation via stereo vision for cerebrovascular intervention, [website](https://doi.org/10.20517/ir.2026.48) (stereo X-ray, registered anatomy and proximal motion history; tip-force phantom validation, 5 Hz image acquisition and 14 ms per-frame computation)
 
@@ -764,6 +786,8 @@ This section covers physical endovascular robot platforms, instrument actuation 
 
 * **[BMC Med. Imaging 2020]** Coronary angiography video segmentation method for assisting cardiovascular disease interventional treatment, [website](https://doi.org/10.1186/s12880-020-00460-9)
 
+* **[Eur. Radiol. Exp. 2020]** 2D perfusion DSA with an open-source, semi-automated, color-coded software for the quantification of foot perfusion following infrapopliteal angioplasty: a feasibility study, [website](https://doi.org/10.1186/s41747-020-00176-z) (5/7 participants analyzed; 2 motion-related exclusions; computed selected-frame and whole-sequence masks, not independent ground truth)
+
 * **[BMC Med. Imaging 2020]** Coronary artery segmentation in angiographic videos utilizing spatial-temporal information, [website](https://doi.org/10.1186/s12880-020-00509-9)
 
 * **[ICCV 2021]** Self-Supervised Vessel Segmentation via Adversarial Learning, [website](https://openaccess.thecvf.com/content/ICCV2021/html/Ma_Self-Supervised_Vessel_Segmentation_via_Adversarial_Learning_ICCV_2021_paper.html)
@@ -772,19 +796,27 @@ This section covers physical endovascular robot platforms, instrument actuation 
 
 * **[Comput. Biol. Med. 2023]** Enhancing percutaneous coronary intervention with heuristic path planning and deep-learning-based vascular segmentation, [website](https://doi.org/10.1016/j.compbiomed.2023.107540)
 
+* **[CVPRW 2024]** Dr-SAM: An End-to-End Framework for Vascular Segmentation, Diameter Estimation, and Anomaly Detection on Angiography Images, [website](https://doi.org/10.1109/CVPRW63382.2024.00518), [code/dataset](https://github.com/vazgenzohranyan/Dr.SAM#benchmark-dataset) (500 static aortoiliac angiograms from two institutions; masks and lesion points; noncommercial research data)
+
 * **[Comput. Med. Imaging Graph. 2024]** CAVE: Cerebral artery–vein segmentation in digital subtraction angiography, [website](https://doi.org/10.1016/j.compmedimag.2024.102392)
 
 * **[Sci. Rep. 2024]** Pretrained subtraction and segmentation model for coronary angiograms, [website](https://www.nature.com/articles/s41598-024-71063-5)
 
 * **[Med. Image Anal. 2024]** DIAS: A dataset and benchmark for intracranial artery segmentation in DSA sequences, [website](https://www.sciencedirect.com/science/article/pii/S1361841524001725)
 
+* **[Med 2025]** Large-scale pretrained frame generative model enables real-time low-dose DSA imaging: An AI system development and multi-center validation study, [website](https://doi.org/10.1016/j.medj.2024.07.025), [code](https://github.com/ZyoungXu/GenDSA) (GenDSA; technical development and multicenter validation)
+
 * **[Med. Image Anal. 2025]** Deep learning based coronary vessels segmentation in X-ray angiography using temporal information, [website](https://doi.org/10.1016/j.media.2025.103496)
 
 * **[CVPR 2025]** DeNVeR: Deformable Neural Vessel Representations for Unsupervised Video Vessel Segmentation, [website](https://openaccess.thecvf.com/content/CVPR2025/html/Wu_DeNVeR_Deformable_Neural_Vessel_Representations_for_Unsupervised_Video_Vessel_Segmentation_CVPR_2025_paper.html)
 
+* **[IJCARS 2025]** perfDSA: Automatic Perfusion Imaging in Cerebral Digital Subtraction Angiography, [website](https://doi.org/10.1007/s11548-025-03359-4), [code](https://github.com/RuishengSu/perfDSA) (MR CLEAN Registry, 1,006 patients; input artery segmentation and retrospective perfusion analysis, not full vascular tree)
+
 * **[TMI 2025]** DSCA: A Digital Subtraction Angiography Sequence Dataset and Spatio-Temporal Model for Cerebral Artery Segmentation, [website](https://doi.org/10.1109/TMI.2025.3540886)
 
 * **[Comput. Med. Imaging Graph. 2025]** TSNet: Vessel segmentation with sequential frame temporal information in coronary angiography, [website](https://doi.org/10.1016/j.compmedimag.2025.102540)
+
+* **[Nat. Med. 2026]** Generative AI-based low-dose digital subtraction angiography for intra-operative radiation dose reduction: a randomized controlled trial, [website](https://doi.org/10.1038/s41591-025-04042-6), [code](https://github.com/ZrH42/GenDSA-V2), [partial retrospective data](https://github.com/ZrH42/GenDSA_Data) (GenDSA-V2; 1,068-patient neuro/oncologic DSA RCT; lower air kerma and dose-area product; nonrobotic)
 
 * **[Arxiv 2026.1]** Few-Shot Video Object Segmentation in X-Ray Angiography Using Local Matching and Spatio-Temporal Consistency Loss, [website](https://arxiv.org/abs/2601.00988)
 
@@ -928,6 +960,8 @@ Related studies include the planar distributed contact-force estimator in [Secti
 
 * **[IJMRCAS 2026]** A Deep Learning-Based Human–Robot Collaborative Navigation Framework for Vascular Interventional Surgery, [website](https://doi.org/10.1002/rcs.70125)
 
+* **[Sens. Actuators A Phys. 2026]** Design and development of a multimodal haptic feedback system for virtual vascular interventional surgery simulation, [website](https://doi.org/10.1016/j.sna.2026.118548) (vibrotactile and electrotactile interface; virtual intervention simulation)
+
 * **[Adv. Intell. Syst. 2026]** A Multidimensional Perspective on Network Conditions in Telesurgery, [website](https://doi.org/10.1002/aisy.70546) (magnetic neurovascular teleoperation; optical phantom, 8 engineers)
 
 See also the network emulation study of endovascular teleoperation in [Section 4](#robotics).
@@ -940,11 +974,19 @@ See also the SENTANTE human teleoperation and haptic-feedback study in [Section 
 
 * **[J. Vasc. Surg. 2024]** The effect of Fiber Optic RealShape technology on the reduction of radiation during complex endovascular surgery, [website](https://doi.org/10.1016/j.jvs.2023.11.002) (matched observational comparison, 19 FORS vs 45 conventional cases)
 
+* **[Lancet 2024]** Optical coherence tomography-guided versus angiography-guided percutaneous coronary intervention for patients with complex lesions (OCCUPI): an investigator-initiated, multicentre, randomised, open-label, superiority trial in South Korea, [website](https://doi.org/10.1016/S0140-6736(24)01454-5) (RCT, 1,604 patients; lower 1-year major adverse cardiac events; nonrobotic)
+
 * **[Eur. Heart J. Imaging Methods Pract. 2026]** Artificial intelligence based fusion imaging streamlining mitral transcatheter edge-to-edge repair, [website](https://doi.org/10.1093/ehjimp/qyag048) (51 DeviceGuide-assisted procedures; user questionnaire, no comparator; imaging guidance rather than robot autonomy)
 
 * **[Eur. J. Vasc. Endovasc. Surg. 2026]** Use of Fibre Optic RealShape Technology during Complex Endovascular Aortic Repair: Results of a Transatlantic Registry, [website](https://doi.org/10.1016/j.ejvs.2026.04.029) (prospective multicenter observational registry, 313 complex EVARs; online ahead of print)
 
+* **[NEJM 2026]** Intravascular Ultrasound–Guided or Angiography-Guided Complex High-Risk PCI, [website](https://doi.org/10.1056/NEJMoa2601521) (IVUS-CHIP RCT, 2,020 randomized; no significant target-vessel failure benefit; nonrobotic)
+
+* **[NEJM 2026]** IVUS-Guided versus Angiography-Guided PCI in Unprotected Left Main Coronary Disease, [website](https://doi.org/10.1056/NEJMoa2600440) (OPTIMAL RCT; no significant primary composite outcome benefit; nonrobotic)
+
 * **[J. Endovasc. Ther. 2026]** Early Experience of Fiber Optic RealShape Technology in Endovascular Interventions for Peripheral Artery Disease: A Prospective Single-Center Study, [website](https://doi.org/10.1177/15266028261489173) (prospective single-center study; online ahead of print)
+
+* **[Int. J. Cardiol. 2026]** Intravascular imaging guidance in complex PCI: a meta-analysis of randomized trials across complex lesion subsets, [website](https://doi.org/10.1016/j.ijcard.2026.134971) (15 RCTs, 11,557 patients; pooled lower target-vessel failure; lesion subgroup results exploratory; nonrobotic)
 
 <section id="Contributors"></section>
 
