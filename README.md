@@ -59,6 +59,14 @@ Panvascular medicine treats the vascular system as an interconnected whole, link
 
 * **[Eur. Heart J. 2024]** 2024 ESC Guidelines for the management of chronic coronary syndromes, [website](https://doi.org/10.1093/eurheartj/ehae177) (clinical guideline)
 
+* **[Circulation 2025]** 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines, [website](https://doi.org/10.1161/CIR.0000000000001309) (clinical practice guideline)
+
+* **[NEJM 2026]** Angiography-Derived Fractional Flow Reserve to Guide PCI, [website](https://doi.org/10.1056/NEJMoa2600949) (ALL-RISE noninferiority RCT, 1,930 randomized; angiography-derived vs pressure-wire FFR, nonrobotic)
+
+* **[NEJM 2026]** Angiography-Based Physiology to Guide Coronary Revascularization, [website](https://doi.org/10.1056/NEJMoa2601841) (FAST III noninferiority RCT, 2,211 assessed for primary endpoint; nonrobotic)
+
+* **[NEJM 2026]** Coronary CT Angiography versus Intravascular Ultrasound Guidance for PCI, [website](https://doi.org/10.1056/NEJMoa2610771) (P4 noninferiority RCT, 1,105 randomized; 12-month target-vessel failure; nonrobotic, online ahead of print)
+
 ## 1.2 Neurovascular Intervention - 神经血管介入
 
 * **[Lancet 2016]** Endovascular thrombectomy after large-vessel ischaemic stroke: a meta-analysis of individual patient data from five randomised trials, [website](https://doi.org/10.1016/S0140-6736(16)00163-X) (HERMES; individual-patient-data meta-analysis)
@@ -69,7 +77,13 @@ Panvascular medicine treats the vascular system as an interconnected whole, link
 
 * **[NEJM 2023]** Trial of Endovascular Thrombectomy for Large Ischemic Strokes, [website](https://doi.org/10.1056/NEJMoa2214403) (SELECT2; RCT)
 
+* **[NEJM 2025]** Endovascular Treatment for Stroke Due to Occlusion of Medium or Distal Vessels, [website](https://doi.org/10.1056/NEJMoa2408954) (DISTAL RCT, 543 participants; no improvement in 90-day disability versus medical therapy alone)
+
+* **[NEJM 2025]** Endovascular Treatment of Stroke Due to Medium-Vessel Occlusion, [website](https://doi.org/10.1056/NEJMoa2411668) (ESCAPE-MeVO RCT, 530 participants; no improved 90-day outcome)
+
 * **[Radiology 2025]** Stent-Assisted Angioplasty in Symptomatic Intracranial Stenosis without Adjacent Branch Atheromatous Disease: A Randomized Trial with Patients Selected by Using Three-Dimensional Rotational Angiography, [website](https://doi.org/10.1148/radiol.243860) (150 randomized; stenting vs medical therapy; no significant difference in primary clinical composite endpoint)
+
+* **[NEJM 2026]** Endovascular Treatment of Medium-Vessel-Occlusion Strokes, [website](https://doi.org/10.1056/NEJMoa2514120) (ORIENTAL-MeVO RCT, 563 participants with moderate-to-severe deficits; greater functional independence, higher symptomatic intracranial hemorrhage risk)
 
 * **[Stroke 2026]** 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association, [website](https://doi.org/10.1161/STR.0000000000000513) (clinical guideline)
 
@@ -85,6 +99,8 @@ Panvascular medicine treats the vascular system as an interconnected whole, link
 
 * **[Eur. J. Vasc. Endovasc. Surg. 2024]** European Society for Vascular Surgery (ESVS) 2024 Clinical Practice Guidelines on the Management of Abdominal Aorto-Iliac Artery Aneurysms, [website](https://doi.org/10.1016/j.ejvs.2023.11.002) (clinical guideline)
 
+* **[Eur. J. Vasc. Endovasc. Surg. 2025]** Editor's Choice – European Society for Vascular Surgery (ESVS) 2025 Clinical Practice Guidelines on the Management of Diseases of the Mesenteric and Renal Arteries and Veins, [website](https://doi.org/10.1016/j.ejvs.2025.06.010)
+
 ## 1.4 Transcatheter Structural Heart Intervention - 经导管结构性心脏病介入
 
 * **[NEJM 2018]** Percutaneous Repair or Medical Treatment for Secondary Mitral Regurgitation, [website](https://doi.org/10.1056/NEJMoa1805374) (MITRA-FR; RCT, 304 patients)
@@ -94,6 +110,8 @@ Panvascular medicine treats the vascular system as an interconnected whole, link
 * **[NEJM 2019]** Transcatheter Aortic-Valve Replacement with a Balloon-Expandable Valve in Low-Risk Patients, [website](https://doi.org/10.1056/NEJMoa1814052) (PARTNER 3; RCT, 1,000 patients)
 
 * **[NEJM 2023]** Transcatheter Aortic-Valve Replacement in Low-Risk Patients at Five Years, [website](https://doi.org/10.1056/NEJMoa2307447) (PARTNER 3; follow-up of the same randomized cohort)
+
+* **[NEJM 2024]** Transcatheter Valve Repair in Heart Failure with Moderate to Severe Mitral Regurgitation, [website](https://doi.org/10.1056/NEJMoa2314328) (RESHAPE-HF2 RCT, 505 randomized; fewer first or recurrent heart-failure hospitalizations or cardiovascular deaths)
 
 * **[Eur. Heart J. 2025]** 2025 ESC/EACTS Guidelines for the management of valvular heart disease, [website](https://doi.org/10.1093/eurheartj/ehaf194) (clinical guideline)
 
@@ -185,6 +203,8 @@ Panvascular medicine treats the vascular system as an interconnected whole, link
 
 * **[Arxiv 2026.4]** Open-H-Embodiment: A Large-Scale Dataset for Enabling Foundation Models in Medical Robotics, [website](https://arxiv.org/abs/2604.21017), [project](https://open-h.github.io/open-h-embodiment/)
 
+* **[RAL 2026]** Cosmos-Surg-DVRK: World Foundation Model-Based Automated Online Evaluation of Surgical Robot Policy Learning, [website](https://doi.org/10.1109/LRA.2026.3675962), [arXiv](https://arxiv.org/abs/2510.16240) (virtual policy evaluation compared with physical dVRK tasks; preliminary ex vivo surgical validation)
+
 * **[Arxiv 2026.8]** Surgical WAM: A World-Action Model for Data-Efficient Surgical Robot Learning, [website](https://arxiv.org/abs/2608.11204)
 
 * **[Arxiv 2026.8]** NVIDIA Cosmos-H-Dreams: Real-Time Generative Physics Simulation for Surgical Robotics, [website](https://arxiv.org/abs/2608.24199)
@@ -260,6 +280,14 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 * **[Arxiv 2026.12]** Motion World Models for Robot Control, [website](https://arxiv.org/abs/2612.41448)
 
 * **[Arxiv 2026.12]** Teaching World Action Models to Put the Future into Words, [website](https://arxiv.org/abs/2612.42047) (language and video future prediction; RoboLab benchmark)
+
+* **[Arxiv 2026.12]** Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation, [website](https://arxiv.org/abs/2612.23828) (world-model distillation; physical manipulation evaluation)
+
+* **[Arxiv 2026.12]** Grounding Dexterous World Action Models in Physical Representations, [website](https://arxiv.org/abs/2612.24998) (physically grounded video-action representation; simulated and physical manipulation)
+
+* **[Arxiv 2026.12]** WAIM: Scaling Cross-Embodiment Manipulation with World Action Image Models, [website](https://arxiv.org/abs/2612.26898) (cross-embodiment action representation; physical robot tasks)
+
+* **[Arxiv 2026.12]** PreAct: Augmenting Robot-Use Agents with a Counterfactual Physical Reasoning Tool, [website](https://arxiv.org/abs/2612.34891) (force-enhanced world action model; simulated and physical bimanual manipulation)
 
 
 <section id="robotics"></section>
@@ -565,6 +593,8 @@ This section covers physical endovascular robot platforms, instrument actuation 
 
 * **[Ann. Biomed. Eng. 2026]** MitraNav: Design and Modeling of a Robotic System for Transseptal Mitral Valve Replacement with Dock Catheter Task-Space Control, [website](https://doi.org/10.1007/s10439-026-04154-1)
 
+* **[SmartBot 2026]** Beyond Dexterity: Navigating the Trade-Offs of Steerable Catheter- and Guidewire-Based Endovascular Robotics for Clinical Applications, [website](https://doi.org/10.1002/smb2.70075) (review of clinically relevant hardware design trade-offs)
+
 * **[npj Biomed. Innov. 2026]** Handheld-controlled multi-directional bending guidewire prototype for endovascular navigation, [website](https://doi.org/10.1038/s44385-026-00116-3)
 
 * **[Adv. Mater. 2026]** Acoustic Micro-Guidewire With Imaging-Guided Steering for Interventional Therapy, [website](https://doi.org/10.1002/adma.76182) (online-first; acoustic steering and microvascular network navigation, preclinical)
@@ -678,6 +708,8 @@ This section covers physical endovascular robot platforms, instrument actuation 
 
 * **[TRO 2026]** Bending-Aware Vision Co-Pilot for Intelligent Robotic Assistance in Endovascular Intervention, [website](https://www.ieee-ras.org/news/bending-aware-vision-co-pilot-for-intelligent-robotic-assistance-in-endovascular-intervention/)
 
+* **[RAL 2027]** Toward Autonomous Soft Robotic Endovascular Navigation via Imitation Learning, [website](https://doi.org/10.1109/LRA.2026.3761601), [arXiv](https://arxiv.org/abs/2510.09497) (large-scale planar robot bench experiment with simulated fluoroscopy; not clinical validation)
+
 <section id="medical-imaging"></section>
 
 # 6. Medical Imaging for Endovascular Intervention - 血管介入医学影像
@@ -778,6 +810,10 @@ This section covers physical endovascular robot platforms, instrument actuation 
 
 * **[Arxiv 2026.11]** An Automated Framework Integrating Deep Learning and Anatomical Reasoning for Cardiac Phenotyping From CCTA, [website](https://arxiv.org/abs/2611.32114)
 
+* **[JACC Adv. 2026]** Fully Automated, Explainable AI Analysis of Coronary CTA Improves Prediction of Major Cardiovascular Events, [website](https://doi.org/10.1016/j.jacadv.2026.103461) (automated centerline, lumen and plaque analysis for prognostic assessment; not intervention guidance)
+
+* **[J. Cardiovasc. Comput. Tomogr. 2026]** Histology-trained, AI-based quantification of coronary plaque burden and composition on CTA validated against NIRS-IVUS, [website](https://doi.org/10.1016/j.jcct.2026.12.001) (prospective paired imaging cohort; plaque characterization, not therapeutic outcome validation)
+
 ### DSA / X-Ray Angiography - 数字减影与 X 线血管造影
 
 * **[MICCAI 2016]** Extraction of Coronary Vessels in Fluoroscopic X-Ray Sequences Using Vessel Correspondence Optimization, [website](https://doi.org/10.1007/978-3-319-46726-9_36)
@@ -802,7 +838,7 @@ This section covers physical endovascular robot platforms, instrument actuation 
 
 * **[Sci. Rep. 2024]** Pretrained subtraction and segmentation model for coronary angiograms, [website](https://www.nature.com/articles/s41598-024-71063-5)
 
-* **[Med. Image Anal. 2024]** DIAS: A dataset and benchmark for intracranial artery segmentation in DSA sequences, [website](https://www.sciencedirect.com/science/article/pii/S1361841524001725)
+* **[Med. Image Anal. 2024]** DIAS: A dataset and benchmark for intracranial artery segmentation in DSA sequences, [website](https://www.sciencedirect.com/science/article/pii/S1361841524001725) (120 sequences from 60 patients; reference masks for 60 sequences use the union of two arterial-phase annotations, not independent target-frame visible-lumen labels)
 
 * **[Med 2025]** Large-scale pretrained frame generative model enables real-time low-dose DSA imaging: An AI system development and multi-center validation study, [website](https://doi.org/10.1016/j.medj.2024.07.025), [code](https://github.com/ZyoungXu/GenDSA) (GenDSA; technical development and multicenter validation)
 
@@ -812,7 +848,7 @@ This section covers physical endovascular robot platforms, instrument actuation 
 
 * **[IJCARS 2025]** perfDSA: Automatic Perfusion Imaging in Cerebral Digital Subtraction Angiography, [website](https://doi.org/10.1007/s11548-025-03359-4), [code](https://github.com/RuishengSu/perfDSA) (MR CLEAN Registry, 1,006 patients; input artery segmentation and retrospective perfusion analysis, not full vascular tree)
 
-* **[TMI 2025]** DSCA: A Digital Subtraction Angiography Sequence Dataset and Spatio-Temporal Model for Cerebral Artery Segmentation, [website](https://doi.org/10.1109/TMI.2025.3540886)
+* **[TMI 2025]** DSCA: A Digital Subtraction Angiography Sequence Dataset and Spatio-Temporal Model for Cerebral Artery Segmentation, [website](https://doi.org/10.1109/TMI.2025.3540886) (224 sequences from 58 patients; reference annotations on eight-frame MinIP, not independent target-frame visible-lumen labels)
 
 * **[Comput. Med. Imaging Graph. 2025]** TSNet: Vessel segmentation with sequential frame temporal information in coronary angiography, [website](https://doi.org/10.1016/j.compmedimag.2025.102540)
 
@@ -857,6 +893,8 @@ This section covers physical endovascular robot platforms, instrument actuation 
 * **[TBME 2026]** Vascular Anatomy-Aware Self-Supervised Pre-Training for X-Ray Angiogram Analysis, [website](https://doi.org/10.1109/TBME.2026.3745895), [AAAI 2026 conference version](https://ojs.aaai.org/index.php/AAAI/article/view/42503), [dataset](https://huggingface.co/datasets/waha2000huang/XA-170K)
 
 * **[Sci. Rep. 2026]** Deep dynamic coronary roadmap guidance in percutaneous coronary intervention: a deep learning approach, [website](https://doi.org/10.1038/s41598-026-75662-2) (retrospective angiography; artery and catheter segmentation with motion compensation)
+
+* **[Biomed. Signal Process. Control 2026]** A progressive teacher–student framework for semi-supervised coronary artery segmentation in X-ray angiography via robust signal refinement, [website](https://doi.org/10.1016/j.bspc.2026.110892) (single-center retrospective study, 120 patients; key-frame labels)
 
 * **[Arxiv 2026.10]** Self-training for cross-centre coronary vessel segmentation in X-ray angiography using pre-contrast frame subtraction, [website](https://arxiv.org/abs/2610.40302)
 
@@ -918,7 +956,11 @@ This section focuses specifically on endovascular intervention: multimodal cathe
 
 Related studies include the planar distributed contact-force estimator in [Section 4](#robotics) and the stereo X-ray plus proximal-motion-history tip-force estimator in [Section 5](#paper_list); neither is a human clinical force validation.
 
+* **[TBME 2011]** MRI-Compatible Intensity-Modulated Force Sensor for Cardiac Catheterization Procedures, [website](https://doi.org/10.1109/TBME.2010.2095853) (direct fiber-optic catheter-tip force sensing; porcine MRI in vivo, not human)
+
 * **[IJCARS 2019]** Fiber optical shape sensing of flexible instruments for endovascular navigation, [website](https://doi.org/10.1007/s11548-019-02059-0)
+
+* **[IROS 2019]** Reconstructing Endovascular Catheter Interaction Forces in 3D using Multicore Optical Shape Sensors, [website](https://doi.org/10.1109/IROS40897.2019.8968448) (rigid phantom with known contact locations; base force reference, not independent local wall-force measurement)
 
 * **[IJMRCAS 2020]** Force calibration for an endovascular robotic system with proximal force measurement, [website](https://doi.org/10.1002/rcs.2045)
 
@@ -930,6 +972,8 @@ Related studies include the planar distributed contact-force estimator in [Secti
 
 * **[RAL 2023]** Simultaneous Shape and Tip Force Sensing for the COAST Guidewire Robot, [website](https://doi.org/10.1109/LRA.2023.3267008)
 
+* **[TMRB 2024]** Image-Based Force Localization and Estimation of a Micro-Scale Continuum Guidewire Robot, [website](https://doi.org/10.1109/TMRB.2024.3349598) (optical camera and model; single-point bench force magnitude reference, not clinical X-ray or multi-contact validation)
+
 * **[TIM 2024]** Deep-Learning-Based Force Sensing Method for a Flexible Endovascular Surgery Robot, [website](https://doi.org/10.1109/TIM.2024.3381290) (robot motion and soft-gripper deformation; operating force/torque in phantom)
 
 * **[RAL 2025]** Sensor-Free Strategy for Estimating Guidewire/Catheter Shape and Contact Force in Endovascular Interventions, [website](https://doi.org/10.1109/LRA.2024.3504236) (model-based phantom evaluation)
@@ -939,6 +983,8 @@ Related studies include the planar distributed contact-force estimator in [Secti
 * **[ICUFN 2026]** From Synchronized Testbed to MaskForceNet: End-to-End Force Estimation for Neurovascular Guidewires, [website](https://doi.org/10.1109/ICUFN69619.2026.11628688) (biplane video and robot kinematic priors; bench force estimation)
 
 * **[Med. Biol. Eng. Comput. 2026]** Visual estimation of guidewire contact forces by integrating multi-scale features and region mask, [website](https://doi.org/10.1007/s11517-026-03690-1) (planar images; predefined contact regions on a printed phantom)
+
+* **[TMRB 2026]** AI-Assisted Guidewire Tracking and Tactile Feedback for MRI-Guided Endovascular Procedures, [website](https://doi.org/10.1109/TMRB.2026.3722332) (MRI-based guidewire tracking and image-based haptic feedback; prototype study)
 
 ## 7.2 Human–Robot Interaction, Haptic Feedback and Shared Autonomy - 人机交互、力反馈与共享自主
 
