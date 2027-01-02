@@ -109,15 +109,31 @@ Panvascular medicine treats the vascular system as an interconnected whole, link
 
 * **[NEJM 2019]** Transcatheter Aortic-Valve Replacement with a Balloon-Expandable Valve in Low-Risk Patients, [website](https://doi.org/10.1056/NEJMoa1814052) (PARTNER 3; RCT, 1,000 patients)
 
+* **[NEJM 2023]** Transcatheter Repair for Patients with Tricuspid Regurgitation, [website](https://doi.org/10.1056/NEJMoa2300525) (TRILUMINATE Pivotal RCT, 350 patients; hierarchical composite favored TEER, primarily quality of life; nonrobotic)
+
 * **[NEJM 2023]** Transcatheter Aortic-Valve Replacement in Low-Risk Patients at Five Years, [website](https://doi.org/10.1056/NEJMoa2307447) (PARTNER 3; follow-up of the same randomized cohort)
 
 * **[NEJM 2024]** Transcatheter Valve Repair in Heart Failure with Moderate to Severe Mitral Regurgitation, [website](https://doi.org/10.1056/NEJMoa2314328) (RESHAPE-HF2 RCT, 505 randomized; fewer first or recurrent heart-failure hospitalizations or cardiovascular deaths)
 
+* **[NEJM 2025]** Transcatheter Valve Replacement in Severe Tricuspid Regurgitation, [website](https://doi.org/10.1056/NEJMoa2401918) (TRISCEND II RCT, 400 patients; composite benefit largely symptom and quality-of-life driven; nonrobotic)
+
+* **[NEJM 2025]** Left Atrial Appendage Closure after Ablation for Atrial Fibrillation, [website](https://doi.org/10.1056/NEJMoa2408308) (OPTION RCT, 1,600 patients; noninferior efficacy composite and lower nonprocedural bleeding at 36 months; nonrobotic)
+
 * **[Eur. Heart J. 2025]** 2025 ESC/EACTS Guidelines for the management of valvular heart disease, [website](https://doi.org/10.1093/eurheartj/ehaf194) (clinical guideline)
+
+* **[NEJM 2026]** Left Atrial Appendage Closure or Medical Therapy in Atrial Fibrillation, [website](https://doi.org/10.1056/NEJMoa2513310) (CLOSURE-AF RCT, 888 in primary analysis; noninferiority not demonstrated in high stroke/bleeding-risk population; nonrobotic)
 
 * **[JASE 2026]** Guidelines for the Intraprocedural Imaging for Mitral Valve Transcatheter Edge-to-Edge Repair (M-TEER): Recommendations from the American Society of Echocardiography, [website](https://doi.org/10.1016/j.echo.2026.03.003) (clinical guideline), [correction](https://doi.org/10.1016/j.echo.2026.07.012)
 
+* **[NEJM 2026]** Left Atrial Appendage Closure or Anticoagulation for Atrial Fibrillation, [website](https://doi.org/10.1056/NEJMoa2517213) (CHAMPION-AF RCT, 3,000 randomized; noninferior efficacy composite and less nonprocedural bleeding at 3 years in anticoagulation-eligible patients; nonrobotic)
+
+* **[Europace 2026]** Intracardiac Echocardiography during Invasive Electrophysiological Procedures: a Scientific Statement of the European Heart Rhythm Association of the ESC, and the European Association of Percutaneous Cardiovascular Interventions of the ESC, [website](https://doi.org/10.1093/europace/euag059) (clinical ICE statement covering electrophysiology and left atrial appendage closure; operator workload and automation motivation, not robotic clinical benefit evidence)
+
 * **[J. Thorac. Cardiovasc. Surg. 2026]** Real-World Outcomes after Simplified Mitral Valve Transcatheter Edge-to-Edge Repair under Sole Transesophageal Echocardiographic Guidance, [website](https://doi.org/10.1016/j.jtcvs.2026.07.018) (online-first; retrospective comparison, 386 patients (TEE only 286 vs TEE plus fluoroscopy 100); nonrobotic)
+
+* **[NEJM 2026]** Tricuspid-Valve Intervention in Heart Failure, [website](https://doi.org/10.1056/NEJMoa2606934) (TRIC-I-HF RCT, 360 randomized; improved hierarchical 1-year outcome and reduced death or HF hospitalization through 3 years; nonrobotic)
+
+* **[NEJM 2026]** TAVR in Patients with Moderate Aortic Stenosis with At-Risk Features, [website](https://doi.org/10.1056/NEJMoa2607326) (PROGRESS RCT, 744 randomized; 2-year death or HF event 16.7% vs 23.9% with clinical surveillance; nonrobotic)
 
 <section id="info"></section>
 
@@ -203,7 +219,7 @@ Panvascular medicine treats the vascular system as an interconnected whole, link
 
 * **[Arxiv 2026.4]** Open-H-Embodiment: A Large-Scale Dataset for Enabling Foundation Models in Medical Robotics, [website](https://arxiv.org/abs/2604.21017), [project](https://open-h.github.io/open-h-embodiment/)
 
-* **[RAL 2026]** Cosmos-Surg-DVRK: World Foundation Model-Based Automated Online Evaluation of Surgical Robot Policy Learning, [website](https://doi.org/10.1109/LRA.2026.3675962), [arXiv](https://arxiv.org/abs/2510.16240) (virtual policy evaluation compared with physical dVRK tasks; preliminary ex vivo surgical validation)
+* **[RAL 2026]** Cosmos-Surg-DVRK: World Foundation Model-Based Automated Online Evaluation of Surgical Robot Policy Learning, [website](https://doi.org/10.1109/LRA.2026.3675962), [arXiv](https://arxiv.org/abs/2510.16240) (tabletop policy evaluation pooled r=0.756, mean success bias +15.3 percentage points vs physical trials; exploratory ex vivo 7/9 physical vs 8/9 generated; not equivalent validation)
 
 * **[Arxiv 2026.8]** Surgical WAM: A World-Action Model for Data-Efficient Surgical Robot Learning, [website](https://arxiv.org/abs/2608.11204)
 
@@ -211,7 +227,11 @@ Panvascular medicine treats the vascular system as an interconnected whole, link
 
 * **[Arxiv 2026.9]** Scanning While Imagining: A Scene-Graph World Model for Robotic Ultrasound Navigation, [website](https://arxiv.org/abs/2609.32837) (CT-supervised anatomical graph prediction; registered phantom navigation)
 
+* **[Arxiv 2026.12]** SlipWM: A Transmission-Aware World Model for Robotic Colonoscopy, [website](https://arxiv.org/abs/2612.08226) (transmission-aware future prediction; held-out recorded episodes with EM-referenced tip motion, not prospective closed-loop validation)
+
 * **[Arxiv 2026.12]** Fully autonomous long-horizon robotic in vivo surgery enabled by structural priors and embodied foundation model, [website](https://arxiv.org/abs/2612.09684) (SharpSurg; three live pigs, five surgeon takeover events; preprint)
+
+* **[Arxiv 2026.12]** Improving Counterfactual Action Faithfulness for Surgical World Models, [website](https://arxiv.org/abs/2612.25474) (SAFE/SurgVerse; command-response and consequence benchmarks, residual motion and false success remain)
 
 * **[RAL 2026]** Execution-Level Correction for Surgical Robot Automation via Residual Policy Learning from Human Interventions, [website](https://doi.org/10.1109/LRA.2026.3749514)
 
@@ -270,6 +290,12 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 * **[ICML 2026]** Discrete Diffusion VLA: Bringing Discrete Diffusion to Action Decoding in Vision-Language-Action Policies, [website](https://proceedings.mlr.press/v306/liang26l.html)
 
 * **[Arxiv 2026.12]** DreamPulse: Multi-Rate RGB-Event Sensing for World Action Models, [website](https://arxiv.org/abs/2612.01440)
+
+* **[Arxiv 2026.12]** SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning, [website](https://arxiv.org/abs/2612.06289) (general multitask robot post-training, simulation and physical bimanual evaluation)
+
+* **[Arxiv 2026.12]** RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation, [website](https://arxiv.org/abs/2612.23210) (geometric scene forecasting, simulation and physical Franka manipulation)
+
+* **[Arxiv 2026.12]** DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation, [website](https://arxiv.org/abs/2612.35449) (hierarchical semantic reasoning and reactive dexterous control; simulation and physical manipulation)
 
 * **[Arxiv 2026.12]** Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting, [website](https://arxiv.org/abs/2612.36153)
 
@@ -348,6 +374,8 @@ Representative general-purpose embodied AI methods relevant to learning, percept
 * **[Cardiovasc. Intervent. Radiol. 2026]** Clinical Feasibility of Robotic-Assisted Endovascular Visceral Interventions, [website](https://doi.org/10.1007/s00270-025-04340-z) (nonrandomized 18 robotic vs 27 manual; 16/18 robotic navigation successes; 2 unplanned manual conversions)
 
 * **[Cardiovasc. Intervent. Radiol. 2026]** Evaluation of Fully Teleoperated Robotic Endovascular Interventions with Haptic Feedback: The SENTANTE Endovascular Robotic System, [website](https://doi.org/10.1007/s00270-026-04375-w) (preclinical; 6 swine, 18 procedures)
+
+* **[Catheter. Cardiovasc. Interv. 2026]** Feasibility and Safety of the ETcath200 Robotic PCI System for Complex Coronary Lesions: A Prospective Single-Center Study, [website](https://doi.org/10.1002/ccd.70488) (prospective single-arm, 20 patients; 16/20 technical and 20/20 clinical success, 4 manual conversions including 1 guidewire-induced dissection; no comparator)
 
 * **[JVIR 2026]** In Vivo Evaluation of a Disposable Endovascular Robotic System for Arterial Peripheral Vascular Interventions: A Multicenter Feasibility Study, [website](https://doi.org/10.1016/j.jvir.2026.108591) (ACCESS-PVI; prospective single-arm study, 20 patients; 20/20 robotic target-navigation success, not full robotic treatment)
 
@@ -599,10 +627,16 @@ This section covers physical endovascular robot platforms, instrument actuation 
 
 * **[Adv. Mater. 2026]** Acoustic Micro-Guidewire With Imaging-Guided Steering for Interventional Therapy, [website](https://doi.org/10.1002/adma.76182) (online-first; acoustic steering and microvascular network navigation, preclinical)
 
+* **[Arxiv 2026.12]** Design, Modeling, and Experimental Characterization of a Robotic Transcatheter Delivery System for Aortic Valve Replacement, [website](https://arxiv.org/abs/2612.49455) (open-loop bench TAVR delivery prototype with direction-dependent hysteresis; no valve deployment or anatomical testing)
+
+* **[Arxiv 2026.12]** Towards the Design and Modeling of a Portable Robotically Steerable Guidewire, [website](https://arxiv.org/abs/2612.49597) (4-DOF prototype; EM-referenced bench prediction, combined-motion RMSE 1.44 mm with inner tube retracted; no vascular navigation validation)
+
 <section id="paper_list"></section>
 
 # 5. Paper Lists regarding Endovascular Robot Navigation - 血管介入机器人自主导航论文列表
 
+
+* **[IJCARS 2022]** Automated catheter tip repositioning for intra-cardiac echocardiography, [website](https://doi.org/10.1007/s11548-022-02631-1) (clinician-bookmarked view recovery via motor-state graph; phantom and four animal experiments, 45 recovery tests; not human robotic validation)
 
 * **[IJCARS 2022]** Learning-based autonomous vascular guidewire navigation without human demonstration in the venous system of a porcine liver, [website](https://doi.org/10.1007/s11548-022-02646-8)
 
@@ -696,9 +730,15 @@ This section covers physical endovascular robot platforms, instrument actuation 
 
 * **[Arxiv 2026.11]** Clinician-AI Collaboration in Endovascular Neurointerventions: In-Vitro User Study of Copilot Assistance Modes for Robotic Navigation Across the Autonomy Spectrum, [website](https://arxiv.org/abs/2611.03446)
 
+* **[Sci. Rep. 2026]** Reinforcement learning enables autonomous microrobot navigation and intervention in simulated blood capillaries, [website](https://doi.org/10.1038/s41598-026-77959-8) (idealized 2D capillary flow/RBC simulation; no physical microrobot validation)
+
 * **[Arxiv 2026.11]** A Prior Knowledge-Based Deep Reinforcement Learning Method Enhancing Autonomous Guidewire Navigation Training Effect for Endovascular Surgeries, [website](https://arxiv.org/abs/2611.37128)
 
+* **[Adv. Intell. Syst. 2026]** Anatomy-Adaptive Kinematics-Informed Path Planning for Robot-Assisted Transcatheter Edge-to-Edge Repair, [website](https://doi.org/10.1002/aisy.70635) (kinematics-informed reinforcement learning in CT-derived static simulation; no physical or clinical validation)
+
 * **[TBME 2026]** Asymmetric Hybrid Control with Behavioral Extraction for Flexible Instrument Elastic Rebound Suppression in Robotic Endovascular Procedures, [website](https://doi.org/10.1109/TBME.2026.3761374), [publication record](https://pubmed.ncbi.nlm.nih.gov/43192023/)
+
+* **[Arxiv 2026.12]** Autonomous Intracardiac Echocardiography View Acquisition by Closed-loop Robotic Control from Catheter-tip Ultrasound, [website](https://arxiv.org/abs/2612.23042) (target-conditioned ultrasound feedback from clinician-set home view; retrospective human perception data from 858 cases, bench, phantom and two pigs; not human robotic validation or action-conditioned world model)
 
 * **[IJMRCAS 2026]** Context-Adaptive Distance-Field-Guided Refinement for Branch-Consistent Reference-Path Planning in Branched Vascular Lumens, [website](https://doi.org/10.1002/rcs.70277), [project page](https://github.com/ca-dfr-project/ca-dfr) (geometric path feasibility across 12 anatomies and exploratory guidewire simulation)
 
@@ -708,7 +748,7 @@ This section covers physical endovascular robot platforms, instrument actuation 
 
 * **[TRO 2026]** Bending-Aware Vision Co-Pilot for Intelligent Robotic Assistance in Endovascular Intervention, [website](https://www.ieee-ras.org/news/bending-aware-vision-co-pilot-for-intelligent-robotic-assistance-in-endovascular-intervention/)
 
-* **[RAL 2027]** Toward Autonomous Soft Robotic Endovascular Navigation via Imitation Learning, [website](https://doi.org/10.1109/LRA.2026.3761601), [arXiv](https://arxiv.org/abs/2510.09497) (large-scale planar robot bench experiment with simulated fluoroscopy; not clinical validation)
+* **[RAL 2027]** Toward Autonomous Soft Robotic Endovascular Navigation via Imitation Learning, [website](https://doi.org/10.1109/LRA.2026.3761601), [arXiv](https://arxiv.org/abs/2510.09497) (large-scale planar robot bench experiment with simulated fluoroscopy; novel maze 15/18 vs fixed schedules 10/18 and 9/18, not matched imaging budget; one adapted patient-derived maze 15/20 rollouts with more frequent simulated contrast requests; not clinical validation or dose reduction)
 
 <section id="medical-imaging"></section>
 
@@ -896,6 +936,8 @@ This section covers physical endovascular robot platforms, instrument actuation 
 
 * **[Biomed. Signal Process. Control 2026]** A progressive teacher–student framework for semi-supervised coronary artery segmentation in X-ray angiography via robust signal refinement, [website](https://doi.org/10.1016/j.bspc.2026.110892) (single-center retrospective study, 120 patients; key-frame labels)
 
+* **[Comput. Methods Programs Biomed. 2026]** AneuSI: A software tool to isolate a region of interest in cerebral aneurysms from full geometrical models, [website](https://doi.org/10.1016/j.cmpb.2026.109525), [code](https://github.com/grupomoccai/AneuSI), [Aneurisk data](https://github.com/permfl/AneuriskData) (3D aneurysm geometry preparation; 103 source cases from 99 patients; 102 processed cases, 714 derived crops not independent samples; dataset CC BY-NC 3.0)
+
 * **[Arxiv 2026.10]** Self-training for cross-centre coronary vessel segmentation in X-ray angiography using pre-contrast frame subtraction, [website](https://arxiv.org/abs/2610.40302)
 
 * **[J. Imaging Inform. Med. 2026]** HTC-SGA Former: A Hybrid Transformer-CNN Network with Self-Guided Attention and a New Boundary-Weighted Adaptive Loss for Coronary DSA Vessel Segmentation, [website](https://doi.org/10.1007/s10278-026-02553-3)
@@ -935,6 +977,8 @@ This section covers physical endovascular robot platforms, instrument actuation 
 * **[IJCARS 2025]** Improving automatic cerebral 3D-2D CTA-DSA registration, [website](https://doi.org/10.1007/s11548-025-03412-2)
 
 * **[IJCARS 2025]** Spatiotemporally constrained 3D reconstruction from biplanar digital subtraction angiography, [website](https://doi.org/10.1007/s11548-025-03427-9)
+
+* **[MIDL 2026]** GeoReg: Direct biplanar DSA-to-CTA registration with geodesic consistency for acute ischemic stroke, [website](https://proceedings.mlr.press/v315/herten26a.html) (clinical stroke image registration without vessel-specific training data; not procedural outcomes)
 
 * **[MICCAI 2026]** Anatomy-Grounded Synthetic Coronary Angiography for Geometry-Informed Multi-View Matching, [website](https://papers.miccai.org/miccai-2026/0059-Paper6167.html), [publisher](https://doi.org/10.1007/978-3-032-38186-6_1), [code and data](https://github.com/medipixel/GIMM)
 
@@ -994,6 +1038,8 @@ Related studies include the planar distributed contact-force estimator in [Secti
 
 * **[ICRA 2020]** Collaborative Robot-Assisted Endovascular Catheterization with Generative Adversarial Imitation Learning, [website](https://doi.org/10.1109/ICRA40945.2020.9196912)
 
+* **[J. Robot. Surg. 2022]** Impact of network performance on remote robotic-assisted endovascular interventions in porcine model, [website](https://doi.org/10.1007/s11701-021-01196-6) (three operators, 65 repeated navigation attempts in one pig; network-delay perception, not full intervention)
+
 * **[Sensors 2023]** A Novel Master–Slave Interventional Surgery Robot with Force Feedback and Collaborative Operation, [website](https://doi.org/10.3390/s23073584)
 
 * **[IJCARS 2023]** Comparative verification of control methodology for robotic interventional neuroradiology procedures, [website](https://doi.org/10.1007/s11548-023-02991-2) (simulator comparison, 9 clinicians; no significant independent haptic on/off effect)
@@ -1007,6 +1053,8 @@ Related studies include the planar distributed contact-force estimator in [Secti
 * **[IJMRCAS 2026]** A Deep Learning-Based Human–Robot Collaborative Navigation Framework for Vascular Interventional Surgery, [website](https://doi.org/10.1002/rcs.70125)
 
 * **[Sens. Actuators A Phys. 2026]** Design and development of a multimodal haptic feedback system for virtual vascular interventional surgery simulation, [website](https://doi.org/10.1016/j.sna.2026.118548) (vibrotactile and electrotactile interface; virtual intervention simulation)
+
+* **[Neuroinformatics 2026]** A Visual Support System for Stent-Assisted Treatment of Cerebral Aneurysms Using 3D Imaging and Augmented Reality, [website](https://doi.org/10.1007/s12021-026-09812-2) (3D image-based stent simulation and AR visualization; not clinical efficacy or robot navigation validation)
 
 * **[Adv. Intell. Syst. 2026]** A Multidimensional Perspective on Network Conditions in Telesurgery, [website](https://doi.org/10.1002/aisy.70546) (magnetic neurovascular teleoperation; optical phantom, 8 engineers)
 
